@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="640 " height="460" fill="#ffffff"/>
+  <text x="320" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Resolving a Vector into x- and y-Components</text>
+
+  <!-- axes -->
+  <line x1="80" y1="380" x2="580" y2="380" stroke="#333" stroke-width="2"/>
+  <line x1="80" y1="380" x2="80" y2="60" stroke="#333" stroke-width="2"/>
+  <text x="590" y="385" font-size="13" fill="#333">x</text>
+  <text x="70" y="55" font-size="13" fill="#333">y</text>
+
+  <defs>
+    <marker id="arrV" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a8492f"/>
+    </marker>
+  </defs>
+
+  <!-- vector A from origin to (400,140) in svg coords -->
+  <line x1="80" y1="380" x2="400" y2="140" stroke="#a8492f" stroke-width="3" marker-end="url(#arrV)"/>
+  <text x="380" y="120" font-size="15" fill="#6b2a1c" font-weight="bold">A</text>
+
+  <!-- angle arc -->
+  <path d="M 150 380 A 70 70 0 0 0 138 337" fill="none" stroke="#555" stroke-width="1.5"/>
+  <text x="150" y="355" font-size="13" fill="#555">&#952;</text>
+
+  <!-- x-component dashed -->
+  <line x1="80" y1="380" x2="400" y2="380" stroke="#2f5da8" stroke-width="3" stroke-dasharray="6,4"/>
+  <text x="220" y="400" font-size="14" fill="#1c3a6b" font-weight="bold">Ax = A cos&#952;</text>
+
+  <!-- y-component dashed -->
+  <line x1="400" y1="380" x2="400" y2="140" stroke="#3f8f5f" stroke-width="3" stroke-dasharray="6,4"/>
+  <text x="410" y="260" font-size="14" fill="#245a34" font-weight="bold">Ay = A sin&#952;</text>
+
+  <!-- right angle marker -->
+  <rect x="388" y="368" width="12" height="12" fill="none" stroke="#555" stroke-width="1"/>
+
+  <text x="320" y="435" text-anchor="middle" font-size="12" fill="#555">Magnitude: |A| = &#8730;(Ax&#178; + Ay&#178;)   Direction: &#952; = tan&#8315;&#185;(Ay / Ax)</text>
+</svg>

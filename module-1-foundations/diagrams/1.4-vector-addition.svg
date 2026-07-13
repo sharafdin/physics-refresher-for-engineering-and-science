@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="360" fill="#ffffff"/>
+  <text x="360" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Head-to-Tail Vector Addition: R = A + B</text>
+
+  <defs>
+    <marker id="arrA" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2f5da8"/>
+    </marker>
+    <marker id="arrB" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#3f8f5f"/>
+    </marker>
+    <marker id="arrR" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a8492f"/>
+    </marker>
+  </defs>
+
+  <!-- Vector A -->
+  <line x1="100" y1="280" x2="320" y2="180" stroke="#2f5da8" stroke-width="3" marker-end="url(#arrA)"/>
+  <text x="190" y="215" font-size="15" fill="#1c3a6b" font-weight="bold">A</text>
+
+  <!-- Vector B, tail at A's head -->
+  <line x1="320" y1="180" x2="460" y2="260" stroke="#3f8f5f" stroke-width="3" marker-end="url(#arrB)"/>
+  <text x="405" y="240" font-size="15" fill="#245a34" font-weight="bold">B</text>
+
+  <!-- Resultant R from A's tail to B's head -->
+  <line x1="100" y1="280" x2="460" y2="260" stroke="#a8492f" stroke-width="3" stroke-dasharray="0" marker-end="url(#arrR)"/>
+  <text x="270" y="310" font-size="15" fill="#6b2a1c" font-weight="bold">R = A + B</text>
+
+  <circle cx="100" cy="280" r="3" fill="#222"/>
+  <text x="90" y="300" font-size="11" fill="#555">start</text>
+
+  <text x="360" y="345" text-anchor="middle" font-size="12" fill="#555">Place B's tail at A's head. The resultant R runs from A's tail to B's head.</text>
+</svg>

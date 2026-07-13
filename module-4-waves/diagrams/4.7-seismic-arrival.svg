@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 260" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="660" height="260" fill="#ffffff"/>
+  <text x="330" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">P-Wave and S-Wave Arrival Times at a Seismic Station</text>
+
+  <!-- timeline -->
+  <line x1="60" y1="150" x2="600" y2="150" stroke="#333" stroke-width="2"/>
+  <text x="610" y="155" font-size="13" fill="#333">time</text>
+
+  <!-- earthquake origin marker -->
+  <circle cx="90" cy="150" r="6" fill="#333"/>
+  <text x="90" y="130" text-anchor="middle" font-size="12" fill="#333">earthquake occurs</text>
+
+  <!-- P-wave arrival -->
+  <circle cx="300" cy="150" r="6" fill="#2f5da8"/>
+  <line x1="300" y1="150" x2="300" y2="90" stroke="#2f5da8" stroke-width="2"/>
+  <text x="300" y="80" text-anchor="middle" font-size="12" fill="#1c3a6b" font-weight="bold">P-wave arrives (faster, longitudinal)</text>
+
+  <!-- S-wave arrival -->
+  <circle cx="470" cy="150" r="6" fill="#a8492f"/>
+  <line x1="470" y1="150" x2="470" y2="200" stroke="#a8492f" stroke-width="2"/>
+  <text x="470" y="220" text-anchor="middle" font-size="12" fill="#6b2a1c" font-weight="bold">S-wave arrives (slower, transverse)</text>
+
+  <!-- delay bracket -->
+  <line x1="300" y1="170" x2="470" y2="170" stroke="#555" stroke-width="1.5"/>
+  <text x="385" y="188" text-anchor="middle" font-size="12" fill="#555">arrival delay &#8710;t</text>
+
+  <text x="330" y="245" text-anchor="middle" font-size="12" fill="#555">Distance to origin is estimated from &#8710;t and the two wave speeds.</text>
+</svg>

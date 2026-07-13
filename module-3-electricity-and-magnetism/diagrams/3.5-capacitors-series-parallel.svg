@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="700" height="340" fill="#ffffff"/>
+  <text x="350" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Capacitors Combine Oppositely to Resistors</text>
+
+  <!-- series capacitors -->
+  <text x="170" y="65" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">Series</text>
+  <line x1="40" y1="130" x2="110" y2="130" stroke="#333" stroke-width="2"/>
+  <line x1="110" y1="110" x2="110" y2="150" stroke="#2f5da8" stroke-width="4"/>
+  <line x1="122" y1="110" x2="122" y2="150" stroke="#2f5da8" stroke-width="4"/>
+  <line x1="122" y1="130" x2="200" y2="130" stroke="#333" stroke-width="2"/>
+  <line x1="200" y1="110" x2="200" y2="150" stroke="#2f5da8" stroke-width="4"/>
+  <line x1="212" y1="110" x2="212" y2="150" stroke="#2f5da8" stroke-width="4"/>
+  <line x1="212" y1="130" x2="280" y2="130" stroke="#333" stroke-width="2"/>
+  <text x="116" y="170" text-anchor="middle" font-size="12" fill="#1c3a6b">C&#8321;</text>
+  <text x="206" y="170" text-anchor="middle" font-size="12" fill="#1c3a6b">C&#8322;</text>
+  <text x="160" y="215" text-anchor="middle" font-size="13" fill="#555">1/C_eq = 1/C&#8321; + 1/C&#8322;</text>
+  <text x="160" y="235" text-anchor="middle" font-size="12" fill="#a8492f">(like parallel resistors)</text>
+
+  <!-- parallel capacitors -->
+  <text x="530" y="65" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">Parallel</text>
+  <line x1="420" y1="100" x2="480" y2="100" stroke="#333" stroke-width="2"/>
+  <line x1="480" y1="80" x2="480" y2="120" stroke="#2f5da8" stroke-width="4"/>
+  <line x1="492" y1="80" x2="492" y2="120" stroke="#2f5da8" stroke-width="4"/>
+  <line x1="492" y1="100" x2="560" y2="100" stroke="#333" stroke-width="2"/>
+  <text x="486" y="140" text-anchor="middle" font-size="12" fill="#1c3a6b">C&#8321;</text>
+
+  <line x1="420" y1="160" x2="480" y2="160" stroke="#333" stroke-width="2"/>
+  <line x1="480" y1="140" x2="480" y2="180" stroke="#2f5da8" stroke-width="4"/>
+  <line x1="492" y1="140" x2="492" y2="180" stroke="#2f5da8" stroke-width="4"/>
+  <line x1="492" y1="160" x2="560" y2="160" stroke="#333" stroke-width="2"/>
+  <text x="486" y="200" text-anchor="middle" font-size="12" fill="#1c3a6b">C&#8322;</text>
+
+  <line x1="420" y1="100" x2="420" y2="160" stroke="#333" stroke-width="2"/>
+  <line x1="560" y1="100" x2="560" y2="160" stroke="#333" stroke-width="2"/>
+
+  <text x="490" y="235" text-anchor="middle" font-size="13" fill="#555">C_eq = C&#8321; + C&#8322;</text>
+  <text x="490" y="255" text-anchor="middle" font-size="12" fill="#a8492f">(like series resistors)</text>
+</svg>

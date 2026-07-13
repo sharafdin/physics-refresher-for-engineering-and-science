@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 460" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="620" height="460" fill="#ffffff"/>
+  <text x="310" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Equipotential Lines are Perpendicular to Field Lines</text>
+
+  <circle cx="310" cy="240" r="14" fill="#a8492f"/>
+  <text x="310" y="246" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">+Q</text>
+
+  <!-- equipotential circles (dashed) -->
+  <circle cx="310" cy="240" r="60" fill="none" stroke="#3f8f5f" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="310" cy="240" r="110" fill="none" stroke="#3f8f5f" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="310" cy="240" r="160" fill="none" stroke="#3f8f5f" stroke-width="2" stroke-dasharray="6,4"/>
+
+  <text x="310" y="172" font-size="12" fill="#245a34">V high</text>
+  <text x="310" y="122" font-size="12" fill="#245a34">V medium</text>
+  <text x="310" y="72" font-size="12" fill="#245a34">V low</text>
+
+  <defs>
+    <marker id="arrE" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a8492f"/>
+    </marker>
+  </defs>
+
+  <!-- radial field lines, solid, crossing the dashed circles at right angles -->
+  <line x1="310" y1="226" x2="310" y2="85" stroke="#a8492f" stroke-width="2" marker-end="url(#arrE)"/>
+  <line x1="324" y1="240" x2="465" y2="240" stroke="#a8492f" stroke-width="2" marker-end="url(#arrE)"/>
+  <line x1="296" y1="240" x2="155" y2="240" stroke="#a8492f" stroke-width="2" marker-end="url(#arrE)"/>
+  <line x1="320" y1="230" x2="418" y2="132" stroke="#a8492f" stroke-width="2" marker-end="url(#arrE)"/>
+  <line x1="300" y1="230" x2="202" y2="132" stroke="#a8492f" stroke-width="2" marker-end="url(#arrE)"/>
+  <line x1="320" y1="250" x2="418" y2="348" stroke="#a8492f" stroke-width="2" marker-end="url(#arrE)"/>
+  <line x1="300" y1="250" x2="202" y2="348" stroke="#a8492f" stroke-width="2" marker-end="url(#arrE)"/>
+
+  <text x="310" y="430" text-anchor="middle" font-size="12" fill="#555">Solid red lines: electric field (radial). Dashed green circles: equipotential surfaces (constant V).</text>
+</svg>

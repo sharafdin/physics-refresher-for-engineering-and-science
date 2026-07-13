@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+
+  <!-- Trunk -->
+  <rect x="365" y="360" width="70" height="60" fill="#8a5a3b"/>
+  <text x="400" y="440" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">PHYSICS</text>
+  <text x="400" y="458" text-anchor="middle" font-size="13" fill="#555">the study of matter, energy, and their interactions</text>
+
+  <!-- Branch lines -->
+  <line x1="400" y1="360" x2="120" y2="120" stroke="#4a7c4a" stroke-width="4"/>
+  <line x1="400" y1="360" x2="280" y2="90"  stroke="#4a7c4a" stroke-width="4"/>
+  <line x1="400" y1="360" x2="400" y2="80"  stroke="#4a7c4a" stroke-width="4"/>
+  <line x1="400" y1="360" x2="520" y2="90"  stroke="#4a7c4a" stroke-width="4"/>
+  <line x1="400" y1="360" x2="680" y2="120" stroke="#4a7c4a" stroke-width="4"/>
+
+  <!-- Leaf nodes -->
+  <g>
+    <ellipse cx="120" cy="100" rx="95" ry="42" fill="#e8f3e8" stroke="#4a7c4a" stroke-width="2"/>
+    <text x="120" y="95" text-anchor="middle" font-size="15" font-weight="bold" fill="#274b27">Mechanics</text>
+    <text x="120" y="113" text-anchor="middle" font-size="11" fill="#3a5a3a">motion, forces, energy</text>
+  </g>
+
+  <g>
+    <ellipse cx="285" cy="70" rx="100" ry="42" fill="#e8f3e8" stroke="#4a7c4a" stroke-width="2"/>
+    <text x="285" y="65" text-anchor="middle" font-size="15" font-weight="bold" fill="#274b27">Electricity &amp;</text>
+    <text x="285" y="82" text-anchor="middle" font-size="15" font-weight="bold" fill="#274b27">Magnetism</text>
+  </g>
+
+  <g>
+    <ellipse cx="400" cy="60" rx="90" ry="42" fill="#e8f3e8" stroke="#4a7c4a" stroke-width="2"/>
+    <text x="400" y="55" text-anchor="middle" font-size="15" font-weight="bold" fill="#274b27">Thermodynamics</text>
+    <text x="400" y="73" text-anchor="middle" font-size="11" fill="#3a5a3a">heat &amp; energy transfer</text>
+  </g>
+
+  <g>
+    <ellipse cx="515" cy="70" rx="95" ry="42" fill="#e8f3e8" stroke="#4a7c4a" stroke-width="2"/>
+    <text x="515" y="65" text-anchor="middle" font-size="15" font-weight="bold" fill="#274b27">Waves &amp; Optics</text>
+    <text x="515" y="82" text-anchor="middle" font-size="11" fill="#3a5a3a">sound, light, oscillation</text>
+  </g>
+
+  <g>
+    <ellipse cx="680" cy="100" rx="105" ry="42" fill="#e8f3e8" stroke="#4a7c4a" stroke-width="2"/>
+    <text x="680" y="95" text-anchor="middle" font-size="15" font-weight="bold" fill="#274b27">Modern Physics</text>
+    <text x="680" y="113" text-anchor="middle" font-size="11" fill="#3a5a3a">relativity, quantum</text>
+  </g>
+
+  <text x="400" y="25" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">The Branches of Physics</text>
+</svg>

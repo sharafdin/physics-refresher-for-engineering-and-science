@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+  <text x="320" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Series Circuit: Same Current Through Every Resistor</text>
+
+  <!-- battery -->
+  <line x1="80" y1="100" x2="80" y2="200" stroke="#333" stroke-width="3"/>
+  <line x1="65" y1="120" x2="95" y2="120" stroke="#333" stroke-width="4"/>
+  <line x1="70" y1="180" x2="90" y2="180" stroke="#333" stroke-width="2"/>
+  <text x="45" y="155" font-size="13" fill="#333">battery</text>
+
+  <!-- wires -->
+  <line x1="80" y1="100" x2="80" y2="60" stroke="#333" stroke-width="2"/>
+  <line x1="80" y1="60" x2="560" y2="60" stroke="#333" stroke-width="2"/>
+  <line x1="80" y1="200" x2="80" y2="240" stroke="#333" stroke-width="2"/>
+  <line x1="80" y1="240" x2="560" y2="240" stroke="#333" stroke-width="2"/>
+  <line x1="560" y1="60" x2="560" y2="100" stroke="#333" stroke-width="2"/>
+  <line x1="560" y1="200" x2="560" y2="240" stroke="#333" stroke-width="2"/>
+
+  <!-- resistor 1 -->
+  <g transform="translate(250,60)">
+    <rect x="-45" y="-15" width="90" height="30" fill="#eaf1fb" stroke="#2f5da8" stroke-width="2"/>
+    <text x="0" y="6" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c3a6b">R&#8321;</text>
+  </g>
+  <line x1="200" y1="60" x2="80" y2="60" stroke="#333" stroke-width="2"/>
+  <line x1="300" y1="60" x2="390" y2="60" stroke="#333" stroke-width="2"/>
+
+  <!-- resistor 2 -->
+  <g transform="translate(390,60) rotate(0)">
+  </g>
+  <g transform="translate(450,60)">
+    <rect x="-45" y="-15" width="90" height="30" fill="#eaf1fb" stroke="#2f5da8" stroke-width="2"/>
+    <text x="0" y="6" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c3a6b">R&#8322;</text>
+  </g>
+  <line x1="500" y1="60" x2="560" y2="60" stroke="#333" stroke-width="2"/>
+
+  <!-- current arrow -->
+  <defs>
+    <marker id="arrI" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a8492f"/>
+    </marker>
+  </defs>
+  <line x1="150" y1="45" x2="190" y2="45" stroke="#a8492f" stroke-width="2" marker-end="url(#arrI)"/>
+  <text x="140" y="35" font-size="13" fill="#6b2a1c" font-weight="bold">I</text>
+
+  <text x="320" y="275" text-anchor="middle" font-size="13" fill="#555">One loop, one path &#8212; the same current I flows through R&#8321; and R&#8322;; voltages add: V = IR&#8321; + IR&#8322;</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="700" height="320" fill="#ffffff"/>
+  <text x="350" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">The Restoring Force Always Points Back Toward Equilibrium</text>
+
+  <!-- wall -->
+  <rect x="30" y="120" width="20" height="100" fill="#8a5a3b"/>
+
+  <!-- equilibrium marker -->
+  <line x1="350" y1="100" x2="350" y2="240" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="350" y="260" text-anchor="middle" font-size="12" fill="#555">equilibrium (x=0)</text>
+
+  <defs>
+    <marker id="arrRestore" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a8492f"/>
+    </marker>
+  </defs>
+
+  <!-- spring + mass at negative x (compressed) -->
+  <path d="M 50 150 L 70 140 L 90 160 L 110 140 L 130 160 L 150 140 L 170 160 L 190 150" fill="none" stroke="#333" stroke-width="2"/>
+  <rect x="190" y="130" width="40" height="40" fill="#eaf1fb" stroke="#2f5da8" stroke-width="2"/>
+  <line x1="210" y1="130" x2="270" y2="130" stroke="#a8492f" stroke-width="3" marker-end="url(#arrRestore)"/>
+  <text x="240" y="115" font-size="12" fill="#6b2a1c">F (toward equilibrium)</text>
+
+  <!-- spring + mass at equilibrium -->
+  <path d="M 50 190 L 90 190 L 130 190 L 170 190 L 210 190 L 250 190 L 290 190 L 330 190" fill="none" stroke="#333" stroke-width="2"/>
+  <rect x="330" y="170" width="40" height="40" fill="#eaf1fb" stroke="#2f5da8" stroke-width="2"/>
+  <text x="350" y="230" text-anchor="middle" font-size="11" fill="#333">F = 0</text>
+
+  <!-- spring + mass at positive x (stretched) -->
+  <path d="M 50 260 L 80 250 L 110 270 L 140 250 L 170 270 L 200 250 L 230 270 L 260 260 L 290 260 L 320 260 L 350 260 L 380 260 L 410 260 L 440 260 L 470 260" fill="none" stroke="#333" stroke-width="2"/>
+  <rect x="470" y="240" width="40" height="40" fill="#eaf1fb" stroke="#2f5da8" stroke-width="2"/>
+  <line x1="470" y1="260" x2="410" y2="260" stroke="#a8492f" stroke-width="3" marker-end="url(#arrRestore)"/>
+  <text x="440" y="290" font-size="12" fill="#6b2a1c">F (toward equilibrium)</text>
+
+  <text x="350" y="300" text-anchor="middle" font-size="11" fill="#555" transform="translate(0,0)"></text>
+</svg>

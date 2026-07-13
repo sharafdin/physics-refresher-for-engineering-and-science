@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="680" height="300" fill="#ffffff"/>
+  <text x="340" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">A Room's First Standing-Wave "Mode" Between Two Walls</text>
+
+  <!-- walls -->
+  <rect x="60" y="80" width="20" height="150" fill="#8a5a3b"/>
+  <rect x="600" y="80" width="20" height="150" fill="#8a5a3b"/>
+  <text x="70" y="250" text-anchor="middle" font-size="12" fill="#333">wall</text>
+  <text x="610" y="250" text-anchor="middle" font-size="12" fill="#333">wall</text>
+
+  <line x1="80" y1="155" x2="600" y2="155" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- standing wave envelope, half wavelength = room length (fundamental) -->
+  <path d="M 80 155 Q 340 80 600 155" fill="none" stroke="#2f5da8" stroke-width="2.5"/>
+  <path d="M 80 155 Q 340 230 600 155" fill="none" stroke="#2f5da8" stroke-width="2.5" opacity="0.5"/>
+
+  <circle cx="80" cy="155" r="6" fill="#a8492f"/>
+  <circle cx="600" cy="155" r="6" fill="#a8492f"/>
+  <text x="80" y="180" text-anchor="middle" font-size="11" fill="#6b2a1c">node (pressure max at wall)</text>
+  <text x="340" y="65" text-anchor="middle" font-size="11" fill="#245a34">antinode (pressure min, room center)</text>
+
+  <text x="340" y="275" text-anchor="middle" font-size="12" fill="#555">Room length L acts like a string's length: the fundamental room mode has &#955; = 2L, f&#8321; = v/(2L).</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="660" height="380" fill="#ffffff"/>
+  <text x="330" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Energy Sloshes Back and Forth Between Coupled Oscillators</text>
+
+  <!-- oscillator 1 envelope -->
+  <text x="330" y="60" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c3a6b">Oscillator 1 (started displaced)</text>
+  <path d="M 60 120 Q 160 90 260 120 Q 360 180 460 170 Q 560 160 600 130" fill="none" stroke="#2f5da8" stroke-width="2.5"/>
+  <path d="M 60 120 Q 160 150 260 120 Q 360 60 460 70 Q 560 80 600 110" fill="none" stroke="#2f5da8" stroke-width="2.5"/>
+
+  <!-- oscillator 2 envelope -->
+  <text x="330" y="220" text-anchor="middle" font-size="13" font-weight="bold" fill="#245a34">Oscillator 2 (started at rest)</text>
+  <path d="M 60 280 Q 160 280 260 250 Q 360 190 460 200 Q 560 210 600 270" fill="none" stroke="#3f8f5f" stroke-width="2.5"/>
+  <path d="M 60 280 Q 160 280 260 310 Q 360 340 460 330 Q 560 320 600 290" fill="none" stroke="#3f8f5f" stroke-width="2.5"/>
+
+  <text x="330" y="360" text-anchor="middle" font-size="12" fill="#555">As oscillator 1's amplitude shrinks, oscillator 2's grows &#8212; energy transfers periodically, at the beat frequency.</text>
+</svg>

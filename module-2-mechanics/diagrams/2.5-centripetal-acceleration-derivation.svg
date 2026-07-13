@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="680" height="420" fill="#ffffff"/>
+  <text x="340" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Why Uniform Circular Motion Requires Centre-Pointing Acceleration</text>
+
+  <!-- circle -->
+  <circle cx="340" cy="230" r="140" fill="none" stroke="#ccc" stroke-width="2" stroke-dasharray="4,4"/>
+  <circle cx="340" cy="230" r="4" fill="#333"/>
+
+  <defs>
+    <marker id="arrV1" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2f5da8"/>
+    </marker>
+    <marker id="arrV2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#3f8f5f"/>
+    </marker>
+    <marker id="arrDv" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a8492f"/>
+    </marker>
+  </defs>
+
+  <!-- point 1 at top of circle -->
+  <circle cx="340" cy="90" r="5" fill="#2f5da8"/>
+  <line x1="340" y1="90" x2="460" y2="90" stroke="#2f5da8" stroke-width="3" marker-end="url(#arrV1)"/>
+  <text x="465" y="95" font-size="13" fill="#1c3a6b" font-weight="bold">v&#8321;</text>
+
+  <!-- point 2 slightly further around -->
+  <circle cx="450" cy="130" r="5" fill="#3f8f5f"/>
+  <line x1="450" y1="130" x2="540" y2="200" stroke="#3f8f5f" stroke-width="3" marker-end="url(#arrV2)"/>
+  <text x="545" y="205" font-size="13" fill="#245a34" font-weight="bold">v&#8322;</text>
+
+  <!-- vector diagram showing v2 - v1 pointing toward center -->
+  <g transform="translate(150,320)">
+    <line x1="0" y1="0" x2="90" y2="0" stroke="#2f5da8" stroke-width="3" marker-end="url(#arrV1)"/>
+    <text x="45" y="-8" font-size="12" fill="#1c3a6b">v&#8321;</text>
+    <line x1="0" y1="0" x2="60" y2="55" stroke="#3f8f5f" stroke-width="3" marker-end="url(#arrV2)"/>
+    <text x="15" y="45" font-size="12" fill="#245a34">v&#8322;</text>
+    <line x1="90" y1="0" x2="60" y2="55" stroke="#a8492f" stroke-width="3" marker-end="url(#arrDv)"/>
+    <text x="95" y="35" font-size="12" fill="#6b2a1c" font-weight="bold">&#916;v</text>
+  </g>
+
+  <text x="340" y="400" text-anchor="middle" font-size="12" fill="#555">As the two points get close together, &#916;v points toward the circle's center &#8212; this is the direction of a_c.</text>
+</svg>

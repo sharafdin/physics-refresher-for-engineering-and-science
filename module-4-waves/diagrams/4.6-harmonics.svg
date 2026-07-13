@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="660" height="420" fill="#ffffff"/>
+  <text x="330" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">First Three Harmonics of a String Fixed at Both Ends</text>
+
+  <!-- 1st harmonic -->
+  <text x="330" y="60" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c3a6b">n = 1 (fundamental): &#955; = 2L</text>
+  <line x1="60" y1="100" x2="600" y2="100" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M 60 100 Q 330 40 600 100" fill="none" stroke="#2f5da8" stroke-width="2.5"/>
+  <path d="M 60 100 Q 330 160 600 100" fill="none" stroke="#2f5da8" stroke-width="2.5" opacity="0.5"/>
+  <circle cx="60" cy="100" r="5" fill="#a8492f"/>
+  <circle cx="600" cy="100" r="5" fill="#a8492f"/>
+
+  <!-- 2nd harmonic -->
+  <text x="330" y="180" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c3a6b">n = 2: &#955; = L</text>
+  <line x1="60" y1="220" x2="600" y2="220" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M 60 220 Q 195 165 330 220 Q 465 275 600 220" fill="none" stroke="#3f8f5f" stroke-width="2.5"/>
+  <path d="M 60 220 Q 195 275 330 220 Q 465 165 600 220" fill="none" stroke="#3f8f5f" stroke-width="2.5" opacity="0.5"/>
+  <circle cx="60" cy="220" r="5" fill="#a8492f"/>
+  <circle cx="330" cy="220" r="5" fill="#a8492f"/>
+  <circle cx="600" cy="220" r="5" fill="#a8492f"/>
+
+  <!-- 3rd harmonic -->
+  <text x="330" y="300" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c3a6b">n = 3: &#955; = 2L/3</text>
+  <line x1="60" y1="340" x2="600" y2="340" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M 60 340 Q 150 295 240 340 Q 330 385 420 340 Q 510 295 600 340" fill="none" stroke="#a8492f" stroke-width="2.5"/>
+  <path d="M 60 340 Q 150 385 240 340 Q 330 295 420 340 Q 510 385 600 340" fill="none" stroke="#a8492f" stroke-width="2.5" opacity="0.5"/>
+  <circle cx="60" cy="340" r="5" fill="#333"/>
+  <circle cx="240" cy="340" r="5" fill="#333"/>
+  <circle cx="420" cy="340" r="5" fill="#333"/>
+  <circle cx="600" cy="340" r="5" fill="#333"/>
+
+  <text x="330" y="400" text-anchor="middle" font-size="12" fill="#555">Red/black dots mark nodes (always fixed at the two ends, plus interior nodes for higher harmonics).</text>
+</svg>

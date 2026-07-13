@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 240" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="820" height="240" fill="#ffffff"/>
+  <text x="410" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Reporting a Measurement with Uncertainty</text>
+  <text x="410" y="48" text-anchor="middle" font-size="13" fill="#555">Length reported as (12.4 &#177; 0.2) cm</text>
+
+  <!-- number line -->
+  <line x1="80" y1="140" x2="740" y2="140" stroke="#333" stroke-width="2"/>
+  <!-- ticks -->
+  <g stroke="#333" stroke-width="1.5" font-size="12" fill="#333">
+    <line x1="150" y1="134" x2="150" y2="146"/>
+    <text x="150" y="162" text-anchor="middle">11.8</text>
+    <line x1="330" y1="134" x2="330" y2="146"/>
+    <text x="330" y="162" text-anchor="middle">12.2</text>
+    <line x1="500" y1="134" x2="500" y2="146"/>
+    <text x="500" y="162" text-anchor="middle">12.4</text>
+    <line x1="670" y1="134" x2="670" y2="146"/>
+    <text x="670" y="162" text-anchor="middle">12.6</text>
+    <line x1="740" y1="134" x2="740" y2="146"/>
+    <text x="740" y="162" text-anchor="middle">13.0</text>
+  </g>
+
+  <!-- uncertainty band -->
+  <rect x="410" y="100" width="180" height="40" fill="#eaf1fb" stroke="#2f5da8" stroke-width="1.5"/>
+  <line x1="500" y1="90" x2="500" y2="150" stroke="#a8492f" stroke-width="2.5"/>
+  <circle cx="500" cy="120" r="5" fill="#a8492f"/>
+  <text x="500" y="80" text-anchor="middle" font-size="13" fill="#6b2a1c" font-weight="bold">best estimate: 12.4 cm</text>
+
+  <text x="410" y="200" text-anchor="middle" font-size="12" fill="#1c3a6b">Shaded band = range where the true value is expected to lie: 12.2 cm to 12.6 cm (&#177; 0.2 cm)</text>
+  <text x="410" y="220" text-anchor="middle" font-size="12" fill="#555">A smaller band (smaller &#177;) means a more precise measurement.</text>
+</svg>

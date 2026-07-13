@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="640" height="400" fill="#ffffff"/>
+  <text x="320" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Braking Distance Grows with the Square of Speed</text>
+
+  <!-- axes -->
+  <line x1="80" y1="340" x2="580" y2="340" stroke="#333" stroke-width="2"/>
+  <line x1="80" y1="340" x2="80" y2="60" stroke="#333" stroke-width="2"/>
+  <text x="590" y="345" font-size="13" fill="#333">speed</text>
+  <text x="50" y="55" font-size="13" fill="#333">stopping distance</text>
+
+  <!-- quadratic curve -->
+  <path d="M 80 340 Q 250 335 350 260 Q 470 175 560 80" fill="none" stroke="#a8492f" stroke-width="3"/>
+
+  <!-- markers at v and 2v -->
+  <line x1="260" y1="340" x2="260" y2="290" stroke="#888" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="80" y1="290" x2="260" y2="290" stroke="#888" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="260" y="360" text-anchor="middle" font-size="12" fill="#333">v</text>
+
+  <line x1="470" y1="340" x2="470" y2="120" stroke="#888" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="80" y1="120" x2="470" y2="120" stroke="#888" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="470" y="360" text-anchor="middle" font-size="12" fill="#333">2v</text>
+
+  <text x="320" y="385" text-anchor="middle" font-size="12" fill="#555">Doubling speed quadruples stopping distance (from KE = &#189;mv&#178; and W_net = F&#183;d).</text>
+</svg>

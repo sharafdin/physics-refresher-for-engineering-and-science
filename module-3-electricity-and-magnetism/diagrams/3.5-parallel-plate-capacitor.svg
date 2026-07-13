@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 380" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="620" height="380" fill="#ffffff"/>
+  <text x="310" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Parallel-Plate Capacitor</text>
+
+  <!-- plates -->
+  <rect x="180" y="90" width="260" height="14" fill="#a8492f"/>
+  <text x="310" y="80" text-anchor="middle" font-size="13" fill="#6b2a1c" font-weight="bold">+Q  (area A)</text>
+
+  <rect x="180" y="270" width="260" height="14" fill="#2f5da8"/>
+  <text x="310" y="305" text-anchor="middle" font-size="13" fill="#1c3a6b" font-weight="bold">&#8722;Q</text>
+
+  <defs>
+    <marker id="arrEc" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- field lines between plates -->
+  <line x1="220" y1="104" x2="220" y2="266" stroke="#333" stroke-width="2" marker-end="url(#arrEc)"/>
+  <line x1="270" y1="104" x2="270" y2="266" stroke="#333" stroke-width="2" marker-end="url(#arrEc)"/>
+  <line x1="320" y1="104" x2="320" y2="266" stroke="#333" stroke-width="2" marker-end="url(#arrEc)"/>
+  <line x1="370" y1="104" x2="370" y2="266" stroke="#333" stroke-width="2" marker-end="url(#arrEc)"/>
+  <line x1="400" y1="104" x2="400" y2="266" stroke="#333" stroke-width="2" marker-end="url(#arrEc)"/>
+
+  <!-- distance marker -->
+  <line x1="470" y1="104" x2="470" y2="266" stroke="#555" stroke-width="1.5"/>
+  <text x="490" y="190" font-size="13" fill="#555">d</text>
+
+  <text x="310" y="345" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">C = &#949;&#8320;A / d</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="260" fill="#ffffff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">From Observation to Engineering Application</text>
+
+  <!-- Boxes -->
+  <g>
+    <rect x="10"  y="90" width="150" height="90" rx="10" fill="#eaf1fb" stroke="#2f5da8" stroke-width="2"/>
+    <text x="85" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c3a6b">Observation</text>
+    <text x="85" y="147" text-anchor="middle" font-size="11" fill="#33507e">a bridge sways</text>
+    <text x="85" y="162" text-anchor="middle" font-size="11" fill="#33507e">in the wind</text>
+  </g>
+
+  <g>
+    <rect x="190" y="90" width="150" height="90" rx="10" fill="#eaf1fb" stroke="#2f5da8" stroke-width="2"/>
+    <text x="265" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c3a6b">Model</text>
+    <text x="265" y="147" text-anchor="middle" font-size="11" fill="#33507e">treat the bridge as a</text>
+    <text x="265" y="162" text-anchor="middle" font-size="11" fill="#33507e">mass-spring system</text>
+  </g>
+
+  <g>
+    <rect x="370" y="90" width="150" height="90" rx="10" fill="#eaf1fb" stroke="#2f5da8" stroke-width="2"/>
+    <text x="445" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c3a6b">Equation</text>
+    <text x="445" y="150" text-anchor="middle" font-size="13" fill="#33507e" font-style="italic">F = ma</text>
+  </g>
+
+  <g>
+    <rect x="550" y="90" width="150" height="90" rx="10" fill="#eaf1fb" stroke="#2f5da8" stroke-width="2"/>
+    <text x="625" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c3a6b">Prediction</text>
+    <text x="625" y="147" text-anchor="middle" font-size="11" fill="#33507e">how much the bridge</text>
+    <text x="625" y="162" text-anchor="middle" font-size="11" fill="#33507e">will flex under load</text>
+  </g>
+
+  <g>
+    <rect x="730" y="90" width="160" height="90" rx="10" fill="#fbeeea" stroke="#a8492f" stroke-width="2"/>
+    <text x="810" y="122" text-anchor="middle" font-size="14" font-weight="bold" fill="#6b2a1c">Engineering</text>
+    <text x="810" y="139" text-anchor="middle" font-size="14" font-weight="bold" fill="#6b2a1c">Application</text>
+    <text x="810" y="157" text-anchor="middle" font-size="11" fill="#7e3a2b">design a safe,</text>
+    <text x="810" y="172" text-anchor="middle" font-size="11" fill="#7e3a2b">stable bridge</text>
+  </g>
+
+  <!-- Arrows -->
+  <g stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="160" y1="135" x2="188" y2="135"/>
+    <line x1="340" y1="135" x2="368" y2="135"/>
+    <line x1="520" y1="135" x2="548" y2="135"/>
+    <line x1="700" y1="135" x2="728" y2="135"/>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text x="450" y="225" text-anchor="middle" font-size="12" fill="#555">Physics builds the model and the equation. Engineering uses the prediction to design, build, and test.</text>
+</svg>

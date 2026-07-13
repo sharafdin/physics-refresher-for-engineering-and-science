@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="260" fill="#ffffff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Unit Conversion by Chaining Conversion Factors</text>
+  <text x="450" y="48" text-anchor="middle" font-size="13" fill="#555">Converting 72 km/h to m/s</text>
+
+  <!-- Fraction chain -->
+  <g font-size="16" fill="#222">
+    <text x="70" y="140">72</text>
+    <text x="105" y="140">km</text>
+    <line x1="100" y1="150" x2="150" y2="150" stroke="#222" stroke-width="1.5"/>
+    <text x="115" y="170">h</text>
+
+    <text x="185" y="130" font-size="20">×</text>
+
+    <!-- fraction 1 -->
+    <text x="225" y="120">1000 m</text>
+    <line x1="220" y1="130" x2="330" y2="130" stroke="#222" stroke-width="1.5"/>
+    <text x="245" y="150">1 km</text>
+
+    <text x="355" y="130" font-size="20">×</text>
+
+    <!-- fraction 2 -->
+    <text x="400" y="120">1 h</text>
+    <line x1="395" y1="130" x2="495" y2="130" stroke="#222" stroke-width="1.5"/>
+    <text x="405" y="150">3600 s</text>
+
+    <text x="520" y="130" font-size="20">=</text>
+
+    <text x="560" y="130" font-weight="bold">20</text>
+    <text x="600" y="120" font-weight="bold">m</text>
+    <line x1="595" y1="130" x2="630" y2="130" stroke="#222" stroke-width="1.5"/>
+    <text x="600" y="150" font-weight="bold">s</text>
+  </g>
+
+  <rect x="40" y="185" width="800" height="55" rx="8" fill="#eaf1fb" stroke="#2f5da8" stroke-width="1.5"/>
+  <text x="440" y="208" text-anchor="middle" font-size="12" fill="#1c3a6b">Rule: multiply by conversion factors written as fractions equal to 1,</text>
+  <text x="440" y="225" text-anchor="middle" font-size="12" fill="#1c3a6b">arranged so that unwanted units cancel diagonally and only the target unit remains.</text>
+</svg>

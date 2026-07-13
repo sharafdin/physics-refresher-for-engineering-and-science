@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="660" height="320" fill="#ffffff"/>
+  <text x="330" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Wave Speed on a String: v = &#8730;(T / &#956;)</text>
+
+  <!-- low tension string -->
+  <text x="165" y="65" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">Low Tension &#8594; Slower Wave</text>
+  <line x1="40" y1="100" x2="60" y2="100" stroke="#8a5a3b" stroke-width="6"/>
+  <path d="M 60 100 Q 100 70 140 100 Q 180 130 220 100 Q 260 70 290 100" fill="none" stroke="#2f5da8" stroke-width="3"/>
+  <line x1="290" y1="100" x2="310" y2="100" stroke="#8a5a3b" stroke-width="6"/>
+  <text x="165" y="150" text-anchor="middle" font-size="12" fill="#555">gentle restoring force per unit displacement</text>
+
+  <!-- high tension string -->
+  <text x="495" y="65" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">High Tension &#8594; Faster Wave</text>
+  <line x1="360" y1="100" x2="380" y2="100" stroke="#8a5a3b" stroke-width="6"/>
+  <path d="M 380 100 Q 400 75 420 100 Q 440 125 460 100 Q 480 75 500 100 Q 520 125 540 100 Q 560 75 580 100 Q 600 125 620 100"
+        fill="none" stroke="#a8492f" stroke-width="3"/>
+  <line x1="620" y1="100" x2="640" y2="100" stroke="#8a5a3b" stroke-width="6"/>
+  <text x="495" y="150" text-anchor="middle" font-size="12" fill="#555">strong restoring force snaps the string back faster</text>
+
+  <text x="330" y="220" text-anchor="middle" font-size="12" fill="#555">Both strings have the same mass per unit length (&#956;); only tension (T) differs.</text>
+  <text x="330" y="245" text-anchor="middle" font-size="12" fill="#555">More tension &#8594; faster wave. More mass per length &#8594; slower wave (more inertia to accelerate).</text>
+</svg>

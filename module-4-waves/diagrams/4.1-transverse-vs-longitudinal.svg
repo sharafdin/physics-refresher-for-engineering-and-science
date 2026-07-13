@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="700" height="380" fill="#ffffff"/>
+  <text x="350" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">Transverse vs. Longitudinal Waves</text>
+
+  <!-- transverse -->
+  <text x="350" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c3a6b">Transverse (e.g. a wave on a string)</text>
+  <line x1="40" y1="120" x2="660" y2="120" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>
+  <path d="M 40 120 Q 100 70 160 120 Q 220 170 280 120 Q 340 70 400 120 Q 460 170 520 120 Q 580 70 640 120"
+        fill="none" stroke="#2f5da8" stroke-width="3"/>
+  <defs>
+    <marker id="arrPerp" markerWidth="8" markerHeight="8" refX="6" refY="2" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,4 L7,2 z" fill="#a8492f"/>
+    </marker>
+  </defs>
+  <line x1="220" y1="120" x2="220" y2="90" stroke="#a8492f" stroke-width="2" marker-end="url(#arrPerp)"/>
+  <text x="235" y="95" font-size="11" fill="#6b2a1c">particle motion</text>
+  <defs>
+    <marker id="arrRight" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  <line x1="500" y1="150" x2="600" y2="150" stroke="#333" stroke-width="2" marker-end="url(#arrRight)"/>
+  <text x="550" y="168" text-anchor="middle" font-size="12" fill="#333">wave travels &#8594;</text>
+
+  <text x="350" y="220" text-anchor="middle" font-size="12" fill="#555">Particles move perpendicular to the direction the wave travels.</text>
+
+  <!-- longitudinal -->
+  <text x="350" y="260" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c3a6b">Longitudinal (e.g. a sound wave)</text>
+  <g fill="#2f5da8">
+    <circle cx="60" cy="300" r="6"/><circle cx="80" cy="300" r="6"/><circle cx="100" cy="300" r="6"/>
+    <circle cx="150" cy="300" r="6"/><circle cx="200" cy="300" r="6"/>
+    <circle cx="260" cy="300" r="6"/><circle cx="280" cy="300" r="6"/><circle cx="300" cy="300" r="6"/>
+    <circle cx="350" cy="300" r="6"/><circle cx="400" cy="300" r="6"/>
+    <circle cx="460" cy="300" r="6"/><circle cx="480" cy="300" r="6"/><circle cx="500" cy="300" r="6"/>
+    <circle cx="550" cy="300" r="6"/><circle cx="600" cy="300" r="6"/>
+    <circle cx="650" cy="300" r="6"/><circle cx="670" cy="300" r="6"/>
+  </g>
+  <text x="80" y="325" text-anchor="middle" font-size="11" fill="#333">compression</text>
+  <text x="350" y="325" text-anchor="middle" font-size="11" fill="#333">rarefaction</text>
+  <text x="480" y="325" text-anchor="middle" font-size="11" fill="#333">compression</text>
+
+  <text x="350" y="360" text-anchor="middle" font-size="12" fill="#555">Particles move back and forth along the same direction the wave travels.</text>
+</svg>
