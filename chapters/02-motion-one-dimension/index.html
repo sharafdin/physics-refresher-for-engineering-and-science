@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motion in One Dimension - Physics Foundations</title>
+    <meta name="author" content="Sharafdin Yusuf" />
+    <meta name="theme-color" content="#0e2a43" />
+    <link rel="icon" href="../../assets/img/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../../assets/img/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" />
+    <link rel="manifest" href="../../assets/img/site.webmanifest" />
+    <link rel="stylesheet" href="../../assets/css/site.css" />
+  </head>
+  <body data-root="../../" data-source="chapters/02-motion-one-dimension/index.html">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="topbar"></header>
+    <div class="shell">
+      <nav class="sidenav" aria-label="Chapters"></nav>
+      <main id="content">
+<article class="md-content__inner"><h1 class="page-title" id="motion-in-one-dimension">Motion in One Dimension</h1><h2 id="summary">Summary</h2>
+<p>This chapter introduces kinematics, the study of motion without considering its causes. You'll learn to describe and analyze motion in one dimension using position, displacement, velocity, and acceleration. Through position-time, velocity-time, and acceleration-time graphs, you'll develop visual and analytical skills for understanding motion patterns. The kinematic equations you master here will enable you to solve complex motion problems involving both uniform motion and uniformly accelerated motion, providing the foundation for understanding all types of mechanical motion in physics.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<p>This chapter covers the following 11 concepts:</p>
+<ol>
+<li>Displacement</li>
+<li>Distance</li>
+<li>Speed</li>
+<li>Velocity</li>
+<li>Acceleration</li>
+<li>Linear Motion</li>
+<li>Uniform Motion</li>
+<li>Uniformly Accelerated Motion</li>
+<li>Position-Time Graphs</li>
+<li>Velocity-Time Graphs</li>
+<li>Acceleration-Time Graphs</li>
+</ol>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>This chapter builds on concepts from:</p>
+<ul>
+<li><a href="../01-scientific-foundations/index.html">Chapter 1: Scientific Foundations and Mathematical Tools</a></li>
+</ul>
+<hr>
+<h2 id="introduction-to-motion">Introduction to Motion</h2>
+<p>Imagine you're watching a race. A runner explodes from the starting blocks, steadily builds speed down the track, then coasts across the finish line. Even this simple scenario involves multiple types of motion, starting from rest, speeding up, and moving at constant velocity. Understanding motion is fundamental to physics because everything in our universe moves, from subatomic particles to galaxies. In this chapter, you'll develop the tools to describe, analyze, and predict motion mathematically and graphically.</p>
+<p>Kinematics is the branch of physics that describes motion without worrying about what causes it. Think of it as the "what" rather than the "why" of motion. Before we can understand forces and energy (coming in later chapters), we need a precise language to describe how objects move through space and time. This chapter focuses on the simplest case: motion along a straight line, also called one-dimensional motion or linear motion.</p>
+<p>The concepts you'll master here form the foundation for all motion analysis in physics. Whether you're calculating the stopping distance of a car, predicting where a baseball will land, or analyzing the motion of a roller coaster, you'll use the principles introduced in this chapter. Let's start by understanding what we mean when we say something has moved.</p>
+<h2 id="distance-and-displacement-two-ways-to-describe-motion">Distance and Displacement: Two Ways to Describe Motion</h2>
+<p>When you walk to school, you could describe your trip in two different ways. You might say, "I walked 2 kilometers," which tells someone how far you traveled. Or you might say, "School is 1.5 kilometers northeast of my house," which tells both how far and in what direction. These two descriptions represent fundamentally different concepts: distance and displacement.</p>
+<p><strong>Distance</strong> is the total length of the path traveled, regardless of direction. It's a scalar quantity, meaning it has magnitude (size) but no direction. If you walk around a 400-meter track and return to where you started, you've traveled a distance of 400 meters even though you end up at your starting point.</p>
+<p><strong>Displacement</strong>, on the other hand, is a vector quantity that describes the straight-line distance and direction from your starting position to your ending position. Using the track example, if you complete one lap, your displacement is zero. You haven't moved from your starting point, even though you traveled 400 meters.</p>
+<p>Here's a comparison of these two concepts:</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Distance</th>
+<th>Displacement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Type</td>
+<td>Scalar (magnitude only)</td>
+<td>Vector (magnitude and direction)</td>
+</tr>
+<tr>
+<td>Symbol</td>
+<td>d</td>
+<td>Δx (or Δs)</td>
+</tr>
+<tr>
+<td>Units</td>
+<td>meters (m)</td>
+<td>meters (m)</td>
+</tr>
+<tr>
+<td>Path dependent?</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Can be zero?</td>
+<td>Only if no motion</td>
+<td>Yes, if start = end position</td>
+</tr>
+<tr>
+<td>Can be negative?</td>
+<td>No</td>
+<td>Yes (indicates direction)</td>
+</tr>
+</tbody></table>
+<p>The Greek letter delta (Δ) means "change in," so <span class="arithmatex">$\Delta x$</span> represents the change in position. Mathematically, displacement is calculated as:</p>
+<div class="arithmatex">$$\Delta x = x_{\text{final}} - x_{\text{initial}}$$</div>
+<p>where <span class="arithmatex">$x_{\text{final}}$</span> is your ending position and <span class="arithmatex">$x_{\text{initial}}$</span> is your starting position.</p>
+<h4 id="diagram-distance-vs-displacement-interactive-visualization">Diagram: Distance vs Displacement Interactive Visualization</h4>
+<p>Consider this example: You walk 3 blocks east, then 4 blocks north. Your distance traveled is 7 blocks (3 + 4). However, your displacement is 5 blocks at an angle. Using the Pythagorean theorem: √(3² + 4²) = 5 blocks. The direction would be northeast, specifically at an angle of arctan(4/3) ≈ 53° north of east.</p>
+<h2 id="speed-and-velocity-describing-how-fast">Speed and Velocity: Describing How Fast</h2>
+<p>Now that we can describe where something moves, let's describe how fast it moves. Just as we have two ways to describe position change, we have two ways to describe how quickly that change happens: speed and velocity.</p>
+<p><strong>Speed</strong> tells us how fast an object is moving but doesn't specify direction. It's the rate at which distance is covered over time. When your car's speedometer reads 60 km/h, that's speed. It doesn't tell you whether you're going north, south, or in circles.</p>
+<p><strong>Average speed</strong> is calculated as:</p>
+<div class="arithmatex">$$\text{Average speed} = \frac{\text{Total distance}}{\text{Total time}}$$</div>
+<p><strong>Velocity</strong>, like displacement, includes direction. It's the rate of change of position (displacement) with respect to time. Velocity is a vector quantity that tells both how fast and in which direction an object is moving.</p>
+<p><strong>Average velocity</strong> is calculated as:</p>
+<div class="arithmatex">$$\text{Average velocity} = \frac{\text{Displacement}}{\text{Time interval}}$$</div>
+<p>or mathematically: <span class="arithmatex">$v_{\text{avg}} = \frac{\Delta x}{\Delta t}$</span></p>
+<p>where <span class="arithmatex">$\Delta t$</span> represents the change in time.</p>
+<p>The distinction between speed and velocity becomes important when direction changes. Imagine you drive around a circular track at a constant speed of 100 km/h. Your speed remains 100 km/h throughout, but your velocity constantly changes because your direction changes. At each moment, your velocity vector points in a different direction.</p>
+<p>Here are some key points about speed and velocity:</p>
+<ul>
+<li>Speed is always positive or zero</li>
+<li>Velocity can be positive, negative, or zero</li>
+<li>Negative velocity indicates motion in the negative direction (typically left or down)</li>
+<li>Average speed ≥ average velocity magnitude (distance ≥ displacement magnitude)</li>
+<li>Units for both: meters per second (m/s), kilometers per hour (km/h), miles per hour (mph)</li>
+</ul>
+<p><strong>Example Problem:</strong> You drive to a store 15 km away in 20 minutes, shop for 10 minutes, then drive home in 25 minutes. Calculate your average speed and average velocity for the entire trip.</p>
+<p><strong>Solution:</strong></p>
+<ul>
+<li><p>Total distance = 15 km (to store) + 15 km (back home) = 30 km</p>
+</li>
+<li><p>Total time = 20 min + 10 min + 25 min = 55 min = 0.917 hours</p>
+</li>
+<li><p>Average speed = 30 km / 0.917 hours ≈ 32.7 km/h</p>
+</li>
+<li><p>Displacement = 0 km (you ended where you started)</p>
+</li>
+<li><p>Average velocity = 0 km / 0.917 hours = 0 km/h</p>
+</li>
+</ul>
+<p>This example illustrates an important principle: you can have a high average speed but zero average velocity if you return to your starting point.</p>
+<h2 id="instantaneous-velocity-motion-at-a-single-moment">Instantaneous Velocity: Motion at a Single Moment</h2>
+<p>Average velocity tells us about motion over a time interval, but what about velocity at a specific instant? When you glance at your car's speedometer, you're reading instantaneous speed, your speed at that exact moment, not averaged over your trip.</p>
+<p><strong>Instantaneous velocity</strong> is the velocity of an object at a specific moment in time. Conceptually, it's the average velocity over an infinitesimally small time interval. Mathematically, if you've taken calculus, instantaneous velocity is the derivative of position with respect to time: <span class="arithmatex">$v = \frac{dx}{dt}$</span>.</p>
+<p>For those without calculus background, think of it this way: to find instantaneous velocity at time t, calculate the average velocity over a very small time interval centered on t. The smaller the time interval, the closer you get to the true instantaneous velocity. It's like taking a snapshot of motion, freezing time and asking "how fast and in what direction right now?"</p>
+<p>On a position-time graph (which we'll explore in detail later), the instantaneous velocity at any point is the slope of the tangent line to the curve at that point. A steeper slope indicates higher velocity. We can determine several things from the slope:</p>
+<ul>
+<li>Positive slope → positive velocity → moving in positive direction</li>
+<li>Negative slope → negative velocity → moving in negative direction</li>
+<li>Zero slope → zero velocity → momentarily at rest</li>
+<li>Steeper slope → greater speed</li>
+</ul>
+<p>In everyday conversation, when people say "velocity" or "speed," they usually mean instantaneous velocity or speed unless they specify otherwise. From now on in this course, when we use the term "velocity" without qualification, we typically mean instantaneous velocity.</p>
+<h4 id="diagram-velocity-vs-speed-comparison-table">Diagram: Velocity vs Speed Comparison Table</h4>
+<h2 id="acceleration-the-rate-of-change-of-velocity">Acceleration: The Rate of Change of Velocity</h2>
+<p>So far, we've described position (where something is) and velocity (how fast and in what direction it's moving). But motion isn't always constant, cars speed up and slow down, balls thrown upward slow as they rise, then speed up as they fall. <strong>Acceleration</strong> describes how velocity changes over time.</p>
+<p>Acceleration is the rate of change of velocity with respect to time. Like velocity, acceleration is a vector quantity. It has both magnitude and direction. The average acceleration is calculated as:</p>
+<div class="arithmatex">$$a_{\text{avg}} = \frac{\Delta v}{\Delta t} = \frac{v_{\text{final}} - v_{\text{initial}}}{t_{\text{final}} - t_{\text{initial}}}$$</div>
+<p><strong>Instantaneous acceleration</strong> is the acceleration at a specific moment, which is the derivative of velocity with respect to time (or the second derivative of position): <span class="arithmatex">$a = \frac{dv}{dt} = \frac{d^2x}{dt^2}$</span>.</p>
+<p>The SI unit for acceleration is meters per second squared (m/s²), which can be read as "meters per second, per second." This unit tells us how much the velocity changes (in m/s) each second. For example, an acceleration of 5 m/s² means the velocity increases by 5 m/s every second.</p>
+<p>Here's a crucial point that often confuses students: <strong>acceleration can be positive or negative, regardless of whether the object is speeding up or slowing down</strong>. The sign of acceleration tells you its direction, not whether the object is gaining or losing speed. Let's clarify:</p>
+<ul>
+<li><strong>Positive acceleration</strong> means acceleration in the positive direction (usually right or up)</li>
+<li><strong>Negative acceleration</strong> means acceleration in the negative direction (usually left or down)</li>
+</ul>
+<p>Whether an object speeds up or slows down depends on the relationship between velocity and acceleration:</p>
+<table>
+<thead>
+<tr>
+<th>Velocity Direction</th>
+<th>Acceleration Direction</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Positive (+)</td>
+<td>Positive (+)</td>
+<td>Speeding up</td>
+</tr>
+<tr>
+<td>Positive (+)</td>
+<td>Negative (-)</td>
+<td>Slowing down</td>
+</tr>
+<tr>
+<td>Negative (-)</td>
+<td>Positive (+)</td>
+<td>Slowing down (becoming less negative)</td>
+</tr>
+<tr>
+<td>Negative (-)</td>
+<td>Negative (-)</td>
+<td>Speeding up (becoming more negative)</td>
+</tr>
+<tr>
+<td>Zero (0)</td>
+<td>Positive (+) or (-)</td>
+<td>Starting to move</td>
+</tr>
+</tbody></table>
+<p>The term <strong>deceleration</strong> is sometimes used to describe slowing down, but it's not a technical physics term. In physics, we simply say an object has acceleration opposite to its velocity direction.</p>
+<p><strong>Example:</strong> A car traveling at 20 m/s to the right (positive direction) applies brakes and comes to a stop in 4 seconds. Calculate the acceleration.</p>
+<p><strong>Solution:</strong></p>
+<ul>
+<li><span class="arithmatex">$v_{\text{initial}} = +20$</span> m/s</li>
+<li><span class="arithmatex">$v_{\text{final}} = 0$</span> m/s</li>
+<li><span class="arithmatex">$\Delta t = 4$</span> s</li>
+<li><span class="arithmatex">$a = \frac{0 - 20}{4} = -5$</span> m/s²</li>
+</ul>
+<p>The acceleration is <span class="arithmatex">$-5$</span> m/s², meaning the car accelerates in the negative direction (opposite its motion), causing it to slow down. Each second, the velocity decreases by 5 m/s: 20 m/s → 15 m/s → 10 m/s → 5 m/s → 0 m/s.</p>
+<h2 id="types-of-linear-motion">Types of Linear Motion</h2>
+<p>Now that we've defined the fundamental quantities, position, velocity, and acceleration, let's examine different categories of one-dimensional motion. Understanding these categories will help you quickly identify which equations and analysis techniques to apply.</p>
+<p><strong>Linear motion</strong> (also called rectilinear motion) is motion along a straight line. This is the simplest type of motion to analyze because we only need to track one spatial dimension. All motion can be described using just one coordinate axis, with positive and negative values indicating direction. Examples include a train on a straight track, an elevator moving up and down, or a ball rolling across a flat floor.</p>
+<p>Within linear motion, we can identify two important special cases based on acceleration:</p>
+<h3 id="uniform-motion">Uniform Motion</h3>
+<p><strong>Uniform motion</strong> (also called constant velocity motion) occurs when an object moves at a constant velocity, meaning both constant speed and constant direction. In uniform motion:</p>
+<ul>
+<li>Velocity is constant (v = constant)</li>
+<li>Acceleration is zero (a = 0)</li>
+<li>The object covers equal distances in equal time intervals</li>
+<li>Position changes linearly with time</li>
+</ul>
+<p>Examples of uniform motion include:</p>
+<ul>
+<li>A car on cruise control on a straight highway</li>
+<li>A hockey puck sliding on frictionless ice</li>
+<li>A satellite in orbit (though the orbit is circular, each small segment approximates uniform motion)</li>
+</ul>
+<p>The equation describing uniform motion is simple:</p>
+<div class="arithmatex">$$x = x_0 + vt$$</div>
+<p>where <span class="arithmatex">$x_0$</span> is the initial position, <span class="arithmatex">$v$</span> is the constant velocity, and <span class="arithmatex">$t$</span> is time.</p>
+<h3 id="uniformly-accelerated-motion">Uniformly Accelerated Motion</h3>
+<p><strong>Uniformly accelerated motion</strong> (also called constant acceleration motion) occurs when an object's velocity changes at a constant rate. In this type of motion:</p>
+<ul>
+<li>Acceleration is constant (a = constant)</li>
+<li>Velocity changes linearly with time</li>
+<li>Position changes quadratically with time</li>
+<li>The relationship between distance and time follows a parabolic curve</li>
+</ul>
+<p>Examples of uniformly accelerated motion include:</p>
+<ul>
+<li>A ball in free fall (ignoring air resistance)</li>
+<li>A car accelerating from a stoplight at constant throttle</li>
+<li>An airplane taking off down a runway</li>
+<li>An object sliding down a frictionless inclined plane</li>
+</ul>
+<p>This is one of the most important types of motion to master because many real-world situations approximate constant acceleration, and the mathematics remains manageable. When acceleration is constant, we can use a set of powerful equations called the kinematic equations (which we'll derive shortly).</p>
+<h4 id="diagram-comparison-of-uniform-vs-uniformly-accelerated-motion">Diagram: Comparison of Uniform vs Uniformly Accelerated Motion</h4>
+<p>Beyond these two special cases, motion can have changing acceleration, but such motion is more complex and typically requires calculus to analyze. For this course, we'll focus primarily on uniform motion and uniformly accelerated motion, as they cover the vast majority of introductory physics problems.</p>
+<h2 id="position-time-graphs-visualizing-motion">Position-Time Graphs: Visualizing Motion</h2>
+<p>Graphs are incredibly powerful tools for understanding motion. Rather than just analyzing numbers, graphs let you see patterns, compare different motions, and extract information visually. Let's start with the most fundamental graph: <strong>position vs. time</strong> (or x-t graph).</p>
+<p>A position-time graph shows how an object's position changes as time progresses. Time is always plotted on the horizontal axis (x-axis), and position is plotted on the vertical axis (y-axis). Each point on the graph represents where the object is at a specific time.</p>
+<p>What can we learn from a position-time graph?</p>
+<p><strong>1. The slope tells us velocity</strong></p>
+<p>The slope of a position-time graph at any point equals the velocity at that moment. Mathematically, slope = Δx/Δt = velocity. This makes intuitive sense: a steep slope means position changes rapidly (high velocity), while a gentle slope means position changes slowly (low velocity).</p>
+<ul>
+<li>Positive slope → positive velocity → moving in positive direction</li>
+<li>Negative slope → negative velocity → moving in negative direction</li>
+<li>Zero slope (horizontal line) → zero velocity → at rest</li>
+<li>Constant slope (straight line) → constant velocity → uniform motion</li>
+<li>Changing slope (curved line) → changing velocity → acceleration present</li>
+</ul>
+<p><strong>2. The steepness indicates speed</strong></p>
+<p>The steeper the graph, the faster the object is moving. An extremely steep line means the object is moving very quickly; a nearly horizontal line means the object is barely moving.</p>
+<p><strong>3. The shape reveals the type of motion</strong></p>
+<ul>
+<li>Straight line → constant velocity (uniform motion)</li>
+<li>Parabolic curve → constant acceleration (uniformly accelerated motion)</li>
+<li>More complex curves → changing acceleration</li>
+</ul>
+<p><strong>4. Horizontal sections mean stationary</strong></p>
+<p>When the graph is perfectly horizontal, position isn't changing. The object is at rest during that time interval.</p>
+<p>Let's examine some example scenarios:</p>
+<h4 id="diagram-position-time-graph-interactive-analyzer">Diagram: Position-Time Graph Interactive Analyzer</h4>
+<p><strong>Critical insight:</strong> Never confuse the path of the graph with the physical path of the object! A position-time graph does not show the trajectory or shape of the motion path. It's not a picture of where the object went in space. Rather, it's an abstract representation showing how one quantity (position) changes with respect to another (time). An object moving in a straight line can produce a curved position-time graph if its velocity is changing.</p>
+<h2 id="velocity-time-graphs-a-different-perspective">Velocity-Time Graphs: A Different Perspective</h2>
+<p>While position-time graphs show where an object is, <strong>velocity-time graphs</strong> (v-t graphs) show how fast and in what direction it's moving. Time is still on the horizontal axis, but now velocity is on the vertical axis.</p>
+<p>Velocity-time graphs reveal different information than position-time graphs:</p>
+<p><strong>1. The height indicates velocity</strong></p>
+<p>Simply read off the graph: at any time, the y-value tells you the velocity at that moment. Above the time axis means positive velocity (moving in positive direction); below means negative velocity (moving in negative direction).</p>
+<p><strong>2. The slope tells us acceleration</strong></p>
+<p>Just as the slope of an x-t graph gives velocity, the slope of a v-t graph gives acceleration. Mathematically, slope = Δv/Δt = acceleration.</p>
+<ul>
+<li>Positive slope → positive acceleration → velocity increasing in positive direction</li>
+<li>Negative slope → negative acceleration → velocity becoming more negative or less positive</li>
+<li>Zero slope (horizontal line) → zero acceleration → constant velocity</li>
+<li>Constant slope (straight line) → constant acceleration → uniformly accelerated motion</li>
+</ul>
+<p><strong>3. The area under the curve gives displacement</strong></p>
+<p>This is one of the most useful features of velocity-time graphs. The area between the curve and the time axis represents displacement during that time interval. To find displacement:</p>
+<ul>
+<li>Calculate the area under the curve (use geometric formulas for simple shapes)</li>
+<li>Area above the time axis is positive displacement</li>
+<li>Area below the time axis is negative displacement</li>
+<li>Net displacement = positive area - negative area</li>
+</ul>
+<p>For a rectangle (constant velocity): Area = base × height = Δt × v = displacement</p>
+<p>For a triangle (constant acceleration from rest): Area = ½ × base × height = ½ × Δt × v_final = displacement</p>
+<p><strong>4. Crossing the time axis means changing direction</strong></p>
+<p>When a v-t graph crosses the time axis (velocity goes from positive to negative or vice versa), the object changes direction. At the moment of crossing, velocity is zero. The object is momentarily at rest before reversing direction.</p>
+<p>Let's connect v-t graphs to x-t graphs with an example:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Uniform Motion</th>
+<th>Uniformly Accelerated Motion</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>v-t graph shape</td>
+<td>Horizontal line</td>
+<td>Straight sloped line</td>
+</tr>
+<tr>
+<td>Slope of v-t graph</td>
+<td>Zero (no acceleration)</td>
+<td>Constant (constant acceleration)</td>
+</tr>
+<tr>
+<td>Area under v-t graph</td>
+<td>Rectangle</td>
+<td>Triangle or trapezoid</td>
+</tr>
+<tr>
+<td>Corresponding x-t graph</td>
+<td>Straight line</td>
+<td>Parabola</td>
+</tr>
+</tbody></table>
+<p><strong>Example:</strong> A car accelerates from rest at 2 m/s² for 5 seconds. Draw the velocity-time graph and find the displacement.</p>
+<p><strong>Solution:</strong>
+The v-t graph is a straight line starting at the origin (v = 0 at t = 0) with slope = 2 m/s². After 5 seconds, v = 0 + (2)(5) = 10 m/s. The graph is a triangle with base = 5 s and height = 10 m/s.</p>
+<p>Displacement = Area of triangle = ½ × base × height = ½ × 5 s × 10 m/s = 25 m</p>
+<h2 id="acceleration-time-graphs-completing-the-picture">Acceleration-Time Graphs: Completing the Picture</h2>
+<p>The third type of motion graph is the <strong>acceleration-time graph</strong> (a-t graph), which shows how acceleration changes over time. While less commonly used than x-t and v-t graphs, a-t graphs complete our graphical toolkit for analyzing motion.</p>
+<p><strong>Key features of acceleration-time graphs:</strong></p>
+<p><strong>1. The height indicates acceleration</strong></p>
+<p>Read the value directly from the graph at any time. Positive values mean acceleration in the positive direction; negative values mean acceleration in the negative direction.</p>
+<p><strong>2. The area under the curve gives change in velocity</strong></p>
+<p>Just as area under a v-t graph gives displacement, area under an a-t graph gives the change in velocity (Δv) during that time interval.</p>
+<p><strong>3. Horizontal lines mean constant acceleration</strong></p>
+<p>Since we focus primarily on uniformly accelerated motion in this course, most a-t graphs you'll encounter will be horizontal lines. A horizontal line at a = 0 represents uniform motion (constant velocity, zero acceleration).</p>
+<p><strong>4. The slope would indicate rate of change of acceleration</strong></p>
+<p>Though we rarely analyze this in introductory physics, the slope of an a-t graph represents how quickly acceleration itself is changing. Sometimes called "jerk" in technical contexts.</p>
+<p>Let's see how all three graph types connect:</p>
+<h4 id="diagram-three-graph-motion-analyzer-connecting-x-t-v-t-and-a-t-graphs">Diagram: Three-Graph Motion Analyzer: Connecting x-t, v-t, and a-t Graphs</h4>
+<p><strong>Summary of Graph Relationships:</strong></p>
+<table>
+<thead>
+<tr>
+<th>To find...</th>
+<th>Look at...</th>
+<th>How...</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Velocity from x-t</td>
+<td>Slope of position-time graph</td>
+<td>v = Δx/Δt</td>
+</tr>
+<tr>
+<td>Acceleration from v-t</td>
+<td>Slope of velocity-time graph</td>
+<td>a = Δv/Δt</td>
+</tr>
+<tr>
+<td>Displacement from v-t</td>
+<td>Area under velocity-time curve</td>
+<td>Δx = area</td>
+</tr>
+<tr>
+<td>Velocity change from a-t</td>
+<td>Area under acceleration-time curve</td>
+<td>Δv = area</td>
+</tr>
+<tr>
+<td>Position-time shape from v-t</td>
+<td>Integration concept</td>
+<td>Straight v → parabolic x</td>
+</tr>
+<tr>
+<td>Velocity-time shape from a-t</td>
+<td>Integration concept</td>
+<td>Straight a → linear v</td>
+</tr>
+</tbody></table>
+<p>These relationships become even more powerful when you learn calculus: velocity is the derivative of position (v = dx/dt), and acceleration is the derivative of velocity (a = dv/dt). Conversely, position is the integral of velocity, and velocity is the integral of acceleration. Even without calculus, you can use these graphical relationships to analyze complex motion scenarios.</p>
+<h2 id="the-kinematic-equations-mathematical-tools-for-uniformly-accelerated-motion">The Kinematic Equations: Mathematical Tools for Uniformly Accelerated Motion</h2>
+<p>While graphs provide visual insight into motion, equations let us calculate precise numerical answers. For <strong>uniformly accelerated motion</strong> (constant acceleration), we can derive a set of powerful equations called the <strong>kinematic equations</strong> or <strong>equations of motion</strong>. These four equations relate five kinematic variables:</p>
+<ul>
+<li><strong>x₀</strong> = initial position</li>
+<li><strong>x</strong> = final position (sometimes written as x_f)</li>
+<li><strong>v₀</strong> = initial velocity</li>
+<li><strong>v</strong> = final velocity (sometimes written as v_f)</li>
+<li><strong>a</strong> = acceleration (constant)</li>
+<li><strong>t</strong> = time elapsed</li>
+</ul>
+<p>Here are the four kinematic equations:</p>
+<p><strong>1.</strong> <span class="arithmatex">$v = v_0 + at$</span></p>
+<ul>
+<li>Relates: velocity, initial velocity, acceleration, time</li>
+<li>Missing: position</li>
+<li>Use when: You know acceleration and want to find velocity at a certain time</li>
+</ul>
+<p><strong>2.</strong> <span class="arithmatex">$x = x_0 + v_0 t + \frac{1}{2}at^2$</span></p>
+<ul>
+<li>Relates: position, initial position, initial velocity, acceleration, time</li>
+<li>Missing: final velocity</li>
+<li>Use when: You want to find position at a certain time</li>
+</ul>
+<p><strong>3.</strong> <span class="arithmatex">$v^2 = v_0^2 + 2a(x - x_0)$</span></p>
+<ul>
+<li>Relates: velocities, acceleration, displacement</li>
+<li>Missing: time</li>
+<li>Use when: Time is unknown or irrelevant</li>
+</ul>
+<p><strong>4.</strong> <span class="arithmatex">$x = x_0 + \frac{1}{2}(v_0 + v)t$</span></p>
+<ul>
+<li>Relates: positions, velocities, time</li>
+<li>Missing: acceleration</li>
+<li>Use when: You know both velocities and want position or time</li>
+</ul>
+<p><strong>Important notes:</strong></p>
+<ul>
+<li>These equations ONLY apply when acceleration is constant</li>
+<li>Position (x) and displacement (Δx = x - x₀) are related but different, pay attention to which the problem asks for</li>
+<li>All quantities are signed (positive or negative), direction matters!</li>
+<li>When starting from rest, v₀ = 0, which simplifies several equations</li>
+<li>When ending at rest, v = 0</li>
+</ul>
+<p><strong>Problem-solving strategy:</strong></p>
+<ol>
+<li><strong>Identify what you know:</strong> List all given quantities with units and signs</li>
+<li><strong>Identify what you need:</strong> What is the problem asking for?</li>
+<li><strong>Choose an equation:</strong> Select the kinematic equation that contains what you know and what you need</li>
+<li><strong>Solve algebraically:</strong> Rearrange the equation before plugging in numbers</li>
+<li><strong>Substitute and calculate:</strong> Insert values with units</li>
+<li><strong>Check your answer:</strong> Does the sign make sense? Is the magnitude reasonable?</li>
+</ol>
+<p>Let's work through some examples:</p>
+<p><strong>Example 1:</strong> A car accelerates from rest at 3.0 m/s² for 5.0 seconds. How fast is it going, and how far has it traveled?</p>
+<p><strong>Solution:</strong></p>
+<p>Given: <span class="arithmatex">$v_0 = 0$</span> m/s, <span class="arithmatex">$a = 3.0$</span> m/s², <span class="arithmatex">$t = 5.0$</span> s, <span class="arithmatex">$x_0 = 0$</span> m (assume starting at origin)</p>
+<p>Find: <span class="arithmatex">$v$</span> and <span class="arithmatex">$x$</span></p>
+<p>For velocity, use equation 1:</p>
+<div class="arithmatex">$$v = v_0 + at = 0 + (3.0)(5.0) = 15 \text{ m/s}$$</div>
+<p>For position, use equation 2:</p>
+<div class="arithmatex">$$x = x_0 + v_0 t + \frac{1}{2}at^2 = 0 + 0 + \frac{1}{2}(3.0)(5.0)^2 = \frac{1}{2}(3.0)(25) = 37.5 \text{ m}$$</div>
+<p><strong>Example 2:</strong> A plane needs to reach 80 m/s to take off and has a runway 1200 m long. What minimum acceleration is required?</p>
+<p><strong>Solution:</strong></p>
+<p>Given: <span class="arithmatex">$v_0 = 0$</span> m/s, <span class="arithmatex">$v = 80$</span> m/s, <span class="arithmatex">$x - x_0 = 1200$</span> m</p>
+<p>Find: <span class="arithmatex">$a$</span></p>
+<p>Note: Time is not given and not asked for, so use equation 3</p>
+<p></p><div class="arithmatex">$$v^2 = v_0^2 + 2a(x - x_0)$$</div>
+<div class="arithmatex">$$(80)^2 = 0^2 + 2a(1200)$$</div>
+<div class="arithmatex">$$6400 = 2400a$$</div>
+<div class="arithmatex">$$a = \frac{6400}{2400} = 2.67 \text{ m/s}^2$$</div><p></p>
+<p><strong>Example 3:</strong> A ball rolling at 5.0 m/s slows down at -0.50 m/s² until it stops. How long does this take, and how far does it roll?</p>
+<p><strong>Solution:</strong></p>
+<p>Given: <span class="arithmatex">$v_0 = 5.0$</span> m/s, <span class="arithmatex">$v = 0$</span> m/s (comes to rest), <span class="arithmatex">$a = -0.50$</span> m/s²</p>
+<p>Find: <span class="arithmatex">$t$</span> and <span class="arithmatex">$x - x_0$</span></p>
+<p>For time, use equation 1:</p>
+<p></p><div class="arithmatex">$$v = v_0 + at$$</div>
+<div class="arithmatex">$$0 = 5.0 + (-0.50)t$$</div>
+<div class="arithmatex">$$0.50t = 5.0$$</div>
+<div class="arithmatex">$$t = 10 \text{ s}$$</div><p></p>
+<p>For displacement, use equation 3:</p>
+<p></p><div class="arithmatex">$$v^2 = v_0^2 + 2a(x - x_0)$$</div>
+<div class="arithmatex">$$0^2 = (5.0)^2 + 2(-0.50)(x - x_0)$$</div>
+<div class="arithmatex">$$0 = 25 - 1.0(x - x_0)$$</div>
+<div class="arithmatex">$$x - x_0 = 25 \text{ m}$$</div><p></p>
+<p>The kinematic equations are tools you'll use throughout your physics education and beyond. Mastering them now will make dynamics, projectile motion, and many other topics much easier to understand.</p>
+<h4 id="diagram-kinematic-equation-selector-tool">Diagram: Kinematic Equation Selector Tool</h4>
+<h2 id="special-case-free-fall">Special Case: Free Fall</h2>
+<p>One of the most important examples of uniformly accelerated motion is <strong>free fall</strong>, the motion of an object falling under the influence of gravity alone, with no air resistance. Near Earth's surface, all objects fall with the same constant acceleration, called the <strong>acceleration due to gravity</strong>:</p>
+<div class="arithmatex">$$g = 9.8 \text{ m/s}^2$$</div>
+<p>(or approximately 10 m/s² for quick estimates)</p>
+<p>This acceleration always points downward, toward the center of the Earth. When setting up free fall problems, we need to establish a coordinate system. Two common choices are:</p>
+<ul>
+<li><strong>Positive upward, negative downward:</strong> With this choice, <span class="arithmatex">$g = -9.8$</span> m/s² (negative because it points down)</li>
+<li><strong>Positive downward, negative upward:</strong> With this choice, <span class="arithmatex">$g = +9.8$</span> m/s² (positive because it points down)</li>
+</ul>
+<p>Most physics courses use the first convention (positive upward), which we'll adopt here. This means <span class="arithmatex">$a = -9.8$</span> m/s² for all free fall problems.</p>
+<p>Key insights about free fall:</p>
+<ul>
+<li>Objects fall at the same rate regardless of mass (in the absence of air resistance)</li>
+<li>An object thrown upward has the same acceleration as one thrown downward: -9.8 m/s²</li>
+<li>At the highest point of its trajectory, an object's velocity is zero, but its acceleration is still -9.8 m/s²</li>
+<li>The time to rise to maximum height equals the time to fall back down</li>
+<li>An object returns to its launch height with the same speed it had when launched (but opposite direction)</li>
+</ul>
+<p><strong>Example:</strong> You throw a ball upward at 15 m/s from the ground. How high does it go, and when does it return to your hand?</p>
+<p><strong>Solution:</strong></p>
+<p>Given: <span class="arithmatex">$v_0 = +15$</span> m/s (upward), <span class="arithmatex">$a = -9.8$</span> m/s², <span class="arithmatex">$x_0 = 0$</span> m</p>
+<p>At maximum height: <span class="arithmatex">$v = 0$</span> m/s (momentarily stops before falling)</p>
+<p>Find maximum height using equation 3:</p>
+<p></p><div class="arithmatex">$$v^2 = v_0^2 + 2a(x - x_0)$$</div>
+<div class="arithmatex">$$0^2 = (15)^2 + 2(-9.8)(x - 0)$$</div>
+<div class="arithmatex">$$0 = 225 - 19.6x$$</div>
+<div class="arithmatex">$$x = \frac{225}{19.6} \approx 11.5 \text{ m}$$</div><p></p>
+<p>Find time to return using equation 2 with <span class="arithmatex">$x = 0$</span> (back to starting position):</p>
+<p></p><div class="arithmatex">$$x = x_0 + v_0 t + \frac{1}{2}at^2$$</div>
+<div class="arithmatex">$$0 = 0 + 15t + \frac{1}{2}(-9.8)t^2$$</div>
+<div class="arithmatex">$$0 = 15t - 4.9t^2$$</div>
+<div class="arithmatex">$$0 = t(15 - 4.9t)$$</div><p></p>
+<p>This gives <span class="arithmatex">$t = 0$</span> (initial throw) or <span class="arithmatex">$t = \frac{15}{4.9} \approx 3.06$</span> s (return to hand)</p>
+<p>Free fall problems directly apply the kinematic equations with a = -9.8 m/s², making them excellent practice for mastering these concepts.</p>
+<h2 id="putting-it-all-together-problem-solving-framework">Putting It All Together: Problem-Solving Framework</h2>
+<p>You've now learned the fundamental concepts, graphical representations, and mathematical equations for one-dimensional motion. Let's consolidate this knowledge with a systematic problem-solving approach you can apply to any kinematics problem:</p>
+<p><strong>Step 1: Visualize</strong></p>
+<ul>
+<li>Sketch the situation</li>
+<li>Draw a coordinate system (choose positive direction)</li>
+<li>Mark initial and final positions</li>
+<li>Indicate velocities and acceleration with arrows</li>
+</ul>
+<p><strong>Step 2: List Known Information</strong></p>
+<ul>
+<li>Write down all given quantities with proper signs</li>
+<li>Identify the variable you're solving for</li>
+<li>Note any implied information (e.g., "from rest" means v₀ = 0)</li>
+</ul>
+<p><strong>Step 3: Choose Your Tool</strong></p>
+<ul>
+<li>Equation: Select appropriate kinematic equation</li>
+<li>Graph: Construct relevant graph and extract information</li>
+<li>Combination: Use graphs to find quantities, then equations to solve</li>
+</ul>
+<p><strong>Step 4: Solve</strong></p>
+<ul>
+<li>Manipulate equations algebraically before substituting numbers</li>
+<li>Include units in all calculations</li>
+<li>Keep track of significant figures</li>
+</ul>
+<p><strong>Step 5: Check</strong></p>
+<ul>
+<li>Does the sign make sense for the direction?</li>
+<li>Is the magnitude reasonable?</li>
+<li>Do units work out correctly?</li>
+<li>Can you verify using an alternative method (e.g., graph vs. equation)?</li>
+</ul>
+<p><strong>Common pitfalls to avoid:</strong></p>
+<ul>
+<li>Confusing speed with velocity (forgetting about direction)</li>
+<li>Using kinematic equations when acceleration isn't constant</li>
+<li>Mixing up displacement and distance</li>
+<li>Forgetting that acceleration can be negative</li>
+<li>Assuming negative acceleration always means slowing down</li>
+<li>Thinking graphs show the physical path of motion</li>
+</ul>
+<p>Let's apply this framework to a comprehensive problem:</p>
+<p><strong>Challenge Problem:</strong> A motorcycle is stopped at a traffic light. When the light turns green, it accelerates at 4.0 m/s² for 6.0 seconds, then continues at constant velocity. A car, traveling at a steady 20 m/s, passes the motorcycle just as the light turns green. (a) How far does the motorcycle travel while accelerating? (b) When and where does the motorcycle catch up to the car? (c) How fast is the motorcycle going when it catches the car?</p>
+<p><strong>Solution:</strong></p>
+<p><em>Visualize:</em> Two objects, both moving in the positive direction. Motorcycle starts from rest and accelerates, then coasts. Car moves at constant velocity throughout.</p>
+<p><em>Phase 1: Motorcycle acceleration (0 to 6 s)</em></p>
+<p>For motorcycle:</p>
+<ul>
+<li>v₀ = 0 m/s, a = 4.0 m/s², t = 6.0 s</li>
+<li>Find distance: x = x₀ + v₀t + ½at² = 0 + 0 + ½(4.0)(6.0)² = 72 m</li>
+<li>Find velocity after 6 s: v = v₀ + at = 0 + (4.0)(6.0) = 24 m/s</li>
+</ul>
+<p>For car:</p>
+<ul>
+<li>Constant velocity: v = 20 m/s</li>
+<li>Distance in 6 s: x = vt = (20)(6.0) = 120 m</li>
+</ul>
+<p><em>Answer to (a):</em> The motorcycle travels 72 m while accelerating.</p>
+<p>After 6 seconds, the car is ahead by 120 - 72 = 48 m.</p>
+<p><em>Phase 2: Both at constant velocity</em></p>
+<p>Now the motorcycle travels at 24 m/s and the car at 20 m/s. The motorcycle is closing the gap at 4 m/s. To close a 48 m gap:</p>
+<p>Time needed: t = 48 m ÷ 4 m/s = 12 s</p>
+<p>Total time from start: 6 + 12 = 18 s</p>
+<p>Distance from start: For motorcycle: 72 m (phase 1) + (24 m/s)(12 s) = 72 + 288 = 360 m
+Verify with car: (20 m/s)(18 s) = 360 m ✓</p>
+<p><em>Answer to (b):</em> The motorcycle catches the car at t = 18 s, at position x = 360 m from the traffic light.</p>
+<p><em>Answer to (c):</em> The motorcycle is traveling at 24 m/s when it catches the car.</p>
+<p>This multi-phase problem demonstrates how real-world situations often combine different types of motion, requiring you to break them into segments and apply concepts systematically.</p>
+<h2 id="chapter-summary-and-key-takeaways">Chapter Summary and Key Takeaways</h2>
+<p>Congratulations! You've completed your introduction to kinematics and one-dimensional motion. Let's recap the essential concepts:</p>
+<p><strong>Fundamental Quantities:</strong></p>
+<ul>
+<li><strong>Distance:</strong> Total path length (scalar)</li>
+<li><strong>Displacement:</strong> Straight-line change in position (vector)</li>
+<li><strong>Speed:</strong> Rate of distance change (scalar)</li>
+<li><strong>Velocity:</strong> Rate of displacement change (vector)</li>
+<li><strong>Acceleration:</strong> Rate of velocity change (vector)</li>
+</ul>
+<p><strong>Types of Motion:</strong></p>
+<ul>
+<li><strong>Uniform motion:</strong> Constant velocity, zero acceleration</li>
+<li><strong>Uniformly accelerated motion:</strong> Constant acceleration, changing velocity</li>
+</ul>
+<p><strong>Graphical Analysis:</strong></p>
+<ul>
+<li><strong>Position-time graphs:</strong> Slope = velocity; curve shape indicates acceleration</li>
+<li><strong>Velocity-time graphs:</strong> Slope = acceleration; area = displacement</li>
+<li><strong>Acceleration-time graphs:</strong> Area = velocity change</li>
+</ul>
+<p><strong>Mathematical Tools:</strong></p>
+<p>The four kinematic equations for constant acceleration:</p>
+<ol>
+<li><span class="arithmatex">$v = v_0 + at$</span></li>
+<li><span class="arithmatex">$x = x_0 + v_0 t + \frac{1}{2}at^2$</span></li>
+<li><span class="arithmatex">$v^2 = v_0^2 + 2a(x - x_0)$</span></li>
+<li><span class="arithmatex">$x = x_0 + \frac{1}{2}(v_0 + v)t$</span></li>
+</ol>
+<p><strong>Problem-Solving Strategy:</strong></p>
+<ol>
+<li>Visualize and sketch</li>
+<li>List known information</li>
+<li>Choose appropriate tool (equation or graph)</li>
+<li>Solve with attention to signs and units</li>
+<li>Check answer for reasonableness</li>
+</ol>
+<p>These concepts form the foundation for everything that follows in mechanics. In the next chapter, we'll explore what causes motion, forces and Newton's Laws of Dynamics. You'll see that understanding kinematics (the "what" of motion) is essential before tackling dynamics (the "why" of motion).</p>
+<p>Keep practicing with various problems, pay careful attention to signs and directions, and remember: motion is all around you. Every car, ball, and person is a living physics problem. The more you observe and analyze real motion, the more intuitive these concepts will become.</p>
+<h2 id="practice-problems">Practice Problems</h2>
+<p>Test your understanding with these problems (answers and detailed solutions would typically be provided in a separate section):</p>
+<p><strong>Basic Level:</strong></p>
+<ol>
+<li><p>A runner completes a 400 m lap in 60 s. Calculate (a) average speed and (b) average velocity.</p>
+</li>
+<li><p>A car's velocity increases from 10 m/s to 30 m/s in 4 seconds. Calculate the acceleration.</p>
+</li>
+<li><p>Sketch position-time graphs for: (a) an object at rest, (b) an object moving at constant positive velocity, (c) an object moving at constant negative velocity.</p>
+</li>
+</ol>
+<p><strong>Intermediate Level:</strong></p>
+<ol start="4">
+<li><p>A ball is thrown upward at 20 m/s. Calculate (a) maximum height reached, (b) time in the air, (c) velocity when it returns to the thrower's hand.</p>
+</li>
+<li><p>From a velocity-time graph showing v = 10 m/s from t = 0 to t = 3 s, then v decreases linearly to 0 m/s at t = 7 s, calculate the total displacement.</p>
+</li>
+<li><p>A train accelerates at 0.5 m/s² from rest. How long until it reaches 25 m/s, and how far does it travel in that time?</p>
+</li>
+</ol>
+<p><strong>Advanced Level:</strong></p>
+<ol start="7">
+<li><p>Two cars are 100 m apart. Car A accelerates from rest at 2 m/s². Car B, initially ahead, travels at constant 15 m/s. When and where does Car A catch Car B?</p>
+</li>
+<li><p>On a position-time graph, a curve passes through (0 s, 0 m), (2 s, 8 m), and (4 s, 32 m). Determine the type of motion and calculate the acceleration.</p>
+</li>
+<li><p>A rocket accelerates vertically from rest at 20 m/s² for 3 seconds, then shuts off its engines. Calculate (a) maximum height, (b) total time in air, (c) velocity when it hits the ground.</p>
+</li>
+</ol>
+<p>These problems will help solidify your understanding of motion in one dimension. Work through them systematically, use the problem-solving framework, and check your work carefully. Kinematics is a skill that improves with practice!</p>
+</article>
+      </main>
+      <aside class="toc" aria-label="Table of contents"></aside>
+    </div>
+    <footer class="site-footer"></footer>
+    <script src="../../assets/js/site.js"></script>
+  </body>
+</html>

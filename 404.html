@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e2a43" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found | Physics Foundations</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --navy: #0e2a43;
+        --paper: #f6f4ef;
+        --ink: #1c2430;
+        --muted: #5e6a75;
+        --brass: #f2c14e;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          1rem/1.6 system-ui,
+          -apple-system,
+          "Segoe UI",
+          sans-serif;
+      }
+      .site-header,
+      .site-footer,
+      main {
+        width: min(100% - 3rem, 70rem);
+        margin-inline: auto;
+      }
+      .site-header {
+        padding-block: 1.4rem;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.75rem;
+        color: var(--navy);
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .brand-mark {
+        width: 2.4rem;
+        height: 2.4rem;
+        display: grid;
+        place-items: center;
+        border-radius: 0.6rem;
+        background: var(--navy);
+      }
+      .brand-mark svg {
+        width: 1.5rem;
+        height: 1.5rem;
+      }
+      main {
+        flex: 1;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.9fr);
+        align-items: center;
+        gap: clamp(2rem, 6vw, 6rem);
+        padding-block: 3rem 5rem;
+      }
+      .eyebrow {
+        margin: 0 0 1rem;
+        color: #725b19;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      h1 {
+        max-width: 13ch;
+        margin: 0;
+        color: var(--navy);
+        font-size: clamp(2.5rem, 5vw, 4.4rem);
+        line-height: 1.08;
+        letter-spacing: -0.04em;
+      }
+      .description {
+        max-width: 38rem;
+        margin: 1.4rem 0 2rem;
+        color: var(--muted);
+        font-size: 1.1rem;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+      .actions a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 2.9rem;
+        padding: 0.65rem 1.15rem;
+        border: 1px solid var(--navy);
+        border-radius: 0.55rem;
+        color: var(--navy);
+        font-weight: 650;
+        text-decoration: none;
+        transition:
+          background-color 0.15s ease,
+          color 0.15s ease;
+      }
+      .actions a:hover {
+        background: #e8e6df;
+      }
+      .actions .primary {
+        background: var(--navy);
+        color: white;
+      }
+      .actions .primary:hover {
+        background: #20445f;
+      }
+      a:focus-visible {
+        outline: 3px solid var(--brass);
+        outline-offset: 3px;
+      }
+      .visual {
+        position: relative;
+        min-height: 23rem;
+        overflow: hidden;
+        display: grid;
+        place-items: center;
+        border: 1px solid #e7e1d5;
+        border-radius: 1.4rem;
+        background: radial-gradient(circle at 50% 44%, #fffdf8 0, #f4eedf 72%);
+      }
+      .visual::before {
+        content: "";
+        position: absolute;
+        width: 17rem;
+        height: 17rem;
+        border-radius: 50%;
+        background: #f9e9bc;
+        opacity: 0.55;
+      }
+      .visual-inner {
+        position: relative;
+        width: min(82%, 22rem);
+        text-align: center;
+      }
+      .error-code {
+        color: var(--navy);
+        font-size: clamp(5.5rem, 13vw, 9rem);
+        font-weight: 800;
+        line-height: 1;
+        letter-spacing: -0.09em;
+      }
+      .visual svg {
+        display: block;
+        width: 100%;
+        margin-top: 0.7rem;
+      }
+      .site-footer {
+        padding-block: 1.3rem 2rem;
+        border-top: 1px solid #ded8cc;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+      @media (max-width: 47rem) {
+        main {
+          grid-template-columns: 1fr;
+          gap: 2.4rem;
+          padding-block: 2.5rem 4rem;
+        }
+        .visual {
+          min-height: 17rem;
+          order: -1;
+        }
+        .visual-inner {
+          width: min(75%, 17rem);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .actions a {
+          transition: none;
+        }
+      }
+    </style>
+    <script>
+      (function () {
+        var project = "/physics-foundations/";
+        var base = location.pathname.startsWith(project) ? project : "/";
+        var route = location.pathname
+          .slice(base.length)
+          .replace(/index\.html$/, "");
+        // Addresses from earlier versions of the site that now live elsewhere.
+        var moved = {
+          "about/": "pages/about.html",
+          "contact/": "pages/contact.html",
+          "references/": "pages/references.html",
+          "course-description/": "pages/about.html",
+          "pages/course-description/": "pages/about.html",
+          "faq/": "pages/about.html",
+          "pages/faq/": "pages/about.html",
+          "feedback/": "pages/contact.html",
+          "pages/feedback/": "pages/contact.html",
+          "pages/": "pages/about.html",
+          "search/": "pages/search.html",
+          "pages/about/": "pages/about.html",
+          "pages/contact/": "pages/contact.html",
+          "pages/references/": "pages/references.html",
+          "pages/search/": "pages/search.html",
+          "learning-graph/": "index.html",
+          "sims/": "index.html",
+          "sims/graph-viewer/": "index.html",
+        };
+        if (route && !route.endsWith("/")) route += "/";
+        if (route in moved) {
+          location.replace(base + moved[route] + location.hash);
+          return;
+        }
+        var chapters = [
+          "01-scientific-foundations",
+          "02-motion-one-dimension",
+          "03-motion-two-dimensions",
+          "04-forces-newtons-laws",
+          "05-applications-newtons-laws",
+          "06-work-energy-power",
+          "07-momentum-collisions",
+          "08-rotational-motion",
+          "09-oscillations",
+          "10-waves-sound",
+          "11-light-optics",
+          "12-electric-charge-fields",
+          "13-electric-circuits",
+        ];
+        var oldQuiz = chapters.some(function (chapter) {
+          return route === "chapters/" + chapter + "/quiz/";
+        });
+        if (oldQuiz) {
+          location.replace(
+            base + route.replace(/quiz\/$/, "quiz.html") + location.hash,
+          );
+          return;
+        }
+        var oldPage =
+          route === "chapters/" ||
+          chapters.some(function (chapter) {
+            return route === "chapters/" + chapter + "/";
+          });
+        if (oldPage) {
+          location.replace(base + route + "index.html" + location.hash);
+          return;
+        }
+        document.addEventListener("DOMContentLoaded", function () {
+          document.querySelectorAll("[data-home]").forEach(function (link) {
+            link.href = base;
+          });
+          document.querySelector("[data-chapters]").href =
+            base + "chapters/index.html";
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" data-home href="/" aria-label="Physics Foundations home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2v10" stroke="#f6f4ef" stroke-width="2" />
+            <circle cx="12" cy="16" r="3" fill="#f2c14e" />
+            <path
+              d="M4 22h16"
+              stroke="#f6f4ef"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </span>
+        Physics Foundations
+      </a>
+    </header>
+    <main>
+      <div class="copy">
+        <p class="eyebrow">Page not found · 404</p>
+        <h1>Let’s find your way back.</h1>
+        <p class="description">
+          This page may have moved, or the address may be incomplete. You can
+          return to the course or choose a chapter to continue learning.
+        </p>
+        <nav class="actions" aria-label="Where to go next">
+          <a class="primary" data-home href="/">Go to home</a>
+          <a data-chapters href="/chapters/index.html">Browse chapters</a>
+        </nav>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="visual-inner">
+          <div class="error-code">404</div>
+          <svg viewBox="0 0 350 80" fill="none">
+            <path
+              d="M4 54h58c27 0 31-36 58-36s31 36 58 36 31-36 58-36 31 36 58 36h52"
+              stroke="#0e2a43"
+              stroke-width="5"
+              stroke-linecap="round"
+            />
+            <circle
+              cx="294"
+              cy="54"
+              r="10"
+              fill="#f2c14e"
+              stroke="#0e2a43"
+              stroke-width="3"
+            />
+          </svg>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      Physics Foundations · A Bridge to Engineering and Science
+    </footer>
+  </body>
+</html>

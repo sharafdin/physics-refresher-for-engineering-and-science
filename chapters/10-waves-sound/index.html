@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Waves and Sound - Physics Foundations</title>
+    <meta name="author" content="Sharafdin Yusuf" />
+    <meta name="theme-color" content="#0e2a43" />
+    <link rel="icon" href="../../assets/img/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../../assets/img/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" />
+    <link rel="manifest" href="../../assets/img/site.webmanifest" />
+    <link rel="stylesheet" href="../../assets/css/site.css" />
+  </head>
+  <body data-root="../../" data-source="chapters/10-waves-sound/index.html">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="topbar"></header>
+    <div class="shell">
+      <nav class="sidenav" aria-label="Chapters"></nav>
+      <main id="content">
+<article class="md-content__inner"><h1 class="page-title" id="waves-and-sound">Waves and Sound</h1><h2 id="summary">Summary</h2>
+<p>This chapter explores mechanical waves, disturbances that propagate through a medium, transferring energy without transferring matter. You'll distinguish between transverse waves (where particles oscillate perpendicular to wave motion) and longitudinal waves (where particles oscillate parallel to wave motion), and characterize waves using wavelength, frequency, period, and wave speed. Wave interference creates constructive and destructive patterns explained by the superposition principle, and reflection leads to standing waves with nodes and antinodes. Waves also exhibit refraction (bending when changing media) and diffraction (spreading around obstacles). The Doppler effect describes frequency shifts for moving sources or observers. Sound waves exemplify all these principles, with additional properties including intensity measured in decibels, pitch related to frequency, and phenomena like beats, harmonics, and acoustic resonance that shape the music and sounds around us.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<p>This chapter covers the following 30 concepts:</p>
+<ol>
+<li>Mechanical Waves</li>
+<li>Transverse Waves</li>
+<li>Longitudinal Waves</li>
+<li>Wave Properties</li>
+<li>Wavelength</li>
+<li>Wave Frequency</li>
+<li>Wave Period</li>
+<li>Wave Speed</li>
+<li>Wave Interference</li>
+<li>Constructive Interference</li>
+<li>Destructive Interference</li>
+<li>Superposition Principle</li>
+<li>Standing Waves</li>
+<li>Nodes and Antinodes</li>
+<li>Wave Reflection</li>
+<li>Wave Refraction</li>
+<li>Wave Diffraction</li>
+<li>Doppler Effect</li>
+<li>Shock Waves</li>
+<li>Sound Waves</li>
+<li>Speed of Sound</li>
+<li>Sound Intensity</li>
+<li>Decibel Scale</li>
+<li>Pitch</li>
+<li>Loudness</li>
+<li>Ultrasound</li>
+<li>Infrasound</li>
+<li>Beats</li>
+<li>Harmonics</li>
+<li>Acoustic Resonance</li>
+</ol>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>This chapter builds on concepts from:</p>
+<ul>
+<li><a href="../01-scientific-foundations/index.html">Chapter 1: Scientific Foundations and Mathematical Tools</a></li>
+<li><a href="../02-motion-one-dimension/index.html">Chapter 2: Motion in One Dimension</a></li>
+<li><a href="../03-motion-two-dimensions/index.html">Chapter 3: Motion in Two Dimensions</a></li>
+<li><a href="../06-work-energy-power/index.html">Chapter 6: Work, Energy, and Power</a></li>
+<li><a href="../09-oscillations/index.html">Chapter 9: Oscillations and Periodic Motion</a></li>
+</ul>
+<hr>
+<h2 id="introduction-to-waves">Introduction to Waves</h2>
+<p>Have you ever watched ripples spread across a pond after tossing in a pebble? Or felt the bass thump of music resonate in your chest at a concert? These experiences reveal one of nature's most fundamental phenomena: waves. Waves are the universe's way of transmitting energy from one place to another without permanently moving matter along with it. From the sound waves that let you hear your favorite song to the seismic waves that shake the earth during an earthquake, waves are everywhere in our physical world.</p>
+<p>In this chapter, we'll explore mechanical waves, disturbances that travel through a medium, carrying energy but not matter. We'll discover how waves can be characterized by their wavelength, frequency, and speed, and how they interact through interference to create complex patterns. You'll learn why some sounds are higher-pitched than others, why ambulance sirens change pitch as they pass you, and how musical instruments create the rich harmonies that make music beautiful.</p>
+<h2 id="what-are-mechanical-waves">What Are Mechanical Waves?</h2>
+<p><strong>Mechanical waves</strong> are disturbances that propagate through a material medium, transferring energy from one location to another without permanently transporting the medium itself. Unlike electromagnetic waves (such as light) that can travel through a vacuum, mechanical waves require a substance, solid, liquid, or gas, to carry them forward.</p>
+<p>Think of doing "the wave" at a sports stadium. Each person stands up and sits down in sequence, creating a moving pattern around the arena. The people themselves don't travel around the stadium; they simply move up and down in place. Yet the wave pattern moves through the crowd, transferring the energy of motion from section to section. This is exactly how mechanical waves work in physical media.</p>
+<p>Common examples of mechanical waves include:</p>
+<ul>
+<li>Water waves on the ocean surface</li>
+<li>Sound waves traveling through air</li>
+<li>Seismic waves propagating through the Earth</li>
+<li>Waves on a stretched string or rope</li>
+<li>Pressure waves in fluids</li>
+</ul>
+<p>The key characteristics that all mechanical waves share are:</p>
+<ol>
+<li>They require a medium to travel through</li>
+<li>They transport energy without permanently transporting matter</li>
+<li>They involve the oscillation or vibration of particles in the medium</li>
+<li>Their speed depends on the properties of the medium</li>
+</ol>
+<h2 id="types-of-mechanical-waves-transverse-and-longitudinal">Types of Mechanical Waves: Transverse and Longitudinal</h2>
+<p>Mechanical waves come in two fundamental varieties, distinguished by how particles in the medium move relative to the direction of wave propagation.</p>
+<h3 id="transverse-waves">Transverse Waves</h3>
+<p>In <strong>transverse waves</strong>, particles of the medium oscillate perpendicular (at right angles) to the direction the wave travels. Imagine shaking one end of a rope up and down while your friend holds the other end. The wave pulse travels horizontally along the rope, but each point on the rope moves vertically up and down.</p>
+<p>Key features of transverse waves:</p>
+<ul>
+<li>Particle motion is perpendicular to wave direction</li>
+<li>Can be visualized as having "peaks" (crests) and "valleys" (troughs)</li>
+<li>Typically travel through solids (which resist shear forces)</li>
+<li>Examples: waves on strings, water surface waves, electromagnetic waves</li>
+</ul>
+<h3 id="longitudinal-waves">Longitudinal Waves</h3>
+<p>In <strong>longitudinal waves</strong>, particles oscillate parallel to (in the same direction as) the wave travels. Sound waves are the most familiar example. When a speaker cone pushes forward, it compresses the air molecules in front of it; when it pulls back, it creates a region of lower pressure (rarefaction). These compressions and rarefactions travel through the air as a longitudinal wave.</p>
+<p>Key features of longitudinal waves:</p>
+<ul>
+<li>Particle motion is parallel to wave direction</li>
+<li>Consist of alternating compressions (high pressure) and rarefactions (low pressure)</li>
+<li>Can travel through solids, liquids, and gases</li>
+<li>Examples: sound waves, seismic P-waves, compression waves in springs</li>
+</ul>
+<h3 id="comparing-transverse-and-longitudinal-waves">Comparing Transverse and Longitudinal Waves</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Transverse Waves</th>
+<th>Longitudinal Waves</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Particle motion</td>
+<td>Perpendicular to wave direction</td>
+<td>Parallel to wave direction</td>
+</tr>
+<tr>
+<td>Can travel through solids</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Can travel through liquids</td>
+<td>Surface waves only</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Can travel through gases</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Visual pattern</td>
+<td>Crests and troughs</td>
+<td>Compressions and rarefactions</td>
+</tr>
+<tr>
+<td>Examples</td>
+<td>String waves, EM waves</td>
+<td>Sound waves, seismic P-waves</td>
+</tr>
+</tbody></table>
+<h2 id="wave-properties-the-language-of-waves">Wave Properties: The Language of Waves</h2>
+<p>To describe and analyze waves quantitatively, physicists have developed a precise vocabulary of wave properties. Understanding these properties allows us to predict wave behavior and compare different types of waves.</p>
+<h3 id="wavelength">Wavelength (λ)</h3>
+<p><strong>Wavelength</strong> is the spatial distance between consecutive corresponding points on a wave, for example, from one crest to the next crest, or from one compression to the next compression. Wavelength is typically represented by the Greek letter lambda (λ) and measured in meters.</p>
+<p>For transverse waves, wavelength is easy to visualize as the distance from peak to peak. For longitudinal waves, wavelength represents the distance from one compression center to the next compression center.</p>
+<h3 id="wave-frequency-f">Wave Frequency (f)</h3>
+<p><strong>Wave frequency</strong> is the number of complete wave cycles that pass a fixed point per unit time. Frequency is measured in hertz (Hz), where 1 Hz = 1 cycle per second. A wave with a frequency of 440 Hz completes 440 full oscillations every second.</p>
+<p>Frequency is closely related to the energy carried by a wave: higher frequency waves carry more energy than lower frequency waves of the same amplitude.</p>
+<h3 id="wave-period-t">Wave Period (T)</h3>
+<p><strong>Wave period</strong> is the time required for one complete wave cycle to pass a fixed point. Period is measured in seconds and is the reciprocal of frequency:</p>
+<div class="arithmatex">$$T = \frac{1}{f}$$</div>
+<p>For example, a wave with a frequency of 2 Hz has a period of 0.5 seconds. During each 0.5-second interval, one complete wave cycle passes by.</p>
+<h3 id="wave-speed-v">Wave Speed (v)</h3>
+<p><strong>Wave speed</strong> is the distance a wave travels per unit time. Wave speed depends on the properties of the medium, not on the frequency or amplitude of the wave itself.</p>
+<p>The fundamental relationship connecting wave speed, frequency, and wavelength is:</p>
+<div class="arithmatex">$$v = f\lambda$$</div>
+<p>This equation tells us that wave speed equals frequency times wavelength. If you know any two of these quantities, you can calculate the third.</p>
+<p>Key insight: In a given medium, wave speed is constant. This means that if frequency increases, wavelength must decrease proportionally, and vice versa.</p>
+<h3 id="amplitude">Amplitude</h3>
+<p><strong>Amplitude</strong> is the maximum displacement of a particle from its equilibrium (rest) position. For a transverse wave, amplitude is the height of the crest above (or depth of the trough below) the equilibrium line. For a longitudinal wave, amplitude relates to how much particles are compressed or spread apart.</p>
+<p>Amplitude determines the energy and intensity of a wave: larger amplitude means more energy. However, amplitude does not affect wave speed or frequency in most cases.</p>
+<h3 id="wave-property-summary">Wave Property Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Symbol</th>
+<th>SI Unit</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Wavelength</td>
+<td>λ</td>
+<td>meters (m)</td>
+<td>Distance between consecutive corresponding points</td>
+</tr>
+<tr>
+<td>Frequency</td>
+<td>f</td>
+<td>hertz (Hz)</td>
+<td>Number of cycles per second</td>
+</tr>
+<tr>
+<td>Period</td>
+<td>T</td>
+<td>seconds (s)</td>
+<td>Time for one complete cycle</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>v</td>
+<td>meters/second (m/s)</td>
+<td>Distance traveled per unit time</td>
+</tr>
+<tr>
+<td>Amplitude</td>
+<td>A</td>
+<td>meters (m)</td>
+<td>Maximum displacement from equilibrium</td>
+</tr>
+</tbody></table>
+<h2 id="wave-behavior-interference-and-superposition">Wave Behavior: Interference and Superposition</h2>
+<p>When waves encounter each other, they don't collide like solid objects. Instead, they pass through one another while temporarily combining their effects. This remarkable behavior is described by the superposition principle.</p>
+<h3 id="the-superposition-principle">The Superposition Principle</h3>
+<p>The <strong>superposition principle</strong> states that when two or more waves overlap in the same region of space, the resulting displacement at any point is the sum of the displacements that each individual wave would cause at that point.</p>
+<p>Mathematically, if wave 1 causes a displacement <span class="arithmatex">$y_1$</span> and wave 2 causes a displacement <span class="arithmatex">$y_2$</span> at a given point, the total displacement is:</p>
+<div class="arithmatex">$$y_{total} = y_1 + y_2$$</div>
+<p>This principle applies regardless of the amplitude, frequency, or direction of the individual waves. After the waves pass through each other, they continue on unchanged, as if they had never met.</p>
+<h3 id="constructive-interference">Constructive Interference</h3>
+<p><strong>Constructive interference</strong> occurs when two waves combine to produce a displacement larger than either wave alone. This happens when the waves are "in phase", meaning their crests align with crests and troughs align with troughs.</p>
+<p>When two identical waves experience perfect constructive interference, the resulting amplitude is twice the amplitude of either individual wave. Since wave energy is proportional to amplitude squared, the energy at that point becomes four times larger.</p>
+<p>Examples of constructive interference:</p>
+<ul>
+<li>Two speakers playing the same frequency in phase create loud spots</li>
+<li>Water waves from two sources creating larger peaks where they meet</li>
+<li>Light waves combining to create bright fringes in interference patterns</li>
+</ul>
+<h3 id="destructive-interference">Destructive Interference</h3>
+<p><strong>Destructive interference</strong> occurs when two waves combine to produce a displacement smaller than at least one of the individual waves. This happens when waves are "out of phase", meaning crests align with troughs.</p>
+<p>When two identical waves experience perfect destructive interference (180 degrees out of phase), they cancel each other completely, resulting in zero displacement. This phenomenon is the basis for noise-canceling headphones.</p>
+<p>Examples of destructive interference:</p>
+<ul>
+<li>Two speakers playing the same frequency out of phase create quiet spots</li>
+<li>Water waves from two sources canceling in certain regions</li>
+<li>Light waves combining to create dark fringes in interference patterns</li>
+</ul>
+<h3 id="wave-interference">Wave Interference</h3>
+<p><strong>Wave interference</strong> is the general term for the interaction of waves through the superposition principle. Interference can be constructive, destructive, or anything in between, depending on the relative phase of the combining waves.</p>
+<h3 id="standing-waves">Standing Waves</h3>
+<p><strong>Standing waves</strong> are a special interference pattern that occurs when two waves of the same frequency and amplitude travel in opposite directions through the same medium. Unlike traveling waves that move through space, standing waves appear to vibrate in place, with certain points (nodes) that never move and other points (antinodes) that oscillate with maximum amplitude.</p>
+<p>Standing waves commonly occur in:</p>
+<ul>
+<li>Vibrating strings (guitar, violin, piano)</li>
+<li>Air columns in wind instruments (flute, organ pipe)</li>
+<li>Resonating cavities (drums, bells)</li>
+<li>Microwave ovens (why food has hot and cold spots)</li>
+</ul>
+<h3 id="nodes-and-antinodes">Nodes and Antinodes</h3>
+<p>In a standing wave pattern:</p>
+<ul>
+<li><strong>Nodes</strong> are points that remain stationary. They experience no displacement at any time</li>
+<li><strong>Antinodes</strong> are points that oscillate with maximum amplitude, midway between nodes</li>
+</ul>
+<p>For a standing wave on a string of length L with both ends fixed:</p>
+<ul>
+<li>Nodes occur at both ends and at regular intervals</li>
+<li>The simplest standing wave pattern (fundamental frequency) has nodes only at the ends and one antinode in the middle</li>
+<li>Higher harmonics have additional nodes and antinodes</li>
+</ul>
+<p>The distance between consecutive nodes (or consecutive antinodes) is half a wavelength: <span class="arithmatex">$\frac{\lambda}{2}$</span></p>
+<h2 id="wave-behavior-reflection-refraction-and-diffraction">Wave Behavior: Reflection, Refraction, and Diffraction</h2>
+<p>Waves interact not only with each other but also with boundaries and obstacles in their environment. Three fundamental behaviors, reflection, refraction, and diffraction, govern how waves respond to these interactions.</p>
+<h3 id="wave-reflection">Wave Reflection</h3>
+<p><strong>Wave reflection</strong> occurs when a wave encounters a boundary or obstacle and bounces back. The angle at which the wave reflects depends on the angle at which it approaches, following the law of reflection: the angle of incidence equals the angle of reflection.</p>
+<p>Reflection behavior depends on the boundary type:</p>
+<ul>
+<li><strong>Fixed boundary</strong>: The reflected wave is inverted (flipped upside down)</li>
+<li><strong>Free boundary</strong>: The reflected wave has the same orientation</li>
+<li><strong>Partial reflection</strong>: Some wave energy reflects while some transmits through</li>
+</ul>
+<p>Reflection is responsible for:</p>
+<ul>
+<li>Echoes (sound reflecting off walls or mountains)</li>
+<li>Standing waves (waves reflecting between two boundaries)</li>
+<li>Sonar and radar detection systems</li>
+<li>Musical instrument acoustics</li>
+</ul>
+<h3 id="wave-refraction">Wave Refraction</h3>
+<p><strong>Wave refraction</strong> is the bending of a wave as it passes from one medium into another with a different wave speed. When a wave enters a medium where it travels faster, it bends away from the normal (perpendicular) line; when it enters a slower medium, it bends toward the normal.</p>
+<p>Refraction occurs because different parts of the wavefront enter the new medium at different times, causing the wave direction to change. The wavelength changes when the wave speed changes, but the frequency remains constant.</p>
+<p>Examples of refraction:</p>
+<ul>
+<li>Sound waves bending as they travel through air layers of different temperatures</li>
+<li>Water waves slowing and bending as they approach a shallow beach</li>
+<li>Seismic waves bending as they travel through Earth's layers of varying density</li>
+</ul>
+<h3 id="wave-diffraction">Wave Diffraction</h3>
+<p><strong>Wave diffraction</strong> is the spreading of waves around obstacles or through openings. When a wave encounters an obstacle or aperture comparable in size to its wavelength, it bends around the edges and spreads into the region behind the obstacle.</p>
+<p>Key principles of diffraction:</p>
+<ul>
+<li>Smaller openings produce more spreading</li>
+<li>Longer wavelengths diffract more than shorter wavelengths</li>
+<li>Diffraction is most noticeable when opening size ≈ wavelength</li>
+</ul>
+<p>Examples of diffraction:</p>
+<ul>
+<li>Sound waves bending around corners (why you can hear someone talking around a corner)</li>
+<li>Water waves spreading after passing through a harbor opening</li>
+<li>Light waves spreading through small apertures, creating diffraction patterns</li>
+</ul>
+<h4 id="diagram-wave-behavior-comparison-infographic">Diagram: Wave Behavior Comparison Infographic</h4>
+<h2 id="the-doppler-effect-and-shock-waves">The Doppler Effect and Shock Waves</h2>
+<p>When a wave source or observer is in motion, the perceived frequency of the wave changes. This phenomenon, called the Doppler effect, explains why an ambulance siren sounds different as it approaches and then recedes from you.</p>
+<h3 id="the-doppler-effect">The Doppler Effect</h3>
+<p>The <strong>Doppler effect</strong> is the change in observed frequency (and wavelength) of a wave when there is relative motion between the source and the observer. The effect occurs for all types of waves, but we most commonly notice it with sound.</p>
+<p>When the source moves toward the observer:</p>
+<ul>
+<li>Wavefronts bunch together (shorter wavelength)</li>
+<li>Observed frequency increases (higher pitch)</li>
+<li>This is called a "blue shift" for light waves</li>
+</ul>
+<p>When the source moves away from the observer:</p>
+<ul>
+<li>Wavefronts spread apart (longer wavelength)</li>
+<li>Observed frequency decreases (lower pitch)</li>
+<li>This is called a "red shift" for light waves</li>
+</ul>
+<p>The Doppler effect can be quantified using these equations:</p>
+<p>For a moving source:
+</p><div class="arithmatex">$$f' = f \left(\frac{v}{v \pm v_s}\right)$$</div><p></p>
+<p>Where:</p>
+<ul>
+<li>f' is the observed frequency</li>
+<li>f is the source frequency</li>
+<li>v is the wave speed in the medium</li>
+<li>v_s is the source speed</li>
+<li>Use minus sign when source approaches, plus sign when source recedes</li>
+</ul>
+<p>For a moving observer:
+</p><div class="arithmatex">$$f' = f \left(\frac{v \pm v_o}{v}\right)$$</div><p></p>
+<p>Where v_o is the observer speed (plus sign when approaching, minus sign when receding).</p>
+<h3 id="applications-of-the-doppler-effect">Applications of the Doppler Effect</h3>
+<p>The Doppler effect has numerous practical applications:</p>
+<ul>
+<li><strong>Police radar guns</strong>: Measure the frequency shift of reflected radio waves to determine vehicle speed</li>
+<li><strong>Medical ultrasound</strong>: Doppler ultrasound detects blood flow by measuring frequency shifts</li>
+<li><strong>Astronomy</strong>: Red shift of starlight indicates galaxies are moving away from us, supporting the Big Bang theory</li>
+<li><strong>Weather radar</strong>: Doppler radar detects precipitation motion to predict severe weather</li>
+<li><strong>Aviation</strong>: Helps determine aircraft velocity relative to air traffic control</li>
+</ul>
+<h3 id="shock-waves">Shock Waves</h3>
+<p><strong>Shock waves</strong> are a dramatic consequence of the Doppler effect when a source moves faster than the wave speed in the medium. When an aircraft exceeds the speed of sound (called supersonic flight), it outruns its own sound waves, creating a cone-shaped wavefront called a shock wave.</p>
+<p>As the shock wave passes an observer on the ground, they hear a sonic boom, a loud explosive sound created by the sudden pressure change. The sonic boom is not a single event; the aircraft continuously generates the shock wave as long as it flies supersonically, but a ground observer hears it only when the cone sweeps past their location.</p>
+<p>Key characteristics of shock waves:</p>
+<ul>
+<li>Occur when source speed &gt; wave speed (Mach number &gt; 1)</li>
+<li>Form a cone with half-angle: <span class="arithmatex">$\sin(\theta) = \frac{v}{v_s}$</span></li>
+<li>Contain very high energy and pressure</li>
+<li>Create loud sounds (sonic booms) or destructive forces</li>
+</ul>
+<p>Examples of shock waves:</p>
+<ul>
+<li>Supersonic aircraft creating sonic booms</li>
+<li>Bullets traveling faster than sound (crack sound)</li>
+<li>Whips cracking (tip exceeds sound speed)</li>
+<li>Meteor entries (producing meteor sounds)</li>
+</ul>
+<h2 id="sound-waves-mechanical-waves-through-air">Sound Waves: Mechanical Waves Through Air</h2>
+<p>Sound is one of the most important types of mechanical waves in our daily lives. Every conversation, every piece of music, every notification alert from your phone. All are carried to your ears by sound waves traveling through air.</p>
+<p><strong>Sound waves</strong> are longitudinal mechanical waves that propagate through a medium by means of compressions and rarefactions of particles. In air, these pressure variations travel outward from a vibrating source, such as a speaker cone, vocal cords, or vibrating string.</p>
+<p>Key characteristics of sound waves:</p>
+<ul>
+<li>Longitudinal waves (particle motion parallel to wave direction)</li>
+<li>Require a medium (cannot travel through vacuum)</li>
+<li>Typical frequency range for human hearing: 20 Hz to 20,000 Hz</li>
+<li>Travel at different speeds in different media</li>
+<li>Carry energy that can do work (making your eardrum vibrate)</li>
+</ul>
+<h3 id="speed-of-sound">Speed of Sound</h3>
+<p>The <strong>speed of sound</strong> is the rate at which sound waves propagate through a medium. This speed depends on the properties of the medium. Specifically, on how easily particles can transmit vibrations to their neighbors.</p>
+<p>General trends for sound speed:</p>
+<ul>
+<li><strong>Solids</strong>: Fastest (typically 3000-6000 m/s) because particles are tightly packed</li>
+<li><strong>Liquids</strong>: Moderate (typically 1000-1500 m/s)</li>
+<li><strong>Gases</strong>: Slowest (typically 300-400 m/s) because particles are far apart</li>
+</ul>
+<p>The speed of sound in air at 20°C (room temperature) is approximately <strong>343 m/s</strong> (about 767 mph or 1,235 km/h). This speed increases with temperature because warmer air molecules move faster and transmit vibrations more quickly.</p>
+<p>Temperature dependence in air:
+</p><div class="arithmatex">$$v = 331 + 0.6T$$</div><p></p>
+<p>Where v is in m/s and T is temperature in degrees Celsius.</p>
+<table>
+<thead>
+<tr>
+<th>Medium</th>
+<th>Speed of Sound (m/s)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Air (0°C)</td>
+<td>331</td>
+</tr>
+<tr>
+<td>Air (20°C)</td>
+<td>343</td>
+</tr>
+<tr>
+<td>Water (25°C)</td>
+<td>1,480</td>
+</tr>
+<tr>
+<td>Steel</td>
+<td>5,960</td>
+</tr>
+<tr>
+<td>Aluminum</td>
+<td>6,420</td>
+</tr>
+<tr>
+<td>Concrete</td>
+<td>3,100</td>
+</tr>
+</tbody></table>
+<h3 id="sound-intensity-and-the-decibel-scale">Sound Intensity and the Decibel Scale</h3>
+<p><strong>Sound intensity</strong> is the power carried by sound waves per unit area. It measures the rate at which sound energy flows through a surface and is expressed in watts per square meter (W/m²).</p>
+<p>Intensity follows an inverse square law: as you move away from a point source, intensity decreases with the square of the distance:</p>
+<div class="arithmatex">$$I = \frac{P}{4\pi r^2}$$</div>
+<p>Where P is the power of the source and r is the distance from the source.</p>
+<p>However, our ears perceive sound intensity logarithmically, not linearly. A sound that is 10 times more intense doesn't sound "10 times louder" to us. It sounds only about twice as loud. To match human perception, we use the <strong>decibel scale</strong>.</p>
+<p>The <strong>decibel (dB) scale</strong> is a logarithmic scale for measuring sound intensity level:</p>
+<div class="arithmatex">$$\beta = 10 \log_{10}\left(\frac{I}{I_0}\right)$$</div>
+<p>Where:</p>
+<ul>
+<li>β is the sound level in decibels</li>
+<li>I is the sound intensity</li>
+<li>I₀ = 10⁻¹² W/m² is the threshold of hearing (quietest sound a human can hear)</li>
+</ul>
+<p>Key points about the decibel scale:</p>
+<ul>
+<li>It is logarithmic: adding 10 dB means multiplying intensity by 10</li>
+<li>0 dB is the threshold of hearing (not silence, but the quietest audible sound)</li>
+<li>Normal conversation is about 60 dB</li>
+<li>Prolonged exposure above 85 dB can cause hearing damage</li>
+<li>120 dB is the threshold of pain</li>
+<li>Every increase of 3 dB represents a doubling of intensity</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Sound Source</th>
+<th>Intensity (W/m²)</th>
+<th>Level (dB)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Threshold of hearing</td>
+<td>10⁻¹²</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Whisper</td>
+<td>10⁻¹⁰</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Normal conversation</td>
+<td>10⁻⁶</td>
+<td>60</td>
+</tr>
+<tr>
+<td>Busy traffic</td>
+<td>10⁻⁵</td>
+<td>70</td>
+</tr>
+<tr>
+<td>Vacuum cleaner</td>
+<td>10⁻⁴</td>
+<td>80</td>
+</tr>
+<tr>
+<td>Lawnmower</td>
+<td>10⁻³</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Rock concert</td>
+<td>10⁻¹</td>
+<td>110</td>
+</tr>
+<tr>
+<td>Threshold of pain</td>
+<td>1</td>
+<td>120</td>
+</tr>
+<tr>
+<td>Jet engine (nearby)</td>
+<td>10²</td>
+<td>140</td>
+</tr>
+</tbody></table>
+<h3 id="pitch-and-frequency">Pitch and Frequency</h3>
+<p><strong>Pitch</strong> is the perceived highness or lowness of a sound, and it is directly related to the frequency of the sound wave. Higher frequency waves are perceived as higher pitch sounds; lower frequency waves produce lower pitch sounds.</p>
+<p>The human ear can typically detect frequencies from about 20 Hz to 20,000 Hz (20 kHz), though this range decreases with age. Frequencies below 20 Hz are called <strong>infrasound</strong>, and frequencies above 20,000 Hz are called <strong>ultrasound</strong>.</p>
+<p>Musical notes have specific frequencies:</p>
+<ul>
+<li>Middle C: 261.6 Hz</li>
+<li>A above middle C: 440 Hz (standard tuning reference)</li>
+<li>Each octave doubles the frequency (A at 880 Hz is one octave above A at 440 Hz)</li>
+</ul>
+<p>While frequency is an objective physical property (measurable with instruments), pitch is a subjective perception. Two sounds with the same frequency might be perceived as having slightly different pitches due to factors like timbre, loudness, and individual hearing differences.</p>
+<h3 id="loudness-and-amplitude">Loudness and Amplitude</h3>
+<p><strong>Loudness</strong> is the perceived volume of a sound, and it is primarily related to the amplitude (and thus intensity) of the sound wave. Larger amplitude waves carry more energy and are perceived as louder sounds.</p>
+<p>However, like pitch, loudness is a subjective perception that depends on more than just intensity:</p>
+<ul>
+<li><strong>Frequency dependence</strong>: Our ears are most sensitive to frequencies between 1,000 and 5,000 Hz. A 60 dB sound at 3,000 Hz sounds louder than a 60 dB sound at 100 Hz.</li>
+<li><strong>Duration</strong>: Very brief sounds may seem quieter than sustained sounds of the same intensity</li>
+<li><strong>Context</strong>: Background noise affects our perception of loudness</li>
+</ul>
+<p>The relationship between intensity and perceived loudness is approximately logarithmic, which is why the decibel scale works well for describing sound levels.</p>
+<h3 id="infrasound-and-ultrasound">Infrasound and Ultrasound</h3>
+<p><strong>Infrasound</strong> refers to sound waves with frequencies below 20 Hz, below the range of human hearing. Although we cannot hear these sounds, we can sometimes feel them as vibrations, and they can have significant effects.</p>
+<p>Sources of infrasound:</p>
+<ul>
+<li>Earthquakes and volcanic eruptions</li>
+<li>Wind and ocean waves</li>
+<li>Large machinery and industrial equipment</li>
+<li>Nuclear explosions</li>
+<li>Some animals (elephants, whales) use infrasound for communication</li>
+</ul>
+<p>Effects of infrasound:</p>
+<ul>
+<li>Can cause feelings of unease or anxiety at high intensities</li>
+<li>May cause resonance in human body cavities</li>
+<li>Can travel very long distances through atmosphere</li>
+</ul>
+<p><strong>Ultrasound</strong> refers to sound waves with frequencies above 20,000 Hz, above the range of human hearing. Many animals, including dogs, cats, bats, and dolphins, can hear ultrasound frequencies.</p>
+<p>Applications of ultrasound:</p>
+<ul>
+<li><strong>Medical imaging</strong>: Ultrasound machines create images of internal organs and fetuses by analyzing reflected ultrasound waves</li>
+<li><strong>Echolocation</strong>: Bats and dolphins navigate and hunt using ultrasound</li>
+<li><strong>Industrial cleaning</strong>: Ultrasonic cleaners use high-frequency vibrations to remove contaminants</li>
+<li><strong>Distance measurement</strong>: Ultrasonic sensors measure distances by timing echo returns</li>
+<li><strong>Welding</strong>: Ultrasonic welding joins materials using high-frequency vibrations</li>
+</ul>
+<h4 id="diagram-human-hearing-range-interactive-diagram">Diagram: Human Hearing Range Interactive Diagram</h4>
+<h2 id="musical-sounds-beats-harmonics-and-resonance">Musical Sounds: Beats, Harmonics, and Resonance</h2>
+<p>Music is physics made audible. The rich sounds of musical instruments result from complex wave interactions involving beats, harmonics, and resonance.</p>
+<h3 id="beats">Beats</h3>
+<p><strong>Beats</strong> are the periodic variations in loudness that occur when two sound waves of slightly different frequencies interfere. The amplitude oscillates between constructive and destructive interference, creating a "wah-wah-wah" pulsing sound.</p>
+<p>The <strong>beat frequency</strong> equals the difference between the two original frequencies:</p>
+<div class="arithmatex">$$f_{beat} = |f_1 - f_2|$$</div>
+<p>For example, if one tuning fork vibrates at 440 Hz and another at 443 Hz, you'll hear 3 beats per second.</p>
+<p>Musicians use beats to tune instruments: when two strings are perfectly in tune, the beats disappear (beat frequency = 0). If beats are heard, one string is adjusted until the beats slow down and stop, indicating the strings are now at the same frequency.</p>
+<h3 id="harmonics">Harmonics</h3>
+<p><strong>Harmonics</strong> (also called overtones) are whole-number multiples of a fundamental frequency. When a string or air column vibrates, it doesn't vibrate at just one frequency; it simultaneously vibrates at the fundamental frequency and at multiple harmonics.</p>
+<p>For a string or open pipe:</p>
+<ul>
+<li>1st harmonic (fundamental): f₁</li>
+<li>2nd harmonic: f₂ = 2f₁</li>
+<li>3rd harmonic: f₃ = 3f₁</li>
+<li>nth harmonic: f_n = nf₁</li>
+</ul>
+<p>The relative amplitudes of these harmonics determine the <strong>timbre</strong> (tone quality) of the sound. This is why a trumpet and a violin playing the same note sound different. They have different harmonic content.</p>
+<p>Harmonic series on a guitar string:</p>
+<ul>
+<li>Plucking in the middle emphasizes odd harmonics (1st, 3rd, 5th...)</li>
+<li>Plucking near the end emphasizes all harmonics</li>
+<li>Each harmonic has a different standing wave pattern with different node positions</li>
+</ul>
+<h3 id="acoustic-resonance">Acoustic Resonance</h3>
+<p><strong>Acoustic resonance</strong> occurs when an object vibrates at its natural frequency in response to sound waves of the same frequency. The result is a dramatic increase in amplitude. The object absorbs energy efficiently and vibrates strongly.</p>
+<p>Examples of acoustic resonance:</p>
+<ul>
+<li><strong>Musical instruments</strong>: Guitar bodies resonate at specific frequencies, amplifying the string vibrations</li>
+<li><strong>Organ pipes</strong>: Air columns resonate at frequencies determined by pipe length</li>
+<li><strong>Singing glasses</strong>: Rubbing a wet finger around a glass rim excites resonant vibrations</li>
+<li><strong>Tacoma Narrows Bridge</strong>: Wind caused resonance that destroyed the bridge in 1940</li>
+<li><strong>Human voice</strong>: Vocal tract shapes create resonances that form different vowel sounds</li>
+</ul>
+<p>Resonance conditions for different systems:</p>
+<p><strong>String with both ends fixed</strong> (guitar, violin):
+</p><div class="arithmatex">$$f_n = \frac{n}{2L}\sqrt{\frac{T}{\mu}}$$</div><p></p>
+<p>Where n is the harmonic number, L is length, T is tension, and μ is mass per unit length.</p>
+<p><strong>Open pipe</strong> (flute, organ pipe open at both ends):
+</p><div class="arithmatex">$$f_n = \frac{nv}{2L}$$</div><p></p>
+<p><strong>Closed pipe</strong> (bottle, organ pipe closed at one end):
+</p><div class="arithmatex">$$f_n = \frac{nv}{4L}$$</div> (only odd harmonics: n = 1, 3, 5...)<p></p>
+<h4 id="diagram-acoustic-resonance-in-pipes-diagram">Diagram: Acoustic Resonance in Pipes Diagram</h4>
+<h2 id="summary-1">Summary</h2>
+<p>Waves are fundamental to understanding how energy moves through our world. In this chapter, we explored mechanical waves, disturbances that propagate through media, transferring energy without permanently moving matter. We distinguished between transverse waves (perpendicular particle motion) and longitudinal waves (parallel particle motion), and learned to characterize all waves using wavelength, frequency, period, speed, and amplitude.</p>
+<p>The superposition principle explains how waves interact: when waves overlap, their displacements add. This leads to constructive interference (waves combining to larger amplitudes) and destructive interference (waves canceling). Standing waves result from interference between waves traveling in opposite directions, creating stationary patterns of nodes and antinodes.</p>
+<p>Waves exhibit three key behaviors when encountering boundaries and obstacles:</p>
+<ul>
+<li><strong>Reflection</strong>: Bouncing back from boundaries</li>
+<li><strong>Refraction</strong>: Bending when entering a new medium with different wave speed</li>
+<li><strong>Diffraction</strong>: Spreading around obstacles or through openings</li>
+</ul>
+<p>The Doppler effect describes how frequency changes when sources or observers are in motion, explaining phenomena from ambulance sirens to astronomical red shifts. When sources exceed the wave speed, shock waves form, creating sonic booms.</p>
+<p>Sound waves exemplify all these principles. These longitudinal mechanical waves travel at speeds depending on the medium (343 m/s in air at 20°C). We measure sound intensity using the logarithmic decibel scale, which matches our ears' perception. Pitch relates to frequency (audible range: 20-20,000 Hz), with infrasound below and ultrasound above this range. Loudness relates to amplitude and intensity.</p>
+<p>Musical sounds arise from complex wave interactions:</p>
+<ul>
+<li><strong>Beats</strong>: Interference between slightly different frequencies creates pulsing loudness</li>
+<li><strong>Harmonics</strong>: Instruments vibrate at multiple frequencies simultaneously, creating rich timbres</li>
+<li><strong>Acoustic resonance</strong>: Objects vibrate strongly at their natural frequencies, amplifying specific sounds</li>
+</ul>
+<p>Understanding waves gives us insight into everything from how musical instruments create beautiful sounds to how doctors use ultrasound to see inside the body, from why earthquakes are so destructive to how bats navigate in total darkness. Waves connect the microscopic world of vibrating atoms to the cosmic scale of gravitational waves rippling through spacetime.</p>
+<h2 id="key-equations">Key Equations</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Equation</th>
+<th>Variables</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Wave speed</td>
+<td><span class="arithmatex">$v = f\lambda$</span></td>
+<td>v = wave speed, f = frequency, λ = wavelength</td>
+</tr>
+<tr>
+<td>Period-frequency</td>
+<td><span class="arithmatex">$T = \frac{1}{f}$</span></td>
+<td>T = period, f = frequency</td>
+</tr>
+<tr>
+<td>Doppler (moving source)</td>
+<td><span class="arithmatex">$f' = f\left(\frac{v}{v \pm v_s}\right)$</span></td>
+<td>f' = observed frequency, v = wave speed, v_s = source speed</td>
+</tr>
+<tr>
+<td>Doppler (moving observer)</td>
+<td><span class="arithmatex">$f' = f\left(\frac{v \pm v_o}{v}\right)$</span></td>
+<td>v_o = observer speed</td>
+</tr>
+<tr>
+<td>Sound level</td>
+<td><span class="arithmatex">$\beta = 10\log_{10}\left(\frac{I}{I_0}\right)$</span></td>
+<td>β = decibels, I = intensity, I₀ = 10⁻¹² W/m²</td>
+</tr>
+<tr>
+<td>Beat frequency</td>
+<td><span class="arithmatex">$f_{beat} = \|f_1 - f_2\|$</span></td>
+<td>f₁, f₂ = frequencies of interfering waves</td>
+</tr>
+<tr>
+<td>String harmonics</td>
+<td><span class="arithmatex">$f_n = \frac{n}{2L}\sqrt{\frac{T}{\mu}}$</span></td>
+<td>n = harmonic number, L = length, T = tension, μ = mass/length</td>
+</tr>
+<tr>
+<td>Open pipe harmonics</td>
+<td><span class="arithmatex">$f_n = \frac{nv}{2L}$</span></td>
+<td>n = 1, 2, 3... (all harmonics)</td>
+</tr>
+<tr>
+<td>Closed pipe harmonics</td>
+<td><span class="arithmatex">$f_n = \frac{nv}{4L}$</span></td>
+<td>n = 1, 3, 5... (odd harmonics only)</td>
+</tr>
+</tbody></table>
+<h2 id="practice-problems">Practice Problems</h2>
+<ol>
+<li><p><strong>Wave properties</strong>: A wave has a frequency of 5 Hz and travels at 20 m/s. Calculate its wavelength and period.</p>
+</li>
+<li><p><strong>Doppler effect</strong>: An ambulance siren emits sound at 800 Hz. If the ambulance approaches you at 30 m/s, what frequency do you hear? (Use v_sound = 343 m/s)</p>
+</li>
+<li><p><strong>Sound intensity</strong>: A sound has an intensity of 10⁻⁴ W/m². What is its level in decibels?</p>
+</li>
+<li><p><strong>Standing waves</strong>: A guitar string is 64 cm long. What is the wavelength of the fundamental mode? What about the third harmonic?</p>
+</li>
+<li><p><strong>Beats</strong>: Two tuning forks produce beats with a frequency of 4 Hz. If one fork is 256 Hz, what are the two possible frequencies of the other fork?</p>
+</li>
+</ol>
+<h2 id="connections-to-other-topics">Connections to Other Topics</h2>
+<p>The concepts in this chapter connect to:</p>
+<ul>
+<li><strong>Chapter 9 (Oscillations)</strong>: Simple harmonic motion is the basis for wave motion</li>
+<li><strong>Chapter 11 (Light and Optics)</strong>: Light exhibits all wave behaviors (interference, diffraction, refraction)</li>
+<li><strong>Energy concepts</strong>: Waves transport energy; intensity relates to energy flow</li>
+<li><strong>Mathematics</strong>: Trigonometric functions describe wave motion</li>
+<li><strong>Future physics</strong>: Wave-particle duality in quantum mechanics</li>
+<li><strong>Engineering</strong>: Acoustical engineering, noise control, medical imaging</li>
+<li><strong>Music</strong>: All musical instruments operate through wave principles</li>
+</ul>
+<h2 id="further-exploration">Further Exploration</h2>
+<p>To deepen your understanding of waves and sound:</p>
+<ul>
+<li>Experiment with musical instruments to explore harmonics and resonance</li>
+<li>Use smartphone apps to measure sound levels in different environments</li>
+<li>Investigate how noise-canceling headphones use destructive interference</li>
+<li>Research how whales and dolphins use sound to communicate across vast ocean distances</li>
+<li>Explore applications of ultrasound in medicine and industry</li>
+<li>Study how concert halls are designed for optimal acoustics using wave principles</li>
+</ul>
+</article>
+      </main>
+      <aside class="toc" aria-label="Table of contents"></aside>
+    </div>
+    <footer class="site-footer"></footer>
+    <script src="../../assets/js/site.js"></script>
+  </body>
+</html>

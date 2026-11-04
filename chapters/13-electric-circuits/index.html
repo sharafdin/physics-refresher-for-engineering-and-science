@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Electric Circuits - Physics Foundations</title>
+    <meta name="author" content="Sharafdin Yusuf" />
+    <meta name="theme-color" content="#0e2a43" />
+    <link rel="icon" href="../../assets/img/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../../assets/img/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" />
+    <link rel="manifest" href="../../assets/img/site.webmanifest" />
+    <link rel="stylesheet" href="../../assets/css/site.css" />
+  </head>
+  <body data-root="../../" data-source="chapters/13-electric-circuits/index.html">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="topbar"></header>
+    <div class="shell">
+      <nav class="sidenav" aria-label="Chapters"></nav>
+      <main id="content">
+<article class="md-content__inner"><h1 class="page-title" id="electric-circuits">Electric Circuits</h1><h2 id="summary">Summary</h2>
+<p>This chapter explores how electric charge flows through circuits to power our modern world. Building on your understanding of electric charge, fields, and potential from Chapter 12, you'll learn how components like resistors, capacitors, and inductors control current flow. Ohm's Law provides the fundamental relationship between voltage, current, and resistance. You'll discover the differences between DC and AC power sources and understand how batteries store and release energy. Practical applications include solar-powered systems that charge batteries during daylight and provide illumination at night, and electric motors that convert electrical energy into mechanical motion. These concepts form the foundation for understanding all electrical and electronic technology.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<p>This chapter covers the following 20 concepts:</p>
+<ol>
+<li>Electric Current</li>
+<li>Current Flow</li>
+<li>Conventional Current</li>
+<li>Electron Flow</li>
+<li>Resistance</li>
+<li>Ohm's Law</li>
+<li>Resistors</li>
+<li>Capacitance</li>
+<li>Capacitors</li>
+<li>Inductance</li>
+<li>Inductors</li>
+<li>DC Power Sources</li>
+<li>AC Power Sources</li>
+<li>Batteries</li>
+<li>Electric Power</li>
+<li>Series Circuits</li>
+<li>Parallel Circuits</li>
+<li>Kirchhoff's Laws</li>
+<li>Solar Cells</li>
+<li>Electric Motors</li>
+</ol>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>This chapter builds on concepts from:</p>
+<ul>
+<li><a href="../01-scientific-foundations/index.html">Chapter 1: Scientific Foundations and Mathematical Tools</a></li>
+<li><a href="../06-work-energy-power/index.html">Chapter 6: Work, Energy, and Power</a></li>
+<li><a href="../12-electric-charge-fields/index.html">Chapter 12: Electric Charge and Fields</a></li>
+</ul>
+<hr>
+<h2 id="introduction-to-electric-circuits">Introduction to Electric Circuits</h2>
+<p>Every time you flip a light switch, charge your phone, or start a car, you're using electric circuits. A circuit is a closed path through which electric charge can flow, carrying energy from a source (like a battery or power plant) to devices that use that energy (like lights, motors, or computers). Understanding circuits is essential for comprehending how virtually all modern technology works.</p>
+<p>In this chapter, we'll explore the fundamental components and principles that govern electric circuits, from simple flashlight circuits to sophisticated solar power systems.</p>
+<h2 id="electric-current">Electric Current</h2>
+<h3 id="what-is-electric-current">What Is Electric Current?</h3>
+<p><strong>Electric current</strong> is the flow of electric charge through a conductor. Just as water current describes how much water flows past a point per unit time, electric current describes how much charge flows past a point per unit time.</p>
+<p>Mathematically, current is defined as:</p>
+<div class="arithmatex">$$I = \frac{\Delta Q}{\Delta t}$$</div>
+<p>where:</p>
+<ul>
+<li>I = current (in amperes, A)</li>
+<li>ΔQ = amount of charge that flows (in coulombs, C)</li>
+<li>Δt = time interval (in seconds, s)</li>
+</ul>
+<p>One ampere equals one coulomb of charge flowing past a point per second: 1 A = 1 C/s.</p>
+<h3 id="current-flow-vs-electron-flow">Current Flow vs. Electron Flow</h3>
+<p>There's an important historical distinction in how we describe current:</p>
+<p><strong>Conventional current</strong> is defined as the direction positive charges would flow, from the positive terminal of a battery, through the circuit, to the negative terminal. This convention was established before scientists discovered that electrons (negative charges) are what actually move in metal wires.</p>
+<p><strong>Electron flow</strong> is the actual movement of electrons in a conductor, from the negative terminal, through the circuit, to the positive terminal. Electrons flow opposite to the conventional current direction.</p>
+<p>Both descriptions are valid and give the same results for circuit analysis. Most physics and engineering use conventional current because it simplifies calculations.</p>
+<h2 id="resistance-and-ohms-law">Resistance and Ohm's Law</h2>
+<h3 id="what-is-resistance">What Is Resistance?</h3>
+<p><strong>Resistance</strong> is a measure of how much a material opposes the flow of electric current. Think of it like friction for electricity, just as friction opposes mechanical motion, resistance opposes current flow.</p>
+<p>Resistance is measured in ohms (Ω), named after German physicist Georg Ohm. Materials with high resistance (insulators) allow very little current to flow, while materials with low resistance (conductors) allow current to flow easily.</p>
+<p>Factors affecting resistance:</p>
+<ul>
+<li><strong>Material</strong>: Copper has low resistance; rubber has high resistance</li>
+<li><strong>Length</strong>: Longer wires have more resistance (R ∝ L)</li>
+<li><strong>Cross-sectional area</strong>: Thicker wires have less resistance (R ∝ 1/A)</li>
+<li><strong>Temperature</strong>: Most metals have higher resistance when hot</li>
+</ul>
+<p>The resistance of a wire is given by:</p>
+<div class="arithmatex">$$R = \rho \frac{L}{A}$$</div>
+<p>where ρ (rho) is the resistivity of the material, L is length, and A is cross-sectional area.</p>
+<h3 id="ohms-law">Ohm's Law</h3>
+<p><strong>Ohm's Law</strong> is the fundamental relationship governing electric circuits:</p>
+<div class="arithmatex">$$V = IR$$</div>
+<p>where:</p>
+<ul>
+<li>V = voltage (potential difference) across a component (in volts, V)</li>
+<li>I = current through the component (in amperes, A)</li>
+<li>R = resistance of the component (in ohms, Ω)</li>
+</ul>
+<p>This simple equation can be rearranged to solve for any variable:</p>
+<ul>
+<li>To find voltage: V = IR</li>
+<li>To find current: I = V/R</li>
+<li>To find resistance: R = V/I</li>
+</ul>
+<p>Ohm's Law tells us that for a given resistance, the current is directly proportional to the applied voltage. Double the voltage, and you double the current.</p>
+<h3 id="resistors">Resistors</h3>
+<p><strong>Resistors</strong> are components designed to provide a specific amount of resistance in a circuit. They're used to:</p>
+<ul>
+<li>Limit current to safe levels</li>
+<li>Divide voltage between components</li>
+<li>Set timing in RC circuits</li>
+<li>Convert electrical energy to heat</li>
+</ul>
+<p>Resistors are marked with colored bands that indicate their resistance value and tolerance. The standard color code uses:</p>
+<table>
+<thead>
+<tr>
+<th>Color</th>
+<th>Digit</th>
+<th>Multiplier</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Black</td>
+<td>0</td>
+<td>×1</td>
+</tr>
+<tr>
+<td>Brown</td>
+<td>1</td>
+<td>×10</td>
+</tr>
+<tr>
+<td>Red</td>
+<td>2</td>
+<td>×100</td>
+</tr>
+<tr>
+<td>Orange</td>
+<td>3</td>
+<td>×1,000</td>
+</tr>
+<tr>
+<td>Yellow</td>
+<td>4</td>
+<td>×10,000</td>
+</tr>
+<tr>
+<td>Green</td>
+<td>5</td>
+<td>×100,000</td>
+</tr>
+<tr>
+<td>Blue</td>
+<td>6</td>
+<td>×1,000,000</td>
+</tr>
+<tr>
+<td>Violet</td>
+<td>7</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Gray</td>
+<td>8</td>
+<td>-</td>
+</tr>
+<tr>
+<td>White</td>
+<td>9</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Gold</td>
+<td>-</td>
+<td>×0.1 (±5%)</td>
+</tr>
+<tr>
+<td>Silver</td>
+<td>-</td>
+<td>×0.01 (±10%)</td>
+</tr>
+</tbody></table>
+<h2 id="capacitance-and-capacitors">Capacitance and Capacitors</h2>
+<h3 id="what-is-capacitance">What Is Capacitance?</h3>
+<p><strong>Capacitance</strong> is the ability of a component to store electric charge. A device with high capacitance can store more charge at a given voltage than one with low capacitance.</p>
+<p>Capacitance is defined as:</p>
+<div class="arithmatex">$$C = \frac{Q}{V}$$</div>
+<p>where:</p>
+<ul>
+<li>C = capacitance (in farads, F)</li>
+<li>Q = stored charge (in coulombs, C)</li>
+<li>V = voltage across the capacitor (in volts, V)</li>
+</ul>
+<p>One farad is a very large capacitance, most practical capacitors are measured in microfarads (μF), nanofarads (nF), or picofarads (pF).</p>
+<h3 id="capacitors">Capacitors</h3>
+<p>A <strong>capacitor</strong> consists of two conducting plates separated by an insulating material (dielectric). When voltage is applied, positive charge accumulates on one plate and negative charge on the other, creating an electric field between the plates that stores energy.</p>
+<p>The capacitance of a parallel-plate capacitor is:</p>
+<div class="arithmatex">$$C = \epsilon_0 \epsilon_r \frac{A}{d}$$</div>
+<p>where:</p>
+<ul>
+<li>ε₀ = permittivity of free space (8.85 × 10⁻¹² F/m)</li>
+<li>εᵣ = relative permittivity (dielectric constant) of the insulator</li>
+<li>A = plate area</li>
+<li>d = plate separation</li>
+</ul>
+<p>In an RC circuit, a capacitor charges and discharges exponentially. The time constant τ = RC determines how quickly its voltage and current change.</p>
+<h3 id="energy-storage-in-capacitors">Energy Storage in Capacitors</h3>
+<p>Capacitors store energy in the electric field between their plates. The energy stored is:</p>
+<div class="arithmatex">$$U = \frac{1}{2}CV^2 = \frac{1}{2}QV = \frac{Q^2}{2C}$$</div>
+<p>This stored energy can be released quickly (as in camera flashes) or slowly (as in power supply filtering). Capacitors are essential in:</p>
+<ul>
+<li>Power supply smoothing</li>
+<li>Timing circuits</li>
+<li>Energy storage (supercapacitors)</li>
+<li>Signal filtering</li>
+<li>Motor starting circuits</li>
+</ul>
+<h2 id="inductance-and-inductors">Inductance and Inductors</h2>
+<h3 id="what-is-inductance">What Is Inductance?</h3>
+<p><strong>Inductance</strong> is a property of a conductor that opposes changes in current. When current through a coil changes, it creates a changing magnetic field, which in turn induces a voltage that opposes the change in current (Lenz's Law).</p>
+<p>Inductance is measured in henrys (H), named after American physicist Joseph Henry.</p>
+<p>The induced voltage across an inductor is:</p>
+<div class="arithmatex">$$V = L\frac{dI}{dt}$$</div>
+<p>where L is the inductance and dI/dt is the rate of change of current.</p>
+<h3 id="inductors">Inductors</h3>
+<p>An <strong>inductor</strong> is typically a coil of wire, often wound around a magnetic core. Inductors:</p>
+<ul>
+<li>Oppose changes in current (like electrical inertia)</li>
+<li>Store energy in magnetic fields</li>
+<li>Are used in filters, transformers, and motors</li>
+<li>Block high-frequency AC while passing DC</li>
+</ul>
+<p>The inductance of a solenoid (coil) is:</p>
+<div class="arithmatex">$$L = \mu_0 \mu_r \frac{N^2 A}{l}$$</div>
+<p>where N is the number of turns, A is the cross-sectional area, l is the length, and μ is the permeability.</p>
+<h2 id="dc-and-ac-power-sources">DC and AC Power Sources</h2>
+<h3 id="dc-power-sources">DC Power Sources</h3>
+<p><strong>Direct current (DC)</strong> flows in one direction only, maintaining a constant polarity. DC sources include:</p>
+<ul>
+<li><strong>Batteries</strong>: Convert chemical energy to electrical energy</li>
+<li><strong>Solar cells</strong>: Convert light energy to electrical energy</li>
+<li><strong>DC power supplies</strong>: Convert AC to DC</li>
+<li><strong>Fuel cells</strong>: Convert hydrogen and oxygen to electricity</li>
+</ul>
+<p>DC is used in:</p>
+<ul>
+<li>Electronic devices (phones, computers, LED lights)</li>
+<li>Electric vehicles</li>
+<li>Battery-powered tools</li>
+<li>Low-voltage lighting systems</li>
+</ul>
+<h3 id="ac-power-sources">AC Power Sources</h3>
+<p><strong>Alternating current (AC)</strong> periodically reverses direction, typically following a sinusoidal pattern. The voltage varies as:</p>
+<div class="arithmatex">$$V(t) = V_0 \sin(2\pi ft)$$</div>
+<p>where V₀ is the peak voltage and f is the frequency (60 Hz in North America, 50 Hz in most other countries).</p>
+<p>AC advantages:</p>
+<ul>
+<li>Easy to transform to different voltages</li>
+<li>Efficient for long-distance transmission</li>
+<li>Simple to generate with rotating machinery</li>
+</ul>
+<p>AC is used in:</p>
+<ul>
+<li>Household power distribution</li>
+<li>Industrial motors</li>
+<li>Power transmission lines</li>
+<li>Many appliances (refrigerators, air conditioners)</li>
+</ul>
+<h2 id="batteries-and-energy-storage">Batteries and Energy Storage</h2>
+<h3 id="how-batteries-work">How Batteries Work</h3>
+<p>A <strong>battery</strong> is an electrochemical device that converts chemical energy into electrical energy through oxidation-reduction (redox) reactions. A battery consists of:</p>
+<ul>
+<li><strong>Anode</strong> (negative electrode): Where oxidation occurs (electrons released)</li>
+<li><strong>Cathode</strong> (positive electrode): Where reduction occurs (electrons absorbed)</li>
+<li><strong>Electrolyte</strong>: Allows ion flow between electrodes while preventing electron flow</li>
+<li><strong>Separator</strong>: Prevents direct contact between electrodes</li>
+</ul>
+<p>When connected to a circuit, electrons flow from anode to cathode through the external circuit (providing useful work), while ions flow through the electrolyte to complete the circuit internally.</p>
+<h3 id="types-of-batteries">Types of Batteries</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Voltage</th>
+<th>Rechargeable</th>
+<th>Energy Density</th>
+<th>Common Uses</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Alkaline</td>
+<td>1.5 V</td>
+<td>No</td>
+<td>Medium</td>
+<td>Remote controls, toys</td>
+</tr>
+<tr>
+<td>Lithium-ion</td>
+<td>3.7 V</td>
+<td>Yes</td>
+<td>High</td>
+<td>Phones, laptops, EVs</td>
+</tr>
+<tr>
+<td>Lead-acid</td>
+<td>2.0 V/cell</td>
+<td>Yes</td>
+<td>Low</td>
+<td>Cars, backup power</td>
+</tr>
+<tr>
+<td>NiMH</td>
+<td>1.2 V</td>
+<td>Yes</td>
+<td>Medium</td>
+<td>Rechargeable AAs</td>
+</tr>
+<tr>
+<td>LiFePO₄</td>
+<td>3.2 V</td>
+<td>Yes</td>
+<td>Medium-High</td>
+<td>Solar storage, EVs</td>
+</tr>
+</tbody></table>
+<h3 id="battery-capacity-and-energy">Battery Capacity and Energy</h3>
+<p>Battery capacity is measured in ampere-hours (Ah) or milliampere-hours (mAh):</p>
+<div class="arithmatex">$$\text{Capacity (Ah)} = \text{Current (A)} \times \text{Time (h)}$$</div>
+<p>A 2000 mAh battery can theoretically deliver 2000 mA for 1 hour, or 1000 mA for 2 hours, or 500 mA for 4 hours.</p>
+<p>Energy stored is:</p>
+<div class="arithmatex">$$E = \text{Capacity} \times \text{Voltage}$$</div>
+<p>A 3.7 V, 2000 mAh battery stores: E = 3.7 V × 2 Ah = 7.4 Wh</p>
+<h2 id="electric-power">Electric Power</h2>
+<h3 id="power-in-electric-circuits">Power in Electric Circuits</h3>
+<p><strong>Electric power</strong> is the rate at which electrical energy is converted to other forms (heat, light, motion, etc.). Power is given by:</p>
+<div class="arithmatex">$$P = IV$$</div>
+<p>Using Ohm's Law, we can also write:</p>
+<div class="arithmatex">$$P = I^2R = \frac{V^2}{R}$$</div>
+<p>Power is measured in watts (W), where 1 watt = 1 joule per second.</p>
+<p>Examples of power consumption:</p>
+<table>
+<thead>
+<tr>
+<th>Device</th>
+<th>Typical Power</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LED bulb</td>
+<td>10 W</td>
+</tr>
+<tr>
+<td>Laptop</td>
+<td>50 W</td>
+</tr>
+<tr>
+<td>Refrigerator</td>
+<td>150 W</td>
+</tr>
+<tr>
+<td>Hair dryer</td>
+<td>1500 W</td>
+</tr>
+<tr>
+<td>Electric car charger</td>
+<td>7000-19000 W</td>
+</tr>
+</tbody></table>
+<h3 id="energy-and-cost">Energy and Cost</h3>
+<p>Electrical energy is typically billed in kilowatt-hours (kWh):</p>
+<div class="arithmatex">$$\text{Energy (kWh)} = \text{Power (kW)} \times \text{Time (h)}$$</div>
+<p>If electricity costs $0.15 per kWh, running a 1500 W hair dryer for 15 minutes costs:</p>
+<div class="arithmatex">$$\text{Cost} = 1.5 \text{ kW} \times 0.25 \text{ h} \times \$0.15/\text{kWh} = \$0.056$$</div>
+<h2 id="series-and-parallel-circuits">Series and Parallel Circuits</h2>
+<h3 id="series-circuits">Series Circuits</h3>
+<p>In a <strong>series circuit</strong>, components are connected end-to-end, so the same current flows through all components.</p>
+<p>Key properties of series circuits:</p>
+<ul>
+<li><strong>Current</strong>: Same through all components: I<sub>total</sub> = I<sub>1</sub> = I<sub>2</sub> = I<sub>3</sub></li>
+<li><strong>Voltage</strong>: Divides among components: V<sub>total</sub> = V<sub>1</sub> + V<sub>2</sub> + V<sub>3</sub></li>
+<li><strong>Resistance</strong>: Adds directly: R<sub>total</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub></li>
+</ul>
+<p>If one component fails (opens), the entire circuit stops working, like old Christmas lights.</p>
+<h3 id="parallel-circuits">Parallel Circuits</h3>
+<p>In a <strong>parallel circuit</strong>, components are connected across the same two points, so they all have the same voltage across them.</p>
+<p>Key properties of parallel circuits:</p>
+<ul>
+<li><strong>Voltage</strong>: Same across all components: V<sub>total</sub> = V<sub>1</sub> = V<sub>2</sub> = V<sub>3</sub></li>
+<li><strong>Current</strong>: Divides among branches: I<sub>total</sub> = I<sub>1</sub> + I<sub>2</sub> + I<sub>3</sub></li>
+<li><strong>Resistance</strong>: Combines as reciprocals: 1/R<sub>total</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> + 1/R<sub>3</sub></li>
+</ul>
+<p>If one component fails, other branches continue operating, like modern house wiring.</p>
+<h3 id="kirchhoffs-laws">Kirchhoff's Laws</h3>
+<p><strong>Kirchhoff's Laws</strong> provide the foundation for analyzing any circuit:</p>
+<p><strong>Kirchhoff's Current Law (KCL)</strong>: The sum of currents entering a junction equals the sum of currents leaving:</p>
+<div class="arithmatex">$$\sum I_{in} = \sum I_{out}$$</div>
+<p>This is conservation of charge. Charge doesn't accumulate at junctions.</p>
+<p><strong>Kirchhoff's Voltage Law (KVL)</strong>: The sum of voltage changes around any closed loop equals zero:</p>
+<div class="arithmatex">$$\sum V = 0$$</div>
+<p>This is conservation of energy, a charge returning to its starting point has the same potential energy.</p>
+<h2 id="solar-cells-and-photovoltaics">Solar Cells and Photovoltaics</h2>
+<h3 id="how-solar-cells-work">How Solar Cells Work</h3>
+<p><strong>Solar cells</strong> (photovoltaic cells) convert light energy directly into electrical energy using the photovoltaic effect. When photons strike a semiconductor material (usually silicon), they knock electrons loose, creating a flow of current.</p>
+<p>A typical silicon solar cell:</p>
+<ol>
+<li>Is made of two layers of silicon: n-type (extra electrons) and p-type (electron "holes")</li>
+<li>Creates an electric field at the p-n junction</li>
+<li>When light hits, it frees electrons that flow through external circuit</li>
+<li>Produces about 0.5-0.6 V per cell at ~15-22% efficiency</li>
+</ol>
+<h3 id="solar-panel-characteristics">Solar Panel Characteristics</h3>
+<p>Solar panels are rated by their peak power output under standard test conditions:</p>
+<ul>
+<li><strong>V<sub>oc</sub></strong> (Open-circuit voltage): Maximum voltage with no load</li>
+<li><strong>I<sub>sc</sub></strong> (Short-circuit current): Maximum current with no resistance</li>
+<li><strong>V<sub>mp</sub>, I<sub>mp</sub></strong> (Maximum power point): Voltage and current at peak power</li>
+<li><strong>P<sub>max</sub></strong> = V<sub>mp</sub> × I<sub>mp</sub></li>
+</ul>
+<p>Real output varies with:</p>
+<ul>
+<li>Light intensity (direct sunlight vs. clouds)</li>
+<li>Temperature (cooler is better for efficiency)</li>
+<li>Angle to sun</li>
+<li>Shading (even partial shade dramatically reduces output)</li>
+</ul>
+<h2 id="solar-battery-charging-systems">Solar Battery Charging Systems</h2>
+<h3 id="complete-solar-power-system">Complete Solar Power System</h3>
+<p>A solar battery charging system allows you to capture sunlight during the day, store the energy in batteries, and use it when needed (at night or during cloudy weather). A complete system includes:</p>
+<ol>
+<li><strong>Solar panels</strong>: Convert sunlight to DC electricity</li>
+<li><strong>Charge controller</strong>: Regulates charging to protect batteries</li>
+<li><strong>Battery bank</strong>: Stores electrical energy</li>
+<li><strong>Inverter</strong> (optional): Converts DC to AC for standard appliances</li>
+<li><strong>Load</strong>: Devices that use the stored energy</li>
+</ol>
+<h3 id="charge-controllers">Charge Controllers</h3>
+<p>A <strong>charge controller</strong> is essential for protecting batteries from overcharging and deep discharge. Types include:</p>
+<ul>
+<li><strong>PWM (Pulse Width Modulation)</strong>: Simple, inexpensive, ~75-80% efficient</li>
+<li><strong>MPPT (Maximum Power Point Tracking)</strong>: Sophisticated, tracks optimal operating point, ~94-99% efficient</li>
+</ul>
+<p>The charge controller:</p>
+<ul>
+<li>Prevents overcharging (stops charging when battery is full)</li>
+<li>Prevents over-discharge (disconnects load when battery is low)</li>
+<li>May provide load control and system monitoring</li>
+</ul>
+<h3 id="example-off-grid-solar-lighting-system">Example: Off-Grid Solar Lighting System</h3>
+<p>Let's design a simple solar-powered LED lighting system for a garden shed:</p>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>Provide 4 hours of light each evening</li>
+<li>Use a 10W LED light</li>
+<li>System should work even after 2 cloudy days</li>
+</ul>
+<p><strong>Calculations:</strong></p>
+<ol>
+<li><p>Daily energy need: 10 W × 4 h = 40 Wh</p>
+</li>
+<li><p>For 2 cloudy days reserve: 40 Wh × 3 days = 120 Wh</p>
+</li>
+<li><p>Battery sizing (12V system, 50% max discharge):</p>
+<ul>
+<li>Capacity needed: 120 Wh ÷ 12 V ÷ 0.5 = 20 Ah</li>
+</ul>
+</li>
+<li><p>Solar panel sizing (assuming 5 peak sun hours, 80% system efficiency):</p>
+<ul>
+<li>Daily harvest needed: 40 Wh ÷ 0.8 = 50 Wh</li>
+<li>Panel size: 50 Wh ÷ 5 h = 10 W minimum</li>
+<li>With margin for cloudy days: 20 W panel recommended</li>
+</ul>
+</li>
+</ol>
+<p><strong>System components:</strong></p>
+<ul>
+<li>20 W solar panel</li>
+<li>20 Ah, 12V LiFePO4 battery</li>
+<li>PWM charge controller (10A rating)</li>
+<li>10W, 12V LED light with dusk sensor</li>
+</ul>
+<h2 id="electric-motors">Electric Motors</h2>
+<h3 id="how-electric-motors-work">How Electric Motors Work</h3>
+<p>An <strong>electric motor</strong> converts electrical energy into mechanical (rotational) energy using the magnetic force on current-carrying conductors. The basic principle:</p>
+<ol>
+<li>Current flows through a coil of wire (armature) placed in a magnetic field</li>
+<li>The magnetic force on the current creates a torque on the coil</li>
+<li>The coil rotates, doing mechanical work</li>
+<li>A commutator or electronic controller reverses current direction to maintain rotation</li>
+</ol>
+<h3 id="dc-motor-operation">DC Motor Operation</h3>
+<p>In a <strong>DC motor</strong>:</p>
+<ul>
+<li>Permanent magnets or field coils create a stationary magnetic field</li>
+<li>Current through the armature creates a second magnetic field</li>
+<li>The two fields interact, creating torque</li>
+<li>A commutator switches current direction as the armature rotates</li>
+<li>This maintains consistent torque direction</li>
+</ul>
+<p>Key relationships for DC motors:</p>
+<p><strong>Back-EMF</strong>: As the motor spins, it generates a voltage (back-EMF) that opposes the applied voltage:</p>
+<div class="arithmatex">$$V = IR + E_{back}$$</div>
+<div class="arithmatex">$$E_{back} = k\omega$$</div>
+<p>where k is a motor constant and ω is angular velocity.</p>
+<p><strong>Torque</strong>: The torque is proportional to current:</p>
+<div class="arithmatex">$$\tau = k_t I$$</div>
+<p><strong>Power</strong>: Mechanical power output:</p>
+<div class="arithmatex">$$P_{mech} = \tau \omega = E_{back} \times I$$</div>
+<h3 id="motor-speed-control">Motor Speed Control</h3>
+<p>The speed of a DC motor can be controlled by:</p>
+<ol>
+<li><strong>Voltage control</strong>: Higher voltage = higher speed</li>
+<li><strong>PWM (Pulse Width Modulation)</strong>: Rapidly switching voltage on/off</li>
+<li><strong>Field weakening</strong>: Reducing field strength increases speed (but reduces torque)</li>
+</ol>
+<p>PWM is the most common method, by varying the duty cycle (percentage of time the voltage is on), you can smoothly control speed while maintaining good efficiency.</p>
+<h3 id="applications-of-electric-motors">Applications of Electric Motors</h3>
+<p>Electric motors are everywhere:</p>
+<p><strong>Small motors (&lt; 1 W):</strong></p>
+<ul>
+<li>Vibration motors in phones</li>
+<li>Toy motors</li>
+<li>Watch movements</li>
+</ul>
+<p><strong>Medium motors (1 W - 1 kW):</strong></p>
+<ul>
+<li>Fans and blowers</li>
+<li>Power tools</li>
+<li>Appliances (washing machines, vacuum cleaners)</li>
+<li>Drones and RC vehicles</li>
+</ul>
+<p><strong>Large motors (&gt; 1 kW):</strong></p>
+<ul>
+<li>Electric vehicles (50-500 kW)</li>
+<li>Industrial machinery</li>
+<li>HVAC systems</li>
+<li>Elevators</li>
+</ul>
+<h2 id="real-world-application-solar-powered-electric-motor-system">Real-World Application: Solar-Powered Electric Motor System</h2>
+<p>Let's combine our knowledge of solar cells, batteries, and motors in a practical application: a solar-powered water pump for irrigation.</p>
+<h3 id="system-design">System Design</h3>
+<p>A small farm needs to pump water from a well during daylight hours. The system must:</p>
+<ul>
+<li>Pump 1000 liters of water per day</li>
+<li>Lift water 10 meters from well to storage tank</li>
+<li>Operate without grid power</li>
+</ul>
+<p><strong>Calculations:</strong></p>
+<ol>
+<li><p>Energy to lift water:</p>
+<ul>
+<li>Mass of water: 1000 kg (1000 L)</li>
+<li>Height: 10 m</li>
+<li>Energy = mgh = 1000 × 9.8 × 10 = 98,000 J = 27.2 Wh</li>
+</ul>
+</li>
+<li><p>Accounting for pump and motor efficiency (50% combined):</p>
+<ul>
+<li>Electrical energy needed: 27.2 ÷ 0.5 = 54.4 Wh</li>
+</ul>
+</li>
+<li><p>Solar panel sizing (5 peak sun hours):</p>
+<ul>
+<li>Panel power: 54.4 Wh ÷ 5 h = 10.9 W minimum</li>
+<li>With margin: 20 W panel</li>
+</ul>
+</li>
+<li><p>Motor and pump:</p>
+<ul>
+<li>12V DC pump motor rated 20W</li>
+<li>Operating at 50% duty cycle during peak sun</li>
+</ul>
+</li>
+</ol>
+<h2 id="summary-and-key-takeaways">Summary and Key Takeaways</h2>
+<p>Electric circuits are the pathways through which charge flows, carrying energy from sources to loads. The fundamental principles governing circuits include:</p>
+<p><strong>Current and Resistance:</strong></p>
+<ul>
+<li>Current (I) is the flow rate of charge, measured in amperes</li>
+<li>Resistance (R) opposes current flow, measured in ohms</li>
+<li>Ohm's Law (V = IR) relates voltage, current, and resistance</li>
+</ul>
+<p><strong>Energy Storage Components:</strong></p>
+<ul>
+<li>Capacitors store energy in electric fields (U = ½CV²)</li>
+<li>Inductors store energy in magnetic fields (U = ½LI²)</li>
+<li>Batteries store energy chemically and convert it to electricity</li>
+</ul>
+<p><strong>Power Sources:</strong></p>
+<ul>
+<li>DC sources provide steady voltage in one direction (batteries, solar cells)</li>
+<li>AC sources alternate direction sinusoidally (grid power, generators)</li>
+<li>Power = VI = I²R = V²/R, measured in watts</li>
+</ul>
+<p><strong>Circuit Configurations:</strong></p>
+<ul>
+<li>Series: Same current through all components, voltages add</li>
+<li>Parallel: Same voltage across all components, currents add</li>
+<li>Kirchhoff's Laws ensure conservation of charge and energy</li>
+</ul>
+<p><strong>Practical Applications:</strong></p>
+<ul>
+<li>Solar cells convert light to electricity for sustainable power</li>
+<li>Battery systems store energy for use when solar isn't available</li>
+<li>Electric motors convert electrical energy to mechanical motion</li>
+<li>Speed control via voltage or PWM enables precise motor control</li>
+</ul>
+<p>These concepts form the foundation for understanding all electrical and electronic systems, from simple flashlights to complex smart grids and electric vehicles.</p>
+<h2 id="practice-problems">Practice Problems</h2>
+<ol>
+<li><p>A 9V battery is connected to a 180Ω resistor. Calculate the current through the resistor and the power dissipated.</p>
+</li>
+<li><p>Three resistors (100Ω, 200Ω, 300Ω) are connected in series to a 12V battery. Find the total resistance, current, and voltage across each resistor.</p>
+</li>
+<li><p>The same three resistors are now connected in parallel to the same battery. Find the total resistance and the current through each resistor.</p>
+</li>
+<li><p>A 100μF capacitor is charged to 12V. Calculate the stored energy and the charge on the capacitor.</p>
+</li>
+<li><p>A solar panel produces 50W under full sun. If the sun provides peak power for 5 hours per day, how many watt-hours of energy can be harvested? If this charges a 12V battery with 80% efficiency, how many amp-hours are added to the battery?</p>
+</li>
+<li><p>A DC motor runs at 3000 RPM when connected to 12V with no load, drawing 0.5A. When a load is applied, it slows to 2000 RPM and draws 2A. Calculate the back-EMF in each case and the power delivered to the mechanical load.</p>
+</li>
+</ol>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Horowitz, P., &amp; Hill, W. (2015). <em>The Art of Electronics</em> (3rd ed.). Cambridge University Press.</li>
+<li>Platt, C. (2015). <em>Make: Electronics</em> (2nd ed.). Maker Media.</li>
+<li>Boxwell, M. (2017). <em>Solar Electricity Handbook</em>. Greenstream Publishing.</li>
+<li>Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Elsevier.</li>
+<li>Floyd, T. L. (2017). <em>Principles of Electric Circuits</em> (10th ed.). Pearson.</li>
+</ul>
+<h2 id="looking-ahead">Looking Ahead</h2>
+<p>In future physics courses, you'll explore more advanced electrical concepts:</p>
+<ul>
+<li>Magnetism and electromagnetic induction</li>
+<li>AC circuit analysis with complex impedance</li>
+<li>Electromagnetic waves and their applications</li>
+<li>Semiconductor physics and modern electronics</li>
+<li>Power systems and renewable energy technology</li>
+</ul>
+<p>The circuit fundamentals you've learned here provide the essential foundation for understanding how electricity powers and connects our modern world.</p>
+</article>
+      </main>
+      <aside class="toc" aria-label="Table of contents"></aside>
+    </div>
+    <footer class="site-footer"></footer>
+    <script src="../../assets/js/site.js"></script>
+  </body>
+</html>

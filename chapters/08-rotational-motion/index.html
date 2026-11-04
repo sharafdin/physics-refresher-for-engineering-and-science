@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rotational Motion and Angular Momentum - Physics Foundations</title>
+    <meta name="author" content="Sharafdin Yusuf" />
+    <meta name="theme-color" content="#0e2a43" />
+    <link rel="icon" href="../../assets/img/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../../assets/img/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" />
+    <link rel="manifest" href="../../assets/img/site.webmanifest" />
+    <link rel="stylesheet" href="../../assets/css/site.css" />
+  </head>
+  <body data-root="../../" data-source="chapters/08-rotational-motion/index.html">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="topbar"></header>
+    <div class="shell">
+      <nav class="sidenav" aria-label="Chapters"></nav>
+      <main id="content">
+<article class="md-content__inner"><h1 class="page-title" id="rotational-motion-and-angular-momentum">Rotational Motion and Angular Momentum</h1><h2 id="summary">Summary</h2>
+<p>This chapter extends the concepts of linear mechanics to rotational motion, revealing beautiful parallels between translational and rotational quantities. Angular displacement, velocity, and acceleration describe rotational kinematics, while torque (the rotational analog of force) causes angular acceleration. You'll discover that an object's resistance to rotational acceleration depends on its rotational inertia, which varies with mass distribution. Rotational kinetic energy and angular momentum complete the rotational analogs of linear mechanics. The conservation of angular momentum explains phenomena from spinning figure skaters to orbiting planets, and rolling motion combines both translational and rotational motion in a single framework.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<p>This chapter covers the following 10 concepts:</p>
+<ol>
+<li>Angular Displacement</li>
+<li>Angular Velocity</li>
+<li>Angular Acceleration</li>
+<li>Rotational Kinematics</li>
+<li>Torque</li>
+<li>Rotational Inertia</li>
+<li>Rotational Kinetic Energy</li>
+<li>Angular Momentum</li>
+<li>Conservation of Angular Momentum</li>
+<li>Rolling Motion</li>
+</ol>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>This chapter builds on concepts from:</p>
+<ul>
+<li><a href="../01-scientific-foundations/index.html">Chapter 1: Scientific Foundations and Mathematical Tools</a></li>
+<li><a href="../02-motion-one-dimension/index.html">Chapter 2: Motion in One Dimension</a></li>
+<li><a href="../04-forces-newtons-laws/index.html">Chapter 4: Forces and Newton's Laws</a></li>
+<li><a href="../06-work-energy-power/index.html">Chapter 6: Work, Energy, and Power</a></li>
+<li><a href="../07-momentum-collisions/index.html">Chapter 7: Momentum and Collisions</a></li>
+</ul>
+<hr>
+<h2 id="introduction-from-linear-to-angular">Introduction: From Linear to Angular</h2>
+<p>You've spent much of this course studying objects moving in straight lines or following parabolic arcs. But what about spinning wheels, rotating planets, twirling figure skaters, and rolling balls? These motions follow their own set of rules, rules that beautifully mirror the linear mechanics you already know.</p>
+<p>Think about a spinning ice skater. When they pull their arms in, they spin faster. A quarterback's spiral pass flies differently than a tumbling football. A rolling basketball behaves differently than a sliding puck. All of these phenomena involve rotational motion, where objects turn around an axis rather than simply moving from one place to another.</p>
+<p>In this chapter, you'll discover that rotational motion follows the same logical framework as linear motion, with angular quantities replacing linear ones. Just as force causes acceleration, torque causes angular acceleration. Just as moving objects have momentum, spinning objects have angular momentum. The parallel is so complete that once you master the pattern, rotational physics becomes intuitive.</p>
+<h2 id="angular-displacement-measuring-rotation">Angular Displacement: Measuring Rotation</h2>
+<p>When an object rotates, we need a way to describe how far it has turned. Just as displacement measures change in position for linear motion, <strong>angular displacement</strong> measures change in rotational position.</p>
+<p>Angular displacement is typically measured in radians (rad), though you might also encounter degrees or revolutions. One complete rotation equals 360° = 2π radians = 1 revolution. Radians provide the most natural unit for physics because they directly relate arc length to radius.</p>
+<p>The relationship between arc length <em>s</em> traveled by a point and angular displacement θ is:</p>
+<div class="arithmatex">$$s = r\theta$$</div>
+<p>where <em>r</em> is the distance from the axis of rotation. This means points farther from the axis travel greater distances for the same angular displacement, think about how the tip of a fan blade moves much faster than a point near the center.</p>
+<p><strong>Key characteristics of angular displacement:</strong></p>
+<ul>
+<li>Vector quantity with direction (clockwise or counterclockwise)</li>
+<li>Measured in radians (rad), degrees (°), or revolutions (rev)</li>
+<li>Independent of the radius. All points on a rigid object rotate through the same angle</li>
+<li>Follows the right-hand rule for direction (thumb points along axis, fingers curl in rotation direction)</li>
+</ul>
+<h3 id="linear-vs-angular-quantities-comparison">Linear vs. Angular Quantities Comparison</h3>
+<p>Here's how angular displacement parallels linear displacement:</p>
+<table>
+<thead>
+<tr>
+<th>Linear Motion</th>
+<th>Angular Motion</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Position <em>x</em></td>
+<td>Angular position θ</td>
+<td>θ = <em>s</em>/<em>r</em></td>
+</tr>
+<tr>
+<td>Displacement Δ<em>x</em></td>
+<td>Angular displacement Δθ</td>
+<td>Δθ = Δ<em>s</em>/<em>r</em></td>
+</tr>
+<tr>
+<td>Unit: meters (m)</td>
+<td>Unit: radians (rad)</td>
+<td>1 rad = <em>s</em>/<em>r</em> (dimensionless)</td>
+</tr>
+<tr>
+<td>Depends on path</td>
+<td>Depends on rotation</td>
+<td>Same angle for all points</td>
+</tr>
+</tbody></table>
+<h2 id="angular-velocity-how-fast-things-spin">Angular Velocity: How Fast Things Spin</h2>
+<p>Just as velocity describes how quickly position changes in linear motion, <strong>angular velocity</strong> describes how quickly angular position changes in rotational motion.</p>
+<p>Angular velocity ω (Greek letter omega) is defined as:</p>
+<div class="arithmatex">$$\omega = \frac{\Delta\theta}{\Delta t}$$</div>
+<p>Angular velocity is measured in radians per second (rad/s), though you might also see revolutions per minute (rpm) in everyday contexts. To convert: 1 rpm = 2π/60 rad/s ≈ 0.105 rad/s.</p>
+<p>Every point on a rotating rigid object has the same angular velocity. They all rotate through the same angle in the same time. However, points farther from the axis move with greater linear velocity. The relationship between linear velocity <em>v</em> and angular velocity ω is:</p>
+<div class="arithmatex">$$v = r\omega$$</div>
+<p>This explains why the outer edge of a merry-go-round moves faster than positions near the center, even though everything rotates together.</p>
+<h3 id="angular-velocity-in-everyday-life">Angular Velocity in Everyday Life</h3>
+<p>Angular velocity appears everywhere in daily life:</p>
+<ul>
+<li><strong>Car engines:</strong> A typical engine idles at 800-1000 rpm (84-105 rad/s)</li>
+<li><strong>Hard drives:</strong> Old HDDs spin at 5400-7200 rpm (565-754 rad/s)</li>
+<li><strong>Ceiling fans:</strong> Low speed ~100 rpm (10.5 rad/s), high speed ~300 rpm (31.4 rad/s)</li>
+<li><strong>Earth's rotation:</strong> One rotation per 24 hours = 7.27 × 10⁻⁵ rad/s</li>
+<li><strong>Washing machine spin cycle:</strong> 1000-1600 rpm (105-168 rad/s)</li>
+</ul>
+<h4 id="diagram-comparative-angular-velocities-chart">Diagram: Comparative Angular Velocities Chart</h4>
+<h2 id="angular-acceleration-changing-rotational-speed">Angular Acceleration: Changing Rotational Speed</h2>
+<p>When an object's angular velocity changes, it experiences <strong>angular acceleration</strong>. This is the rotational analog of linear acceleration.</p>
+<p>Angular acceleration α (Greek letter alpha) is defined as:</p>
+<div class="arithmatex">$$\alpha = \frac{\Delta\omega}{\Delta t}$$</div>
+<p>Angular acceleration is measured in radians per second squared (rad/s²). Like linear acceleration, angular acceleration can be positive (speeding up) or negative (slowing down, also called angular deceleration).</p>
+<p>The relationship between linear tangential acceleration <em>a</em>_t and angular acceleration is:</p>
+<div class="arithmatex">$$a_t = r\alpha$$</div>
+<p>This means points farther from the axis experience greater linear acceleration for the same angular acceleration, important for understanding why you feel different forces at different positions on a rotating amusement park ride.</p>
+<h3 id="signs-and-directions">Signs and Directions</h3>
+<p>Angular acceleration has sign and direction:</p>
+<ul>
+<li><strong>Positive α:</strong> Angular velocity increasing (speeding up rotation)</li>
+<li><strong>Negative α:</strong> Angular velocity decreasing (slowing down rotation)</li>
+<li><strong>Zero α:</strong> Constant angular velocity (uniform rotation)</li>
+<li><strong>Direction:</strong> Follows right-hand rule along the rotation axis</li>
+</ul>
+<p><strong>Example:</strong> A spinning wheel starts from rest and reaches 120 rpm in 8.0 seconds. What is its angular acceleration?</p>
+<p><strong>Solution:</strong></p>
+<ul>
+<li>Initial angular velocity: ω₀ = 0 rad/s</li>
+<li>Final angular velocity: ω = 120 rpm = 120 × (2π/60) = 12.57 rad/s</li>
+<li>Time: t = 8.0 s</li>
+<li>Angular acceleration: α = Δω/Δt = (12.57 - 0)/8.0 = <strong>1.57 rad/s²</strong></li>
+</ul>
+<h2 id="rotational-kinematics-equations-of-angular-motion">Rotational Kinematics: Equations of Angular Motion</h2>
+<p>Just as linear kinematics provides equations relating position, velocity, acceleration, and time, <strong>rotational kinematics</strong> provides parallel equations for angular quantities.</p>
+<p>When angular acceleration is constant, we can use four fundamental rotational kinematic equations:</p>
+<div class="arithmatex">$$\omega = \omega_0 + \alpha t$$</div>
+<div class="arithmatex">$$\theta = \theta_0 + \omega_0 t + \frac{1}{2}\alpha t^2$$</div>
+<div class="arithmatex">$$\omega^2 = \omega_0^2 + 2\alpha(\theta - \theta_0)$$</div>
+<div class="arithmatex">$$\theta = \theta_0 + \frac{1}{2}(\omega_0 + \omega)t$$</div>
+<p>Notice the perfect correspondence with linear kinematic equations, simply replace <em>x</em> with θ, <em>v</em> with ω, and <em>a</em> with α!</p>
+<h3 id="rotational-vs-linear-kinematic-equations">Rotational vs. Linear Kinematic Equations</h3>
+<p>The parallel structure makes these equations easier to remember:</p>
+<table>
+<thead>
+<tr>
+<th>Linear Kinematics</th>
+<th>Rotational Kinematics</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>v</em> = <em>v</em>₀ + <em>a</em>t</td>
+<td>ω = ω₀ + αt</td>
+</tr>
+<tr>
+<td><em>x</em> = <em>x</em>₀ + <em>v</em>₀t + ½<em>a</em>t²</td>
+<td>θ = θ₀ + ω₀t + ½αt²</td>
+</tr>
+<tr>
+<td><em>v</em>² = <em>v</em>₀² + 2<em>a</em>Δ<em>x</em></td>
+<td>ω² = ω₀² + 2αΔθ</td>
+</tr>
+<tr>
+<td><em>x</em> = <em>x</em>₀ + ½(<em>v</em>₀ + <em>v</em>)t</td>
+<td>θ = θ₀ + ½(ω₀ + ω)t</td>
+</tr>
+</tbody></table>
+<h3 id="practice-problem">Practice Problem</h3>
+<p><strong>Problem:</strong> A pottery wheel spinning at 120 rpm is turned off and decelerates uniformly, coming to rest in 25 seconds. How many complete revolutions does it make while stopping?</p>
+<p><strong>Solution:</strong></p>
+<ol>
+<li>Convert initial angular velocity: ω₀ = 120 rpm = 12.57 rad/s</li>
+<li>Final angular velocity: ω = 0 rad/s</li>
+<li>Time: t = 25 s</li>
+<li>Find angular acceleration using ω = ω₀ + αt:<ul>
+<li>0 = 12.57 + α(25)</li>
+<li>α = −0.503 rad/s²</li>
+</ul>
+</li>
+<li>Find angular displacement using θ = θ₀ + ½(ω₀ + ω)t:<ul>
+<li>θ = 0 + ½(12.57 + 0)(25)</li>
+<li>θ = 157.1 rad</li>
+</ul>
+</li>
+<li>Convert to revolutions: 157.1 rad ÷ 2π rad/rev = <strong>25.0 revolutions</strong></li>
+</ol>
+<h2 id="torque-the-rotational-force">Torque: The Rotational Force</h2>
+<p>If force causes linear acceleration, what causes angular acceleration? The answer is <strong>torque</strong> (Greek letter tau, τ), the rotational analog of force.</p>
+<p>Torque measures the effectiveness of a force in causing rotation. It depends not only on the magnitude of the force but also on where and how the force is applied relative to the rotation axis.</p>
+<div class="arithmatex">$$\tau = rF\sin\theta$$</div>
+<p>where:</p>
+<ul>
+<li>τ is torque (N·m)</li>
+<li><em>r</em> is the distance from the axis to where force is applied (m)</li>
+<li><em>F</em> is the magnitude of the applied force (N)</li>
+<li>θ is the angle between the force vector and the position vector</li>
+</ul>
+<p>When the force is perpendicular to the position vector (θ = 90°), the equation simplifies to:</p>
+<div class="arithmatex">$$\tau = rF_\perp$$</div>
+<p>where <em>F</em>_⊥ is the component of force perpendicular to the radius.</p>
+<h3 id="understanding-torque-through-experience">Understanding Torque Through Experience</h3>
+<p>You intuitively understand torque from everyday experiences:</p>
+<ul>
+<li><strong>Opening a door:</strong> You push near the edge, not near the hinges, because torque increases with distance from the axis (larger <em>r</em>)</li>
+<li><strong>Using a wrench:</strong> A longer wrench provides more torque with the same force, making tight bolts easier to loosen</li>
+<li><strong>Playground seesaw:</strong> A heavier child can balance a lighter child if the lighter child sits farther from the pivot</li>
+<li><strong>Steering wheel:</strong> The large radius makes small forces create sufficient torque to turn the wheels</li>
+</ul>
+<p>The direction of torque follows the right-hand rule: fingers curl in the direction of rotation the torque would cause, and your thumb points in the direction of the torque vector.</p>
+<h4 id="diagram-interactive-torque-diagram-with-forces">Diagram: Interactive Torque Diagram with Forces</h4>
+<h3 id="net-torque-and-equilibrium">Net Torque and Equilibrium</h3>
+<p>Just as net force determines linear acceleration, net torque determines angular acceleration. When multiple torques act on an object:</p>
+<div class="arithmatex">$$\sum \tau = \tau_1 + \tau_2 + \tau_3 + ...$$</div>
+<p>For rotational equilibrium (no angular acceleration), the sum of all torques must equal zero:</p>
+<div class="arithmatex">$$\sum \tau = 0$$</div>
+<p>When calculating net torque, we assign signs:</p>
+<ul>
+<li><strong>Positive (+):</strong> Counterclockwise torques</li>
+<li><strong>Negative (−):</strong> Clockwise torques</li>
+</ul>
+<p><strong>Example:</strong> A uniform 2.0 m bar is supported at its center. A 30 N force pulls down at 0.6 m from the center, and a second force pulls down at 0.4 m on the opposite side. What force is needed for equilibrium?</p>
+<p><strong>Solution:</strong></p>
+<ul>
+<li>First torque (CCW, positive): τ₁ = (0.6 m)(30 N) = +18 N·m</li>
+<li>Second torque (CW, negative): τ₂ = −(0.4 m)F₂</li>
+<li>For equilibrium: τ₁ + τ₂ = 0</li>
+<li>18 + (−0.4F₂) = 0</li>
+<li>F₂ = <strong>45 N</strong></li>
+</ul>
+<h2 id="rotational-inertia-resistance-to-angular-acceleration">Rotational Inertia: Resistance to Angular Acceleration</h2>
+<p>Just as mass measures an object's resistance to linear acceleration (inertia), <strong>rotational inertia</strong> (also called moment of inertia, <em>I</em>) measures an object's resistance to angular acceleration.</p>
+<p>However, rotational inertia doesn't depend only on mass. It also depends on how that mass is distributed relative to the axis of rotation. The farther the mass is from the axis, the greater the rotational inertia.</p>
+<p>For a point mass:</p>
+<div class="arithmatex">$$I = mr^2$$</div>
+<p>For extended objects, we sum (or integrate) over all mass elements:</p>
+<div class="arithmatex">$$I = \sum m_i r_i^2$$</div>
+<p>Rotational inertia is measured in kg·m². Different shapes have different rotational inertias:</p>
+<table>
+<thead>
+<tr>
+<th>Object</th>
+<th>Axis of Rotation</th>
+<th>Rotational Inertia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Point mass</td>
+<td>Distance <em>r</em> from axis</td>
+<td><em>I</em> = <em>mr</em>²</td>
+</tr>
+<tr>
+<td>Thin hoop/ring</td>
+<td>Through center, ⊥ to plane</td>
+<td><em>I</em> = <em>mR</em>²</td>
+</tr>
+<tr>
+<td>Solid cylinder/disk</td>
+<td>Through center, along axis</td>
+<td><em>I</em> = ½<em>mR</em>²</td>
+</tr>
+<tr>
+<td>Solid sphere</td>
+<td>Through center</td>
+<td><em>I</em> = ⅖<em>mR</em>²</td>
+</tr>
+<tr>
+<td>Thin rod</td>
+<td>Through center, ⊥ to rod</td>
+<td><em>I</em> = (1/12)<em>mL</em>²</td>
+</tr>
+<tr>
+<td>Thin rod</td>
+<td>Through end, ⊥ to rod</td>
+<td><em>I</em> = (1/3)<em>mL</em>²</td>
+</tr>
+</tbody></table>
+<p>Notice that a hoop has twice the rotational inertia of a disk with the same mass and radius because all the hoop's mass is at the maximum distance from the axis.</p>
+<h3 id="why-rotational-inertia-matters">Why Rotational Inertia Matters</h3>
+<p>Rotational inertia explains many phenomena:</p>
+<ul>
+<li><strong>Racing wheels:</strong> Cyclists use lightweight wheels because lower rotational inertia means less energy needed to accelerate</li>
+<li><strong>Figure skating spins:</strong> Pulling arms in reduces rotational inertia without changing mass</li>
+<li><strong>Flywheels:</strong> Store energy in rotating mass with high rotational inertia</li>
+<li><strong>Tightrope walkers:</strong> Long poles increase rotational inertia, making balance easier by slowing potential rotation</li>
+</ul>
+<h2 id="relating-torque-rotational-inertia-and-angular-acceleration">Relating Torque, Rotational Inertia, and Angular Acceleration</h2>
+<p>The rotational version of Newton's second law connects torque, rotational inertia, and angular acceleration:</p>
+<div class="arithmatex">$$\sum \tau = I\alpha$$</div>
+<p>This equation is the rotational analog of <em>F</em> = <em>ma</em>. It tells us:</p>
+<ul>
+<li>Greater torque produces greater angular acceleration (just as greater force produces greater acceleration)</li>
+<li>Larger rotational inertia means smaller angular acceleration for the same torque (just as larger mass means smaller acceleration)</li>
+</ul>
+<p><strong>Example:</strong> A solid disk with mass 5.0 kg and radius 0.30 m rotates freely on a horizontal axle. What constant torque is required to accelerate it from rest to 120 rpm in 8.0 s?</p>
+<p><strong>Solution:</strong></p>
+<ol>
+<li>Rotational inertia of disk: <em>I</em> = ½<em>mR</em>² = ½(5.0)(0.30)² = 0.225 kg·m²</li>
+<li>Final angular velocity: ω = 120 rpm = 12.57 rad/s</li>
+<li>Angular acceleration: α = Δω/Δt = 12.57/8.0 = 1.57 rad/s²</li>
+<li>Required torque: τ = <em>I</em>α = (0.225)(1.57) = <strong>0.353 N·m</strong></li>
+</ol>
+<h3 id="the-complete-linear-rotational-analogy">The Complete Linear-Rotational Analogy</h3>
+<p>By now, the pattern should be clear:</p>
+<table>
+<thead>
+<tr>
+<th>Linear Motion</th>
+<th>Rotational Motion</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Position <em>x</em></td>
+<td>Angular position θ</td>
+<td>θ = <em>s</em>/<em>r</em></td>
+</tr>
+<tr>
+<td>Velocity <em>v</em></td>
+<td>Angular velocity ω</td>
+<td><em>v</em> = <em>rω</em></td>
+</tr>
+<tr>
+<td>Acceleration <em>a</em></td>
+<td>Angular acceleration α</td>
+<td><em>a</em> = <em>rα</em></td>
+</tr>
+<tr>
+<td>Mass <em>m</em></td>
+<td>Rotational inertia <em>I</em></td>
+<td><em>I</em> = Σ<em>mr</em>²</td>
+</tr>
+<tr>
+<td>Force <em>F</em></td>
+<td>Torque τ</td>
+<td>τ = <em>rF</em></td>
+</tr>
+<tr>
+<td><em>F</em> = <em>ma</em></td>
+<td>τ = <em>I</em>α</td>
+<td>Both Newton's 2nd Law</td>
+</tr>
+<tr>
+<td>Linear momentum <em>p</em> = <em>mv</em></td>
+<td>Angular momentum <em>L</em> = <em>I</em>ω</td>
+<td>Both conserved</td>
+</tr>
+<tr>
+<td>KE = ½<em>mv</em>²</td>
+<td>KE_rot = ½<em>I</em>ω²</td>
+<td>Both types of energy</td>
+</tr>
+</tbody></table>
+<p>This correspondence means you don't need to memorize an entirely new set of principles, just recognize the pattern and translate between linear and rotational domains.</p>
+<h2 id="rotational-kinetic-energy-energy-of-spinning-objects">Rotational Kinetic Energy: Energy of Spinning Objects</h2>
+<p>A rotating object possesses kinetic energy due to its motion, just like a moving object in linear motion. The <strong>rotational kinetic energy</strong> of a spinning object is:</p>
+<div class="arithmatex">$$KE_{rot} = \frac{1}{2}I\omega^2$$</div>
+<p>Notice the parallel with linear kinetic energy KE = ½<em>mv</em>². The rotational version replaces mass with rotational inertia (<em>I</em>) and velocity with angular velocity (ω).</p>
+<p>When an object both translates and rotates (like a rolling ball), it has both translational and rotational kinetic energy:</p>
+<div class="arithmatex">$$KE_{total} = KE_{trans} + KE_{rot} = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2$$</div>
+<p>For a rolling object without slipping, <em>v</em> = <em>rω</em>, so the two types of kinetic energy are related. Energy is distributed between translation and rotation based on the object's rotational inertia.</p>
+<p><strong>Example:</strong> A solid sphere (mass 2.0 kg, radius 0.15 m) rolls without slipping at 3.0 m/s. What are its translational kinetic energy, rotational kinetic energy, and total kinetic energy?</p>
+<p><strong>Solution:</strong></p>
+<ol>
+<li>Translational KE: KE_trans = ½<em>mv</em>² = ½(2.0)(3.0)² = 9.0 J</li>
+<li>Angular velocity: ω = <em>v</em>/<em>r</em> = 3.0/0.15 = 20 rad/s</li>
+<li>Rotational inertia: <em>I</em> = ⅖<em>mR</em>² = ⅖(2.0)(0.15)² = 0.018 kg·m²</li>
+<li>Rotational KE: KE_rot = ½<em>I</em>ω² = ½(0.018)(20)² = 3.6 J</li>
+<li>Total KE: KE_total = 9.0 + 3.6 = <strong>12.6 J</strong></li>
+</ol>
+<p>Notice that the sphere's energy is split: 71% translational, 29% rotational. Different shapes have different splits.</p>
+<h4 id="diagram-energy-distribution-in-rolling-objects-chart">Diagram: Energy Distribution in Rolling Objects Chart</h4>
+<h3 id="conservation-of-energy-with-rotation">Conservation of Energy with Rotation</h3>
+<p>When solving problems involving rotating objects, remember to include rotational kinetic energy in energy conservation:</p>
+<p></p><div class="arithmatex">$$E_{initial} = E_{final}$$</div>
+<div class="arithmatex">$$PE_i + KE_{trans,i} + KE_{rot,i} = PE_f + KE_{trans,f} + KE_{rot,f}$$</div><p></p>
+<p>This principle explains why a hollow cylinder rolls down a ramp more slowly than a solid cylinder, more of its gravitational potential energy must be converted to rotational kinetic energy.</p>
+<h2 id="angular-momentum-the-rotational-analog-of-momentum">Angular Momentum: The Rotational Analog of Momentum</h2>
+<p>Just as moving objects have linear momentum <em>p</em> = <em>mv</em>, rotating objects have <strong>angular momentum</strong> <em>L</em> defined as:</p>
+<div class="arithmatex">$$L = I\omega$$</div>
+<p>Angular momentum is measured in kg·m²/s (or equivalently, J·s). Like linear momentum, angular momentum is a vector quantity with direction determined by the right-hand rule.</p>
+<p>The relationship between torque and angular momentum mirrors the relationship between force and linear momentum:</p>
+<div class="arithmatex">$$\sum \tau = \frac{\Delta L}{\Delta t}$$</div>
+<p>This means torque is the rate of change of angular momentum, just as force is the rate of change of linear momentum.</p>
+<p>For a point particle moving in a circular path, angular momentum can also be expressed as:</p>
+<div class="arithmatex">$$L = mvr$$</div>
+<p>where <em>m</em> is mass, <em>v</em> is tangential velocity, and <em>r</em> is the radius of the circular path.</p>
+<p><strong>Key properties of angular momentum:</strong></p>
+<ul>
+<li>Vector quantity with direction along the rotation axis</li>
+<li>Depends on both rotational inertia and angular velocity</li>
+<li>Changes only when external torque is applied</li>
+<li>Conserved in the absence of external torques</li>
+<li>Can be transferred between objects during collisions</li>
+</ul>
+<h4 id="diagram-angular-momentum-vector-visualization">Diagram: Angular Momentum Vector Visualization</h4>
+<h2 id="conservation-of-angular-momentum">Conservation of Angular Momentum</h2>
+<p>One of the most powerful principles in rotational motion is the <strong>conservation of angular momentum</strong>: In the absence of external torques, the total angular momentum of a system remains constant.</p>
+<p></p><div class="arithmatex">$$L_{initial} = L_{final}$$</div>
+<div class="arithmatex">$$I_i\omega_i = I_f\omega_f$$</div><p></p>
+<p>This conservation law explains many fascinating phenomena:</p>
+<p><strong>Figure skater spinning:</strong> When a skater pulls their arms in, rotational inertia decreases. Since <em>L</em> = <em>I</em>ω is conserved, ω must increase, the skater spins faster! When arms extend, <em>I</em> increases and ω decreases.</p>
+<p><strong>Falling cat:</strong> A cat dropped upside-down can rotate mid-air to land on its feet by changing its body configuration to manipulate angular momentum distribution without external torques.</p>
+<p><strong>Planetary orbits:</strong> As a planet moves closer to the Sun, it speeds up; as it moves away, it slows down, conserving angular momentum.</p>
+<p><strong>Helicopter tail rotor:</strong> The tail rotor prevents the helicopter body from spinning in the opposite direction to the main rotor, conserving angular momentum of the entire system.</p>
+<h3 id="quantitative-example">Quantitative Example</h3>
+<p><strong>Problem:</strong> A figure skater spins with arms extended at 1.5 revolutions per second, with rotational inertia 5.0 kg·m². She pulls her arms in, reducing her rotational inertia to 2.0 kg·m². What is her new angular velocity?</p>
+<p><strong>Solution:</strong></p>
+<ol>
+<li>Initial angular velocity: ω_i = 1.5 rev/s = 9.42 rad/s</li>
+<li>Initial angular momentum: <em>L</em>_i = <em>I</em>_i ω_i = (5.0)(9.42) = 47.1 kg·m²/s</li>
+<li>By conservation: <em>L</em>_f = <em>L</em>_i = 47.1 kg·m²/s</li>
+<li>Final angular velocity: ω_f = <em>L</em>_f/<em>I</em>_f = 47.1/2.0 = 23.6 rad/s</li>
+<li>Converting: ω_f = <strong>3.75 rev/s</strong> (2.5 times faster!)</li>
+</ol>
+<h3 id="where-does-the-extra-energy-come-from">Where Does the Extra Energy Come From?</h3>
+<p>Students often notice something puzzling: when the skater pulls her arms in, her angular velocity increases, which means her rotational kinetic energy increases. But energy is conserved, where does this extra energy come from?</p>
+<p>The answer: <strong>The skater does work</strong> pulling her arms inward against the centripetal force. Her muscles provide the energy that increases the rotational kinetic energy. Angular momentum is conserved, but energy is not conserved in isolation, the skater adds energy to the system through muscular work.</p>
+<h2 id="rolling-motion-translation-plus-rotation">Rolling Motion: Translation Plus Rotation</h2>
+<p><strong>Rolling motion</strong> combines translational and rotational motion. When an object rolls without slipping, every point on the object has both types of motion, and there's a special relationship between the two.</p>
+<p>For rolling without slipping:</p>
+<div class="arithmatex">$$v_{cm} = r\omega$$</div>
+<p>where <em>v</em>_cm is the velocity of the center of mass and ω is the angular velocity.</p>
+<p>This constraint means:</p>
+<ul>
+<li>The contact point between rolling object and surface is instantaneously at rest</li>
+<li>The top of the rolling object moves at 2<em>v</em>_cm</li>
+<li>Energy is split between translational and rotational forms</li>
+<li>Static friction enables rolling (not kinetic friction)</li>
+</ul>
+<h3 id="visualizing-rolling-motion">Visualizing Rolling Motion</h3>
+<p>Consider a wheel rolling to the right. At any instant:</p>
+<ul>
+<li><strong>Center of wheel:</strong> Moves at velocity <em>v</em>_cm to the right</li>
+<li><strong>Top of wheel:</strong> Moves at <em>v</em>_cm + <em>rω</em> = 2<em>v</em>_cm to the right</li>
+<li><strong>Bottom of wheel (contact point):</strong> Moves at <em>v</em>_cm − <em>rω</em> = 0 (stationary!)</li>
+<li><strong>Points on the side:</strong> Have velocities between these extremes</li>
+</ul>
+<p>The bottom point being stationary is counterintuitive but crucial. If it weren't stationary, the object would be sliding, not rolling. Static friction prevents this sliding.</p>
+<h3 id="rolling-down-ramps">Rolling Down Ramps</h3>
+<p>When an object rolls down a ramp without slipping, both gravity and friction affect its motion. Energy conservation gives:</p>
+<div class="arithmatex">$$mgh = \frac{1}{2}mv_{cm}^2 + \frac{1}{2}I\omega^2$$</div>
+<p>For rolling without slipping (<em>v</em>_cm = <em>rω</em>), we can solve for the velocity at the bottom:</p>
+<div class="arithmatex">$$v_{cm} = \sqrt{\frac{2gh}{1 + I/mr^2}}$$</div>
+<p>This reveals an important result: *<em>Objects with smaller <em>I</em>/<em>mr</em>² ratios roll down ramps faster.</em>* This is why a solid sphere reaches the bottom before a hollow sphere, even if they have the same mass and radius.</p>
+<p>The acceleration down a ramp of angle θ is:</p>
+<div class="arithmatex">$$a_{cm} = \frac{g\sin\theta}{1 + I/mr^2}$$</div>
+<p><strong>Race rankings</strong> (fastest to slowest):</p>
+<ol>
+<li>Solid sphere (<em>I</em>/<em>mr</em>² = 2/5)</li>
+<li>Solid cylinder (<em>I</em>/<em>mr</em>² = 1/2)</li>
+<li>Hollow sphere (<em>I</em>/<em>mr</em>² = 2/3)</li>
+<li>Hollow cylinder (<em>I</em>/<em>mr</em>² = 1)</li>
+</ol>
+<p>Notice this is independent of mass and radius, shape alone determines the winner!</p>
+<h3 id="the-role-of-friction-in-rolling">The Role of Friction in Rolling</h3>
+<p>It might seem paradoxical, but static friction is what allows objects to roll without slipping down ramps. Without friction, objects would slide instead of roll.</p>
+<p>However, <strong>static friction does no work</strong> during rolling without slipping because the contact point is instantaneously at rest. The friction force is present (preventing slipping) but doesn't dissipate energy.</p>
+<p>Energy is lost to friction only when:</p>
+<ul>
+<li>The object slides (kinetic friction)</li>
+<li>The object rolls with slipping</li>
+<li>The object undergoes rolling resistance (deformation at contact point)</li>
+</ul>
+<h2 id="applications-of-rotational-motion">Applications of Rotational Motion</h2>
+<p>Rotational motion principles appear throughout technology and nature:</p>
+<h3 id="engineering-applications">Engineering Applications</h3>
+<ul>
+<li><strong>Flywheels:</strong> Store kinetic energy in rotating mass; used in hybrid vehicles and power grid stabilization</li>
+<li><strong>Gyroscopes:</strong> Maintain orientation using conservation of angular momentum; crucial for navigation and stability</li>
+<li><strong>Centrifuges:</strong> Separate materials by density using high angular velocities</li>
+<li><strong>Turbines:</strong> Convert fluid flow to rotational motion in power generation</li>
+<li><strong>Gears:</strong> Transfer torque and angular velocity between rotating components</li>
+</ul>
+<h3 id="sports-and-recreation">Sports and Recreation</h3>
+<ul>
+<li><strong>Baseball pitching:</strong> Torque applied during wind-up creates angular velocity; follow-through conserves angular momentum</li>
+<li><strong>Golf swing:</strong> Torque from hips and shoulders transfers to club; maximizing clubhead speed at impact</li>
+<li><strong>Gymnastics:</strong> Tuck positions decrease rotational inertia for faster rotations; extending slows rotation for controlled landings</li>
+<li><strong>Cycling:</strong> Wheel rotational inertia affects acceleration and hill climbing</li>
+<li><strong>Figure skating:</strong> Spins demonstrate angular momentum conservation vividly</li>
+</ul>
+<h3 id="natural-phenomena">Natural Phenomena</h3>
+<ul>
+<li><strong>Planetary rotation:</strong> Conservation of angular momentum as nebular clouds collapse</li>
+<li><strong>Hurricane formation:</strong> Air spiraling inward speeds up as rotational inertia decreases</li>
+<li><strong>Cat righting reflex:</strong> Cats twist separate body parts to change orientation without external torque</li>
+<li><strong>Falling leaves:</strong> Tumbling motion as air resistance creates varying torques</li>
+</ul>
+<h4 id="diagram-real-world-rotational-applications-infographic">Diagram: Real-World Rotational Applications Infographic</h4>
+<h2 id="problem-solving-strategies-for-rotational-motion">Problem-Solving Strategies for Rotational Motion</h2>
+<p>When tackling rotational motion problems, follow these strategies:</p>
+<h3 id="1-identify-the-type-of-problem">1. Identify the Type of Problem</h3>
+<ul>
+<li><strong>Kinematics:</strong> Given angular position, velocity, or acceleration; find other kinematic quantities</li>
+<li><strong>Dynamics:</strong> Involve forces, torques, and angular acceleration</li>
+<li><strong>Energy:</strong> Involve work, kinetic energy (translational and/or rotational), and potential energy</li>
+<li><strong>Momentum:</strong> Involve collisions, conservation of angular momentum, or impulse-momentum</li>
+</ul>
+<h3 id="2-draw-diagrams">2. Draw Diagrams</h3>
+<ul>
+<li>Sketch the situation clearly</li>
+<li>Show all forces and their points of application</li>
+<li>Indicate rotation axis and direction</li>
+<li>Draw separate diagrams for different time instants if needed</li>
+</ul>
+<h3 id="3-choose-appropriate-equations">3. Choose Appropriate Equations</h3>
+<ul>
+<li><strong>Kinematics:</strong> Use rotational kinematic equations (constant α only)</li>
+<li><strong>Dynamics:</strong> Use Στ = <em>I</em>α (rotational analog of ΣF = <em>ma</em>)</li>
+<li><strong>Energy:</strong> Use conservation of energy including rotational KE</li>
+<li><strong>Momentum:</strong> Use <em>L</em>_i = <em>L</em>_f when no external torques</li>
+</ul>
+<h3 id="4-work-symbolically-first">4. Work Symbolically First</h3>
+<ul>
+<li>Set up equations with symbols before plugging in numbers</li>
+<li>This helps catch errors and reveals relationships</li>
+<li>Convert all quantities to consistent units (SI preferred)</li>
+</ul>
+<h3 id="5-check-your-answer">5. Check Your Answer</h3>
+<ul>
+<li>Does the answer have correct units?</li>
+<li>Is the magnitude reasonable?</li>
+<li>Does the sign make sense (direction)?</li>
+<li>Do limiting cases work (e.g., what if <em>I</em> → 0)?</li>
+</ul>
+<h2 id="chapter-summary">Chapter Summary</h2>
+<p>Rotational motion beautifully parallels linear motion, with angular quantities replacing linear ones. This chapter covered:</p>
+<p><strong>Angular kinematics:</strong></p>
+<ul>
+<li>Angular displacement θ measures rotation (radians)</li>
+<li>Angular velocity ω = Δθ/Δt measures rotation rate (rad/s)</li>
+<li>Angular acceleration α = Δω/Δt measures change in rotation rate (rad/s²)</li>
+<li>Rotational kinematic equations parallel linear equations with constant α</li>
+</ul>
+<p><strong>Rotational dynamics:</strong></p>
+<ul>
+<li>Torque τ = <em>rF</em>sinθ causes angular acceleration (N·m)</li>
+<li>Rotational inertia <em>I</em> measures resistance to angular acceleration (kg·m²)</li>
+<li>Newton's second law for rotation: Στ = <em>I</em>α</li>
+<li>Distribution of mass affects <em>I</em>; farther from axis increases <em>I</em></li>
+</ul>
+<p><strong>Energy in rotation:</strong></p>
+<ul>
+<li>Rotational kinetic energy: KE_rot = ½<em>I</em>ω²</li>
+<li>Rolling objects have both translational and rotational KE</li>
+<li>Total energy conserved: includes gravitational PE and both forms of KE</li>
+</ul>
+<p><strong>Angular momentum:</strong></p>
+<ul>
+<li>Angular momentum <em>L</em> = <em>I</em>ω (kg·m²/s)</li>
+<li>Conserved when net external torque is zero</li>
+<li>Explains figure skaters, planetary orbits, and gyroscopes</li>
+<li>Torque is rate of change of angular momentum: Στ = Δ<em>L</em>/Δt</li>
+</ul>
+<p><strong>Rolling motion:</strong></p>
+<ul>
+<li>Combines translation and rotation</li>
+<li>Rolling without slipping: <em>v</em>_cm = <em>rω</em></li>
+<li>Contact point instantaneously at rest</li>
+<li>Shape determines race down ramp (smaller <em>I</em>/<em>mr</em>² wins)</li>
+</ul>
+<p>The power of this chapter lies in recognizing the deep correspondence between linear and rotational physics. Every linear concept has a rotational analog, and the same physical principles, Newton's laws, conservation of energy, conservation of momentum, apply in both domains.</p>
+<h2 id="practice-problems">Practice Problems</h2>
+<h3 id="problem-1-angular-kinematics">Problem 1: Angular Kinematics</h3>
+<p>A centrifuge rotor starts from rest and reaches 3600 rpm in 45 seconds with constant angular acceleration. (a) What is the angular acceleration? (b) How many revolutions does it complete during this time?</p>
+<h3 id="problem-2-torque-and-equilibrium">Problem 2: Torque and Equilibrium</h3>
+<p>A 3.0 m uniform beam with mass 40 kg is supported at its center. A 60 kg person stands 0.80 m from the left end. How far from the right end must a 50 kg person stand for the beam to balance?</p>
+<h3 id="problem-3-rotational-dynamics">Problem 3: Rotational Dynamics</h3>
+<p>A solid cylinder (mass 8.0 kg, radius 0.25 m) is mounted horizontally on a frictionless axle. A rope wrapped around the cylinder is pulled with a constant force of 40 N. What is the angular acceleration of the cylinder?</p>
+<h3 id="problem-4-rolling-energy">Problem 4: Rolling Energy</h3>
+<p>A solid sphere (mass 3.0 kg, radius 0.12 m) rolls without slipping down a ramp from a height of 2.5 m. What is its linear speed at the bottom?</p>
+<h3 id="problem-5-angular-momentum-conservation">Problem 5: Angular Momentum Conservation</h3>
+<p>A turntable (rotational inertia 0.030 kg·m²) rotates freely at 45 rpm. A small mass (0.15 kg) is dropped onto the turntable 0.18 m from the axis and sticks. What is the new angular velocity?</p>
+<hr>
+<p><strong>Next Chapter:</strong> <a href="../09-oscillations/index.html">Chapter 9: Simple Harmonic Motion and Oscillations</a></p>
+<p>You now have the tools to analyze spinning wheels, rolling objects, rotating planets, and any other system involving rotational motion. The principles you've learned form the foundation for understanding oscillations, waves, and many other phenomena in the chapters ahead.</p>
+</article>
+      </main>
+      <aside class="toc" aria-label="Table of contents"></aside>
+    </div>
+    <footer class="site-footer"></footer>
+    <script src="../../assets/js/site.js"></script>
+  </body>
+</html>
